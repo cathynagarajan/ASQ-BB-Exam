@@ -175,53 +175,87 @@ conv_meta = {}
 seen_steps = {}
 seen_parts = {}
 task_offsets = {}
+sub_scan_state = {}
+transcript_tail_state = {}
+checked_trunc_steps = set()
+MAX_SEEN_STEPS = 2000
+
+def _evict_bounded_caches():
+    while len(seen_steps) > MAX_SEEN_STEPS:
+        oldest_k = next(iter(seen_steps))
+        seen_steps.pop(oldest_k, None)
+        seen_parts.pop(oldest_k, None)
+    if len(checked_trunc_steps) > MAX_SEEN_STEPS:
+        checked_trunc_steps.clear()
 
 def discover_subagents_from_transcript(t_path, parent_id):
-    """Scan a transcript for invoke_subagent calls and tool results to label child conversations."""
+    """Incrementally scan a transcript for invoke_subagent calls and tool results to label child conversations."""
+    try:
+        st = os.stat(t_path)
+    except Exception:
+        return
+    sig = (st.st_mtime_ns, st.st_size)
+    prev_sig, prev_off = sub_scan_state.get(t_path, (None, 0))
+    if prev_sig == sig:
+        return
+    seek_pos = 0
+    if prev_sig is not None and st.st_size >= prev_off and prev_off > 32768:
+        seek_pos = prev_off - 32768
     pending_roles = []
     try:
-        with open(t_path, "r", encoding="utf-8", errors="replace") as f:
-            for line in f:
-                try:
-                    obj = json.loads(line)
-                except Exception:
-                    continue
-                for tc in (obj.get("tool_calls") or []):
-                    tname = tc.get("name") or tc.get("tool_name") or ""
-                    if tname == "invoke_subagent":
-                        args = tc.get("arguments") or tc.get("args") or {}
-                        if isinstance(args, str):
-                            try:
-                                args = json.loads(args)
-                            except Exception:
-                                args = {}
-                        role = args.get("Role") or args.get("TypeName") or "Subagent"
-                        pending_roles.append(role)
-                content = obj.get("content") or ""
-                if pending_roles and ("conversationId" in content or "Subagent" in content or "subagent" in content or obj.get("truncated_fields")):
-                    scan_text = content
-                    if not UUID_RE.findall(scan_text) and obj.get("truncated_fields"):
-                        full_p = t_path.replace("transcript.jsonl", "transcript_full.jsonl")
-                        if os.path.isfile(full_p):
-                            try:
-                                scan_text = open(full_p, "r", encoding="utf-8", errors="replace").read(262144)
-                            except Exception:
-                                pass
-                    for m in UUID_RE.findall(scan_text):
-                        if m != parent_id and m not in conv_meta:
-                            role_label = pending_roles.pop(0)
-                            conv_meta[m] = {
-                                "role": role_label,
-                                "is_subagent": True,
-                                "parent": parent_id,
-                            }
-                            if not pending_roles:
-                                break
-                # Also detect [Message] ... sender=<uuid> subagent replies
-                if "sender=" in content and ("subagent" in content.lower() or "conversation" in content.lower()):
-                    for sm in re.findall(r"sender=([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})", content, re.I):
-                        if sm != parent_id and sm not in conv_meta:
-                            conv_meta[sm] = {"role": "Subagent", "is_subagent": True, "parent": parent_id}
+        with open(t_path, "rb") as fb:
+            if seek_pos > 0:
+                fb.seek(seek_pos)
+                fb.readline()
+            chunk_text = fb.read().decode("utf-8", errors="replace")
+        for line in chunk_text.splitlines():
+            try:
+                obj = json.loads(line)
+            except Exception:
+                continue
+            sidx = obj.get("step_index")
+            for tc in (obj.get("tool_calls") or []):
+                tname = tc.get("name") or tc.get("tool_name") or ""
+                if tname == "invoke_subagent":
+                    args = tc.get("arguments") or tc.get("args") or {}
+                    if isinstance(args, str):
+                        try:
+                            args = json.loads(args)
+                        except Exception:
+                            args = {}
+                    role = args.get("Role") or args.get("TypeName") or "Subagent"
+                    pending_roles.append(role)
+            content = obj.get("content") or ""
+            if pending_roles and ("conversationId" in content or "Subagent" in content or "subagent" in content or obj.get("truncated_fields")):
+                scan_text = content
+                trunc_key = (parent_id, sidx)
+                if not UUID_RE.findall(scan_text) and obj.get("truncated_fields") and trunc_key not in checked_trunc_steps:
+                    checked_trunc_steps.add(trunc_key)
+                    full_p = t_path.replace("transcript.jsonl", "transcript_full.jsonl")
+                    if os.path.isfile(full_p):
+                        try:
+                            with open(full_p, "rb") as ff:
+                                fsz = os.fstat(ff.fileno()).st_size
+                                if fsz > 262144:
+                                    ff.seek(fsz - 262144)
+                                scan_text = ff.read(262144).decode("utf-8", errors="replace")
+                        except Exception:
+                            pass
+                for m in UUID_RE.findall(scan_text):
+                    if m != parent_id and m not in conv_meta:
+                        role_label = pending_roles.pop(0)
+                        conv_meta[m] = {
+                            "role": role_label,
+                            "is_subagent": True,
+                            "parent": parent_id,
+                        }
+                        if not pending_roles:
+                            break
+            if "sender=" in content and ("subagent" in content.lower() or "conversation" in content.lower()):
+                for sm in UUID_RE.findall(content):
+                    if sm != parent_id and sm not in conv_meta and f"sender={sm}" in content:
+                        conv_meta[sm] = {"role": "Subagent", "is_subagent": True, "parent": parent_id}
+        sub_scan_state[t_path] = (sig, st.st_size)
     except Exception:
         pass
 
@@ -445,8 +479,12 @@ for cid in initial_convs:
     if not os.path.exists(tp):
         continue
     try:
-        with open(tp, "r", encoding="utf-8", errors="replace") as f:
-            lines = f.readlines()
+        st_init = os.stat(tp)
+        with open(tp, "rb") as fb:
+            if st_init.st_size > 262144:
+                fb.seek(st_init.st_size - 262144)
+                fb.readline()
+            lines = fb.read().decode("utf-8", errors="replace").splitlines(True)
         if subagents_only and not conv_meta.get(cid, {}).get("is_subagent"):
             sub_indices = [idx_i for idx_i, rl in enumerate(lines) if _line_has_subagent_event(cid, rl)]
             replay_set = set(sub_indices[-10:])
@@ -479,6 +517,8 @@ for cid in initial_convs:
                     format_step(cid, o)
                 except Exception:
                     pass
+        transcript_tail_state[tp] = ((st_init.st_mtime_ns, st_init.st_size), st_init.st_size)
+        _evict_bounded_caches()
     except Exception:
         pass
     cdir_init = os.path.dirname(os.path.dirname(os.path.dirname(tp)))
@@ -492,10 +532,17 @@ if subagents_only and initial_printed[0] == 0:
     print(f"  [{ts()}] {C_BOLD}{C_MAG}[WATCH-SUBAGENTS]{C_RESET} 📡 Live listener ready — waiting for {C_MAG}invoke_subagent{C_RESET} / {C_MAG}[SUBAGENT]{C_RESET} activity (Ctrl+C to stop)...", flush=True)
 
 startup_mtime = time.time()
+_cached_transcripts = []
+_last_glob_ts = 0.0
 
 while True:
     try:
-        current_files = all_transcripts()
+        now_ts = time.monotonic()
+        if not _cached_transcripts or (now_ts - _last_glob_ts) >= 3.0:
+            _cached_transcripts = all_transcripts()
+            _last_glob_ts = now_ts
+        current_files = _cached_transcripts
+
         for tp in current_files[:12]:
             cdir = os.path.dirname(os.path.dirname(os.path.dirname(tp)))
             cid = os.path.basename(cdir)
@@ -503,7 +550,8 @@ while True:
 
         for tp in current_files[:12]:
             try:
-                mtime = os.path.getmtime(tp)
+                st_cur = os.stat(tp)
+                mtime = st_cur.st_mtime
             except Exception:
                 continue
             cdir = os.path.dirname(os.path.dirname(os.path.dirname(tp)))
@@ -520,9 +568,21 @@ while True:
 
             is_sub_conv = bool(conv_meta.get(cid, {}).get("is_subagent", False))
 
-            try:
-                with open(tp, "r", encoding="utf-8", errors="replace") as f:
-                    for l in f:
+            cur_sig = (st_cur.st_mtime_ns, st_cur.st_size)
+            prev_sig, prev_off = transcript_tail_state.get(tp, (None, 0))
+            if cur_sig != prev_sig:
+                seek_pos = 0
+                if prev_sig is not None and st_cur.st_size >= prev_off and prev_off > 65536:
+                    seek_pos = prev_off - 65536
+                elif prev_sig is None and st_cur.st_size > 131072:
+                    seek_pos = st_cur.st_size - 131072
+                try:
+                    with open(tp, "rb") as fb:
+                        if seek_pos > 0:
+                            fb.seek(seek_pos)
+                            fb.readline()
+                        tail_chunk = fb.read().decode("utf-8", errors="replace")
+                    for l in tail_chunk.splitlines(True):
                         try:
                             o = json.loads(l)
                             sidx = o.get("step_index")
@@ -532,33 +592,37 @@ while True:
                                 format_step(cid, o)
                         except Exception:
                             pass
-            except Exception:
-                pass
+                    transcript_tail_state[tp] = (cur_sig, st_cur.st_size)
+                    _evict_bounded_caches()
+                except Exception:
+                    pass
 
             if not subagents_only or is_sub_conv:
-                for tl in glob.glob(os.path.join(cdir, ".system_generated", "tasks", "task-*.log")):
-                    try:
-                        sz = os.path.getsize(tl)
-                        prev = task_offsets.get(tl, 0)
-                        if tl not in task_offsets:
-                            task_offsets[tl] = 0
-                            prev = 0
-                            prefix_open = make_prefix(cid, "BG", C_YELLOW, "📂 STREAMING LOG   ", "📂 BG LOG  ")
-                            print_wrapped(prefix_open, os.path.basename(tl))
-                        if sz > prev:
-                            with open(tl, "r", encoding="utf-8", errors="replace") as tf:
-                                tf.seek(prev)
-                                chunk = tf.read()
-                                task_offsets[tl] = tf.tell()
-                            for tline in chunk.splitlines():
-                                tline_s = tline.strip()
-                                if tline_s:
-                                    prefix = make_prefix(cid, "BG", C_DIM, "📄 TASK OUTPUT     ", "📄 OUTPUT  ")
-                                    print_wrapped(prefix, tline_s)
-                    except Exception:
-                        pass
+                tasks_dir = os.path.join(cdir, ".system_generated", "tasks")
+                if os.path.isdir(tasks_dir):
+                    for tl in glob.glob(os.path.join(tasks_dir, "task-*.log")):
+                        try:
+                            sz = os.path.getsize(tl)
+                            prev = task_offsets.get(tl, 0)
+                            if tl not in task_offsets:
+                                task_offsets[tl] = 0
+                                prev = 0
+                                prefix_open = make_prefix(cid, "BG", C_YELLOW, "📂 STREAMING LOG   ", "📂 BG LOG  ")
+                                print_wrapped(prefix_open, os.path.basename(tl))
+                            if sz > prev:
+                                with open(tl, "r", encoding="utf-8", errors="replace") as tf:
+                                    tf.seek(prev)
+                                    chunk = tf.read()
+                                    task_offsets[tl] = tf.tell()
+                                for tline in chunk.splitlines():
+                                    tline_s = tline.strip()
+                                    if tline_s:
+                                        prefix = make_prefix(cid, "BG", C_DIM, "📄 TASK OUTPUT     ", "📄 OUTPUT  ")
+                                        print_wrapped(prefix, tline_s)
+                        except Exception:
+                            pass
 
-        time.sleep(0.4)
+        time.sleep(0.5)
     except (KeyboardInterrupt, BrokenPipeError, EOFError):
         label_stop = "Delegated Subagents Monitor" if subagents_only else "Unified Agent & Subagent Monitor"
         print(f"\n{C_CYAN}Stopped {label_stop}.{C_RESET}", flush=True)
