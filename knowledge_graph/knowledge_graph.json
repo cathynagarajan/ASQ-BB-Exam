@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-11-29T01:12:51.373945+00:00",
+    "generated_at": "2026-11-29T04:22:35.028649+00:00",
     "total_files_indexed": 148,
-    "total_nodes": 1348,
-    "total_edges": 3967,
+    "total_nodes": 1350,
+    "total_edges": 3972,
     "node_type_counts": {
       "chat_session": 6,
       "chat_turn": 48,
@@ -12,32 +12,31 @@
       "document_file": 92,
       "document_section": 588,
       "html_template": 1,
-      "topic_entity": 559
+      "topic_entity": 561
     }
   },
   "last_change_check": {
     "changed": true,
     "added": [],
     "modified": [
-      "chats/SHARED_SESSION_STATE.md",
-      "documents/QUESTION_BANK_LOG.md"
+      "chats/SHARED_SESSION_STATE.md"
     ],
     "removed": [],
-    "files_parsed": 1,
-    "files_cached_reused": 146,
+    "files_parsed": 0,
+    "files_cached_reused": 147,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 37,
-      "nodes_deleted": 26,
-      "edges_upserted": 50,
-      "edges_deleted": 43,
-      "wiki_pages_upserted": 1,
+      "nodes_upserted": 19,
+      "nodes_deleted": 9,
+      "edges_upserted": 27,
+      "edges_deleted": 18,
+      "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 3,
+      "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 1348,
-      "total_edges_in_db": 3967,
+      "total_nodes_in_db": 1350,
+      "total_edges_in_db": 3972,
       "total_files_tracked": 149
     }
   },
@@ -6056,7 +6055,7 @@
       "id": "topic:daily",
       "type": "topic_entity",
       "name": "daily",
-      "file_path": "Resume_And_Jobs/Job54_Cerebras_3ff4a790_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'daily' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "daily"
@@ -11168,7 +11167,7 @@
       "id": "topic:test",
       "type": "topic_entity",
       "name": "test",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
       "description": "Shared domain topic 'test' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "test"
@@ -11243,7 +11242,7 @@
       "id": "topic:sample",
       "type": "topic_entity",
       "name": "sample",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
       "description": "Shared domain topic 'sample' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "sample"
@@ -11883,7 +11882,7 @@
       "id": "topic:t-test",
       "type": "topic_entity",
       "name": "t-test",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
       "description": "Shared domain topic 't-test' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "t-test"
@@ -11995,7 +11994,7 @@
       "id": "topic:check",
       "type": "topic_entity",
       "name": "check",
-      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'check' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "check"
@@ -13687,7 +13686,7 @@
       "id": "topic:clean",
       "type": "topic_entity",
       "name": "clean",
-      "file_path": "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'clean' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "clean"
@@ -14708,7 +14707,7 @@
       "id": "topic:mean",
       "type": "topic_entity",
       "name": "mean",
-      "file_path": "documents/PValue_And_Cp_Cpk_Quick_Tables.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'mean' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "mean"
@@ -16944,6 +16943,16 @@
       }
     },
     {
+      "id": "topic:statistically",
+      "type": "topic_entity",
+      "name": "statistically",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'statistically' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "statistically"
+      }
+    },
+    {
       "id": "topic:round",
       "type": "topic_entity",
       "name": "round",
@@ -16954,13 +16963,13 @@
       }
     },
     {
-      "id": "topic:statistically",
+      "id": "topic:start",
       "type": "topic_entity",
-      "name": "statistically",
+      "name": "start",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'statistically' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'start' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "statistically"
+        "keyword": "start"
       }
     },
     {
@@ -16978,156 +16987,22 @@
       "type": "chat_session",
       "name": "Chat Session b6556366",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (2094 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session b6556366 (2098 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
         "short_id": "b6556366",
-        "turn_count": 2094,
+        "turn_count": 2098,
         "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
-          "chart",
           "task",
-          "round",
           "reject",
-          "statistically",
-          "process",
-          "sample",
-          "correct"
-        ]
-      }
-    },
-    {
-      "id": "topic:sampling",
-      "type": "topic_entity",
-      "name": "sampling",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'sampling' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "sampling"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S5788",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S5788 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S5788] Super crisp and fast \u2014 here is **`Round 74 (Q971\u2013Q980)`** (`105` total for Saturday!) so we can grade, commit to Git, and let you restart Zed cleanly! --- ### Round 74 (`Q971\u2013Q980`) \u2014 Fast `100%` Pure Revision Finale **Q",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 5788,
-        "role": "assistant",
-        "created_at": "2026-11-29T01:00:34Z",
-        "content_excerpt": "Super crisp and fast \u2014 here is **`Round 74 (Q971\u2013Q980)`** (`105` total for Saturday!) so we can grade, commit to Git, and let you restart Zed cleanly!\n\n---\n\n### Round 74 (`Q971\u2013Q980`) \u2014 Fast `100%` Pure Revision Finale\n\n**Q971.** A call center has ONLY an **Upper Specification Limit (`USL = 120 seconds` max hold time)** and **NO Lower Specification Limit (`LSL`)**. Which capability index can be validly calculated?\n- A) Both `Cp` and `Cpk`\n- B) `Cpk` (`Cpu`) ONLY\n- C) `Cp` ONLY\n- D) Neither `Cp` nor `Cpk`\n\n**Q972.** Which statement is a proper, measurable **Critical-to-Quality (`CTQ`)** requirement?\n- A) \"Deliver shipments faster\"\n- B) \"Keep customers satisfied\"\n- C) \"`99%` of truckloads arrive within a `+/- 30-minute` dock window\"\n- D) \"Improve carrier communication\"\n\n**Q973.** Every day, ",
-        "topics": [
           "chart",
-          "sampling",
-          "t-test",
-          "test"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S5789",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S5789 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S5789] b,c,b,c,a,c,b,b,b,a",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 5789,
-        "role": "user",
-        "created_at": "2026-11-29T01:02:48Z",
-        "content_excerpt": "b,c,b,c,a,c,b,b,b,a",
-        "topics": []
-      }
-    },
-    {
-      "id": "topic:saturday",
-      "type": "topic_entity",
-      "name": "saturday",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'saturday' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "saturday"
-      }
-    },
-    {
-      "id": "topic:asq-bb-exam",
-      "type": "topic_entity",
-      "name": "asq-bb-exam",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "asq-bb-exam"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S5799",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S5799 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S5799] **`10 / 10` (`100.0%`) PERFECT SWEEP, Cathy \u2014 BACK-TO-BACK `90%` + `100%` (`19 / 20` = `95.0%`)!!** ### Saturday `2026-11-28` Final Scoreboard - **Round 74 (`Q971\u2013Q980`):** **`10 / 10` (`100.0%`)** \u2014 zero misses! Every s",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 5799,
-        "role": "assistant",
-        "created_at": "2026-11-29T01:03:55Z",
-        "content_excerpt": "**`10 / 10` (`100.0%`) PERFECT SWEEP, Cathy \u2014 BACK-TO-BACK `90%` + `100%` (`19 / 20` = `95.0%`)!!**\n\n### Saturday `2026-11-28` Final Scoreboard\n- **Round 74 (`Q971\u2013Q980`):** **`10 / 10` (`100.0%`)** \u2014 zero misses! Every single slip (`One-Sided Cpk`, `CTQ`, `np`-chart, `c`-chart, `Stratified`, `%Contribution`, `Cp/Cpk` shift, `2-Proportion Z`, `Kruskal-Wallis`, `Type I alpha`) **LOCKED IN!**\n- **Saturday Antigravity Run (`Rounds 67\u201374 | Q901\u2013Q980`):** **`69 / 80` (`86.3%`!!)** (`7/10`, `10/10`, `9/10`, `8/10`, `8/10`, `8/10`, `9/10`, `10/10`)\n- **Saturday Combined Total (`80` Antigravity + `25` Copilot):** **`90 / 105` (`85.7%`!!)** \u2014 **`100+` DAILY GOAL SMASHED!!**\n- **New Lifetime Cumulative Score:** **`1,059 / 1,320` = `80.2%` ALL-TIME HIGH!!**\n- **Saturday Job Sprint:** **`10` submissio",
-        "topics": [
-          "saturday",
-          "antigravity",
-          "asq-bb-exam",
-          "chart"
-        ]
-      }
-    },
-    {
-      "id": "topic:finish",
-      "type": "topic_entity",
-      "name": "finish",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'finish' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "finish"
-      }
-    },
-    {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
-      }
-    },
-    {
-      "id": "topic:still",
-      "type": "topic_entity",
-      "name": "still",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'still' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "still"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S5800",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S5800 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S5800] we still have to finish 20 more right?",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 5800,
-        "role": "user",
-        "created_at": "2026-11-29T01:04:15Z",
-        "content_excerpt": "we still have to finish 20 more right?",
-        "topics": [
-          "finish",
-          "right",
-          "still"
+          "statistically",
+          "round",
+          "mean",
+          "start",
+          "correct"
         ]
       }
     },
@@ -17361,6 +17236,105 @@
       }
     },
     {
+      "id": "topic:pass",
+      "type": "topic_entity",
+      "name": "pass",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'pass' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "pass"
+      }
+    },
+    {
+      "id": "topic:range",
+      "type": "topic_entity",
+      "name": "range",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'range' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "range"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S5814",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S5814 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S5814] **`Q1,000` SMASHED, Cathy!! YOU JUST HIT AN ALL-TIME 100-QUESTION MARATHON RECORD OF `85.0%`!!** ### Historic `Q1,000` Saturday Scoreboard - **Round 76 (`Q991\u2013Q1000`):** **`8 / 10` (`80.0%`)** \u2014 NAILED **`Q1,000`** (`Re-",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 5814,
+        "role": "assistant",
+        "created_at": "2026-11-29T01:12:56Z",
+        "content_excerpt": "**`Q1,000` SMASHED, Cathy!! YOU JUST HIT AN ALL-TIME 100-QUESTION MARATHON RECORD OF `85.0%`!!**\n\n### Historic `Q1,000` Saturday Scoreboard\n- **Round 76 (`Q991\u2013Q1000`):** **`8 / 10` (`80.0%`)** \u2014 NAILED **`Q1,000`** (`Re-center mean first`), **`P = 0.003` Reject `H0` (`Q991`)**, **`P = 0.340` Fail to Reject (`Q992`)**, **CPM Forward Pass `MAX` (`Q993`)**, **`R-squared = 64%` (`Q995`)**, **CLT Standard Error `3.0 g` (`Q997`)**, **Bimodal (`Q998`)**, and **`X-bar / S` (`Q999`)**!\n- **Saturday `100`-Question Antigravity Marathon (`Q901\u2013Q1000`):** **`85 / 100` (`85.0%`!!)**\n  - **Your 3-Day 100-Q Marathon Trend:** Thanksgiving **`80.0%`** -> Black Friday **`82.0%`** -> Saturday **`85.0%`**!!\n- **Saturday Combined Total (`100` Antigravity + `25` Copilot):** **`106 / 125` (`84.8%`!!)**\n- **New L",
+        "topics": [
+          "task",
+          "mean",
+          "pass",
+          "range"
+        ]
+      }
+    },
+    {
+      "id": "topic:commit",
+      "type": "topic_entity",
+      "name": "commit",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'commit' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "commit"
+      }
+    },
+    {
+      "id": "topic:rebooting",
+      "type": "topic_entity",
+      "name": "rebooting",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'rebooting' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "rebooting"
+      }
+    },
+    {
+      "id": "topic:update",
+      "type": "topic_entity",
+      "name": "update",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'update' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "update"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S5815",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S5815 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S5815] commit, rebooting, update KG",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 5815,
+        "role": "user",
+        "created_at": "2026-11-29T01:14:39Z",
+        "content_excerpt": "commit, rebooting, update KG",
+        "topics": [
+          "commit",
+          "rebooting",
+          "update"
+        ]
+      }
+    },
+    {
+      "id": "topic:asq-bb-exam",
+      "type": "topic_entity",
+      "name": "asq-bb-exam",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "asq-bb-exam"
+      }
+    },
+    {
       "id": "topic:home",
       "type": "topic_entity",
       "name": "home",
@@ -17368,6 +17342,66 @@
       "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "home"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S5818",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S5818 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S5818] **100% Green Light to Reboot, Cathy!** Everything is already committed, pushed, and verified clean: - **Git (`main` = `origin/main`):** **`f1e5d1d`** \u2014 clean working tree (`0` uncommitted changes) - **Knowledge Graph & V",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 5818,
+        "role": "assistant",
+        "created_at": "2026-11-29T01:14:48Z",
+        "content_excerpt": "**100% Green Light to Reboot, Cathy!** Everything is already committed, pushed, and verified clean:\n- **Git (`main` = `origin/main`):** **`f1e5d1d`** \u2014 clean working tree (`0` uncommitted changes)\n- **Knowledge Graph & VectorDB Synced:** **`148` files indexed**, **`1,348` nodes**, **`3,967` edges**, **`1,348` vectors** (`kg_vectors_asq_bb_exam`)\n- **State Locked:** **`Q1\u2013Q1,000`** (`1,075 / 1,340 = 80.2%`) + **`10` Saturday job submissions** (`103` Active) safely saved in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md) and [QUESTION_BANK_LOG.md](file:///home/krithika/workspace/ASQ-BB-Exam/documents/QUESTION_BANK_LOG.md).\n\nGo ahead and reboot safely, enjoy your idli dinner, and see you on the other side!",
+        "topics": [
+          "asq-bb-exam",
+          "clean",
+          "home",
+          "krithika"
+        ]
+      }
+    },
+    {
+      "id": "topic:looking",
+      "type": "topic_entity",
+      "name": "looking",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'looking' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "looking"
+      }
+    },
+    {
+      "id": "topic:ruhs",
+      "type": "topic_entity",
+      "name": "ruhs",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'ruhs' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "ruhs"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S5819",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S5819 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S5819] hey for Sahar EMT, he is also looking for ER tech job at RUHS , can you pls do a daily check on that",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 5819,
+        "role": "user",
+        "created_at": "2026-11-29T04:18:58Z",
+        "content_excerpt": "hey for Sahar EMT, he is also looking for ER tech job at RUHS , can you pls do a daily check on that",
+        "topics": [
+          "check",
+          "daily",
+          "looking",
+          "ruhs"
+        ]
       }
     },
     {
@@ -17866,16 +17900,6 @@
       "description": "Shared domain topic 'everything' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "everything"
-      }
-    },
-    {
-      "id": "topic:commit",
-      "type": "topic_entity",
-      "name": "commit",
-      "file_path": "chats/transcript_6e8422d1.jsonl",
-      "description": "Shared domain topic 'commit' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "commit"
       }
     },
     {
@@ -47180,26 +47204,10 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:chart",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 25
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
       "target": "topic:task",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 17
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:round",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 13
+        "count": 27
       }
     },
     {
@@ -47207,7 +47215,15 @@
       "target": "topic:reject",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 12
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:chart",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 13
       }
     },
     {
@@ -47220,7 +47236,15 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:process",
+      "target": "topic:round",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:mean",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 10
@@ -47228,7 +47252,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:sample",
+      "target": "topic:start",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 10
@@ -47246,124 +47270,6 @@
       "source": "chat_session:b6556366",
       "target": "doc:documents/QUESTION_BANK_LOG.md",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S5788",
-      "target": "topic:chart",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5788",
-      "target": "topic:sampling",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5788",
-      "target": "topic:t-test",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5788",
-      "target": "topic:test",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S5788",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S5789",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S5799",
-      "target": "topic:saturday",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5799",
-      "target": "topic:antigravity",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5799",
-      "target": "topic:asq-bb-exam",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5799",
-      "target": "topic:chart",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S5799",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S5799",
-      "target": "doc:documents/QUESTION_BANK_LOG.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S5800",
-      "target": "topic:finish",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5800",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S5800",
-      "target": "topic:still",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S5800",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -47587,6 +47493,162 @@
     {
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S5808",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S5814",
+      "target": "topic:task",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5814",
+      "target": "topic:mean",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5814",
+      "target": "topic:pass",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5814",
+      "target": "topic:range",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S5814",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S5814",
+      "target": "doc:documents/QUESTION_BANK_LOG.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S5815",
+      "target": "topic:commit",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5815",
+      "target": "topic:rebooting",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5815",
+      "target": "topic:update",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S5815",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S5818",
+      "target": "topic:asq-bb-exam",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5818",
+      "target": "topic:clean",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5818",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5818",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S5818",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S5818",
+      "target": "doc:documents/QUESTION_BANK_LOG.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S5819",
+      "target": "topic:check",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5819",
+      "target": "topic:daily",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5819",
+      "target": "topic:looking",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S5819",
+      "target": "topic:ruhs",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S5819",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -49119,7 +49181,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "eab5c794b44a91b2650f3bf4c4f59e372c0bc4c251aa65a8d3811a385b212b3a",
+    "chats/SHARED_SESSION_STATE.md": "188f8b9a0bf26ef412714eb12c9abbefa5ed79df9591dd091809bb8ae1115824",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -49136,6 +49198,6 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
-    "repo.md": "58a0ec600b2761ba82e884899e1217d0dfeabfc3ef10b6c2f997893bf443f51f"
+    "repo.md": "33f039ba21f815509a4460718853f60df94796309d739af47f31794965a4d208"
   }
 }
