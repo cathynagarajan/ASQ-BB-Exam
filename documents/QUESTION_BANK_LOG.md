@@ -754,3 +754,16 @@
 - `Q1158` (`V.A.1` Hidden Factory exposed by Rolled Throughput Yield RTY): `C` (`✅`)
 - `Q1159` (`V.E.1` Bayes' Theorem 2-Machine — 28 / (12 + 28) = 70%): `B` (`✅` — NAILED!)
 - `Q1160` (`V.B.2` Stratified random sampling — 20 from EACH precision grade): `D` (`✅`)
+
+
+## Round 93 Completed — Measure Mastery (`Q1161`–`Q1170` — 2026-11-30 | Score: `8/10 = 80.0%` | Monday `61/70 = 87.1%`! | Cumulative: `1,247 / 1,545 = 80.7%`)
+- `Q1161` (`V.D.2` CLT Square-Root Law — 1/4 error -> 4^2 = 16x sample size): `C` (`✅` — FIXED!)
+- `Q1162` (`V.E.2` Standard Normal Z-score — (51.5 - 50.0) / 0.5 = +3.0): `B` (`✅`)
+- `Q1163` (`V.D.3` Box Plot IQR = Q3 - Q1 = 34 - 22 = 12; middle 50%): Picked `B` (6) vs. Correct `A` (12) (`❌` — subtracted Median - Q1 instead of Q3 - Q1, taught!)
+- `Q1164` (`V.C.2` Nested Gage R&R for destructive testing): `D` (`✅`)
+- `Q1165` (`V.C.2` Gage R&R %Tolerance for inspection against USL - LSL): `B` (`✅`)
+- `Q1166` (`V.A.1` VSM Bottleneck Step 3 = 6.2 min > Takt 5.0 min): `C` (`✅`)
+- `Q1167` (`V.F.5` DPU = 20 / 200 = 0.10 vs DPMO): Picked `D` (100,000) vs. Correct `A` (0.10) (`❌` — multiplied by 1,000,000 like DPMO, taught!)
+- `Q1168` (`V.E.1` Complement Rule "At Least One" — 1 - 0.90^3 = 27.1%): `D` (`✅` — guessed, taught & scheduled for Round 94!)
+- `Q1169` (`V.E.2` Empirical Rule 2-Tail outside +/- 2 sigma = 5.0%): `B` (`✅`)
+- `Q1170` (`V.F.3` Cp = (32 - 20) / (6 * 1.0) = 2.00): `A` (`✅`)
