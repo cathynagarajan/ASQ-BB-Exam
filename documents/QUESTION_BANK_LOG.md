@@ -793,3 +793,16 @@
 - `Q1188` (`V.D.1` Scatter plot for two paired continuous variables X and Y): `C` (`✅`)
 - `Q1189` (`V.B.2` Stratified random sampling — 10 from EVERY SINGLE ONE of 12 lines): Picked `C` Systematic vs. Correct `B` Stratified (`❌` — fatigue slip at Q90, taught!)
 - `Q1190` (`V.D.2` CLT — sample means X-bar with n=40 become approx Normal even from skewed data): Picked `B` vs. Correct `A` (`❌` — taught!)
+
+
+## Round 96 Completed — Monday 100-Question Finale (`Q1191`–`Q1200` — 2026-11-30 | Score: `6/10 = 60.0%` | MONDAY GRAND TOTAL: `84 / 100 = 84.0%`!! | Cumulative: `1,270 / 1,575 = 80.6%`)
+- `Q1191` (`V.F.5` Z_lt = 3*1.50 = 4.5 sigma; Z_st = 4.5 + 1.5 = 6.0 sigma): `C` (`✅` — FIXED!)
+- `Q1192` (`V.F.5` Z_st = 3*1.67 = 5.0 sigma): `A` (`✅` — FIXED!)
+- `Q1193` (`V.D.2` CLT — sample averages X-bar n=36 become Approximately Normal): Picked `A` Uniform vs. Correct `D` Approximately Normal (`❌` — taught!)
+- `Q1194` (`V.D.2` CLT Mean = 50 lb; SE = sigma / sqrt(n) = 6 / 6 = 1.0 lb): `B` (`✅` — guessed, clarified sigma/sqrt(n) not mu/sqrt(n)!)
+- `Q1195` (`V.E.2` Binomial Expected Mean = 250 * 0.04 = 10): `C` (`✅`)
+- `Q1196` (`V.C.2` Precision vs Accuracy — tight cluster off bullseye = High precision, low accuracy): Picked `B` (first time seeing) vs. Correct `A` (`❌` — 4-row Precision vs Accuracy table provided!)
+- `Q1197` (`V.B.1` NOIR Ordinal — 1=Poor to 4=Excellent ranked order): Picked `A` Nominal vs. Correct `D` Ordinal (`❌` — taught!)
+- `Q1198` (`V.F.5` DPMO = 0.02 * 1,000,000 = 20,000): `B` (`✅`)
+- `Q1199` (`V.E.2` Empirical Rule +/- 3 sigma = 99.7%): Picked `B` (95.4%) vs. Correct `C` (99.7%) (`❌` — fatigue slip at Q100, taught!)
+- `Q1200` (`V.A.2` VSM 36 hrs waiting in silo = NVA waste): `A` (`✅`)
