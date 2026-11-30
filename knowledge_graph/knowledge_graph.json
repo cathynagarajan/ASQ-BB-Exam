@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-11-30T18:19:41.898321+00:00",
+    "generated_at": "2026-11-30T18:44:34.268946+00:00",
     "total_files_indexed": 174,
-    "total_nodes": 1588,
-    "total_edges": 5045,
+    "total_nodes": 1587,
+    "total_edges": 5039,
     "node_type_counts": {
       "chat_session": 6,
       "chat_turn": 48,
@@ -12,7 +12,7 @@
       "document_file": 118,
       "document_section": 758,
       "html_template": 1,
-      "topic_entity": 603
+      "topic_entity": 602
     }
   },
   "last_change_check": {
@@ -28,15 +28,15 @@
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
       "nodes_upserted": 16,
-      "nodes_deleted": 8,
-      "edges_upserted": 34,
-      "edges_deleted": 16,
+      "nodes_deleted": 14,
+      "edges_upserted": 24,
+      "edges_deleted": 26,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
       "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 1588,
-      "total_edges_in_db": 5045,
+      "total_nodes_in_db": 1587,
+      "total_edges_in_db": 5039,
       "total_files_tracked": 175
     }
   },
@@ -16901,7 +16901,7 @@
       "id": "topic:bonus",
       "type": "topic_entity",
       "name": "bonus",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'bonus' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "bonus"
@@ -19801,16 +19801,6 @@
       }
     },
     {
-      "id": "topic:remote",
-      "type": "topic_entity",
-      "name": "remote",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'remote' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "remote"
-      }
-    },
-    {
       "id": "topic:rejected",
       "type": "topic_entity",
       "name": "rejected",
@@ -19818,6 +19808,16 @@
       "description": "Shared domain topic 'rejected' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "rejected"
+      }
+    },
+    {
+      "id": "topic:remote",
+      "type": "topic_entity",
+      "name": "remote",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'remote' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "remote"
       }
     },
     {
@@ -19838,8 +19838,8 @@
           "pure",
           "active",
           "tailored",
-          "remote",
           "rejected",
+          "remote",
           "bonus"
         ]
       }
@@ -20085,16 +20085,6 @@
       }
     },
     {
-      "id": "topic:coreweave",
-      "type": "topic_entity",
-      "name": "coreweave",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'coreweave' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "coreweave"
-      }
-    },
-    {
       "id": "topic:jobs",
       "type": "topic_entity",
       "name": "jobs",
@@ -20102,6 +20092,16 @@
       "description": "Shared domain topic 'jobs' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "jobs"
+      }
+    },
+    {
+      "id": "topic:monday",
+      "type": "topic_entity",
+      "name": "monday",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'monday' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "monday"
       }
     },
     {
@@ -20115,206 +20115,36 @@
       }
     },
     {
+      "id": "topic:senior",
+      "type": "topic_entity",
+      "name": "senior",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'senior' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "senior"
+      }
+    },
+    {
       "id": "chat_session:b6556366",
       "type": "chat_session",
       "name": "Chat Session b6556366",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (2517 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session b6556366 (2521 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
         "short_id": "b6556366",
-        "turn_count": 2517,
+        "turn_count": 2521,
         "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
-          "manager",
           "remote",
+          "manager",
           "full-time",
-          "coreweave",
           "jobs",
+          "monday",
           "google",
-          "supply",
+          "senior",
           "planning"
-        ]
-      }
-    },
-    {
-      "id": "topic:lumentum",
-      "type": "topic_entity",
-      "name": "lumentum",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'lumentum' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "lumentum"
-      }
-    },
-    {
-      "id": "topic:next",
-      "type": "topic_entity",
-      "name": "next",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'next' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "next"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6660",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6660 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S6660] Good check, **Cathy** \u2014 here is the exact scorecard for today so nothing gets mixed up: 1. **CoreWeave (BOTH roles):** - **CoreWeave `4732148006`** (*Global Supply Manager*, Sunnyvale) \u2014 **Submitted** (screenshot confirm",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6660,
-        "role": "assistant",
-        "created_at": "2026-11-30T17:54:07Z",
-        "content_excerpt": "Good check, **Cathy** \u2014 here is the exact scorecard for today so nothing gets mixed up:\n\n1. **CoreWeave (BOTH roles):**\n   - **CoreWeave `4732148006`** (*Global Supply Manager*, Sunnyvale) \u2014 **Submitted** (screenshot confirmed!).\n   - **CoreWeave `4731381006`** (*Procurement Operations & MEP Delivery Manager*, Sunnyvale) \u2014 I logged this one when you came back from your call and said `\"next pls\"`. *(Quick double-check: did you submit that 2nd CoreWeave role before saying `\"next pls\"`? If not, no worries at all \u2014 I can re-drop the link for you right now!)*\n2. **Lumentum (`20261581`):**\n   - When I read the **full** Lumentum JD before writing your resume, I caught that it was a **semiconductor wafer-fab people-manager role** (*\"Lead the planning team... coach and develop planners\"*), so I **s",
-        "topics": [
-          "coreweave",
-          "lumentum",
-          "manager",
-          "next"
-        ]
-      }
-    },
-    {
-      "id": "topic:apply",
-      "type": "topic_entity",
-      "name": "apply",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "apply"
-      }
-    },
-    {
-      "id": "topic:coreweacve",
-      "type": "topic_entity",
-      "name": "coreweacve",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'coreweacve' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "coreweacve"
-      }
-    },
-    {
-      "id": "topic:didnt",
-      "type": "topic_entity",
-      "name": "didnt",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'didnt' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "didnt"
-      }
-    },
-    {
-      "id": "topic:today",
-      "type": "topic_entity",
-      "name": "today",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "today"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6661",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6661 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S6661] i didnt apply to any coreweacve today",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6661,
-        "role": "user",
-        "created_at": "2026-11-30T17:54:57Z",
-        "content_excerpt": "i didnt apply to any coreweacve today",
-        "topics": [
-          "apply",
-          "coreweacve",
-          "didnt",
-          "today"
-        ]
-      }
-    },
-    {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
-      }
-    },
-    {
-      "id": "topic:amat",
-      "type": "topic_entity",
-      "name": "amat",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'amat' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "amat"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6666",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6666 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S6666] Thank you for catching that, **Cathy** \u2014 I checked your screenshots from this morning, and here is the 100% verified truth: - **CoreWeave #1 (`4732148006` \u2014 *Global Supply Manager*):** You **DID** submit this one at `8:5",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6666,
-        "role": "assistant",
-        "created_at": "2026-11-30T17:55:38Z",
-        "content_excerpt": "Thank you for catching that, **Cathy** \u2014 I checked your screenshots from this morning, and here is the 100% verified truth:\n\n- **CoreWeave #1 (`4732148006` \u2014 *Global Supply Manager*):** You **DID** submit this one at `8:59 AM PST` right before your call (you uploaded the CoreWeave *\"Thank you for your applying to CoreWeave. Your application is under review.\"* screenshot!).\n- **CoreWeave #2 (`4731381006` \u2014 *Procurement Operations & MEP Delivery Manager*):** You did **NOT** submit this one yet (you went on your call right as I sent it!). I just removed it from the submitted log (`c7c7570`) so every single entry stays 100% screenshot-verified:\n  - **Corrected Monday Score:** **`6` confirmed today** (`PsiQuantum`, `Google Spares PM III`, `CoreWeave Global Supply`, `SB Energy`, `AMAT R2628748`,",
-        "topics": [
-          "coreweave",
-          "right",
-          "manager",
-          "amat"
-        ]
-      }
-    },
-    {
-      "id": "topic:tenstorrent",
-      "type": "topic_entity",
-      "name": "tenstorrent",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'tenstorrent' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "tenstorrent"
-      }
-    },
-    {
-      "id": "topic:docx",
-      "type": "topic_entity",
-      "name": "docx",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'docx' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "docx"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6672",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6672 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S6672] **`#125` (CoreWeave Procurement Ops `4731381006`) \u2014 Screenshot-Confirmed, Logged & Synced (`dd88e87`)!** - **Monday Progress:** **`7` confirmed today** (`146` unique tracked = **`118` Active (`80.8%`)** | `28` Closed/Rej",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6672,
-        "role": "assistant",
-        "created_at": "2026-11-30T17:58:04Z",
-        "content_excerpt": "**`#125` (CoreWeave Procurement Ops `4731381006`) \u2014 Screenshot-Confirmed, Logged & Synced (`dd88e87`)!**\n- **Monday Progress:** **`7` confirmed today** (`146` unique tracked = **`118` Active (`80.8%`)** | `28` Closed/Rejected; `2` Active at CoreWeave; KG synced: `1,552` nodes | `4,914` edges | `1,552` vectors).\n\n---\n\n### Up Next (`#8` Today \u2014 Ready to Submit!): **Tenstorrent** *(Watchlist Pick!)* \u2014 *Sr. Strategic Sourcing Manager, Engineering Infrastructure* (`5227927007`)\n- **Location:** Santa Clara, CA (`~11 mi` \u2014 Hybrid or Remote) | **Comp:** **`100K\u2013500K USD`** TC (level-flexible, ZERO travel, ZERO knockouts)\n- **Direct Link:** [Apply on Tenstorrent](https://job-boards.greenhouse.io/tenstorrent/jobs/5227927007)\n- **Already-Built Resume:** [Job125_Tenstorrent_5227927007_Krithika_Nagaraj",
-        "topics": [
-          "tenstorrent",
-          "active",
-          "coreweave",
-          "docx"
         ]
       }
     },
@@ -20436,6 +20266,16 @@
           "redacted_credit_card",
           "submitted"
         ]
+      }
+    },
+    {
+      "id": "topic:apply",
+      "type": "topic_entity",
+      "name": "apply",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "apply"
       }
     },
     {
@@ -20604,6 +20444,174 @@
           "alerts",
           "asq-bb-exam",
           "documents"
+        ]
+      }
+    },
+    {
+      "id": "topic:equity",
+      "type": "topic_entity",
+      "name": "equity",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'equity' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "equity"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S6721",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S6721 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S6721] **`10 / 10` MONDAY COMPLETE BEFORE 10:20 AM PST \u2014 Logged & Synced (`5f85d1b`)!** ### Monday `2026-11-30` Screenshot-Confirmed Scoreboard (`10` Roles Across `8` Companies!) | # | Company & Role | Location | Base / Comp (`",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 6721,
+        "role": "assistant",
+        "created_at": "2026-11-30T18:19:47Z",
+        "content_excerpt": "**`10 / 10` MONDAY COMPLETE BEFORE 10:20 AM PST \u2014 Logged & Synced (`5f85d1b`)!**\n\n### Monday `2026-11-30` Screenshot-Confirmed Scoreboard (`10` Roles Across `8` Companies!)\n| # | Company & Role | Location | Base / Comp (`USD`) | Status |\n| :-: | :--- | :--- | :--- | :--- |\n| `1` | **PsiQuantum** \u2014 *Senior Operations Planning Analyst* (`8203718003`) | Milpitas, CA (`~12 mi`) | `138K\u2013162.1K USD` + equity | *Application Received* |\n| `2` | **Google** \u2014 *PM III, Spares Management, Data Center Equipment* (`105661674035258054`) | Sunnyvale, CA (`~9 mi`) | `159K\u2013230K USD` + bonus/RSUs | *Submitted* |\n| `3` | **CoreWeave** \u2014 *Global Supply Manager* (`4732148006`) | Sunnyvale, CA (`~9 mi`, Hybrid) | `134K\u2013179K USD` + bonus/equity | *Under Review* |\n| `4` | **SB Energy** \u2014 *Sr. Sourcing Manager, Ele",
+        "topics": [
+          "bonus",
+          "manager",
+          "monday",
+          "equity"
+        ]
+      }
+    },
+    {
+      "id": "topic:fuel",
+      "type": "topic_entity",
+      "name": "fuel",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'fuel' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "fuel"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S6722",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S6722 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S6722] monday fuel",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 6722,
+        "role": "user",
+        "created_at": "2026-11-30T18:20:53Z",
+        "content_excerpt": "monday fuel",
+        "topics": [
+          "fuel",
+          "monday"
+        ]
+      }
+    },
+    {
+      "id": "topic:december",
+      "type": "topic_entity",
+      "name": "december",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'december' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "december"
+      }
+    },
+    {
+      "id": "topic:intermodal",
+      "type": "topic_entity",
+      "name": "intermodal",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'intermodal' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "intermodal"
+      }
+    },
+    {
+      "id": "topic:november",
+      "type": "topic_entity",
+      "name": "november",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'november' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "november"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S6739",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S6739 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S6739] Here is your live **Monday Fuel Report** for **Week of November 30, 2026** (all three Monday sources verified live and saved to [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 6739,
+        "role": "assistant",
+        "created_at": "2026-11-30T18:22:11Z",
+        "content_excerpt": "Here is your live **Monday Fuel Report** for **Week of November 30, 2026** (all three Monday sources verified live and saved to [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html)):\n\n| Carrier / Source | Category | Effective Date | Avg. OHD Price | Rate / Price | vs. Last Week / Month |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **Oceanex** | Full Load TL2 (`10,000 \u2013 54,999 lbs`) | **November 30, 2026** | \u2014 | **`108.5%`** | Down from `114.2%` |\n| **CN 7404** *(Current)* | Intra-Canada (Weekly Intermodal) | **November 30, 2026** | `5.695 USD` | **`36.04%`** | Down from `37.88%` |\n| **CN 7405** *(December)* | Intra-Canada (Monthly Intermodal) | **December 2026** | `6.252 USD` | **`40.18%`** | Down from `40.64%` (Nov) |\n| **Bison Transport** | In",
+        "topics": [
+          "december",
+          "fuel",
+          "intermodal",
+          "november"
+        ]
+      }
+    },
+    {
+      "id": "topic:application",
+      "type": "topic_entity",
+      "name": "application",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'application' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "application"
+      }
+    },
+    {
+      "id": "topic:broadcom",
+      "type": "topic_entity",
+      "name": "broadcom",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'broadcom' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "broadcom"
+      }
+    },
+    {
+      "id": "topic:redacted_email",
+      "type": "topic_entity",
+      "name": "redacted_email",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'redacted_email' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "redacted_email"
+      }
+    },
+    {
+      "id": "topic:thank",
+      "type": "topic_entity",
+      "name": "thank",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "thank"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S6740",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S6740 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S6740] Thank you again for your application Workday NoReply Broadcom<[REDACTED_EMAIL]> [REDACTED_EMAIL] Dear Cathy NAGARAJAN , We\u2019d like to thank you again for submitting your application for R027991 - Business Development, Pur",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 6740,
+        "role": "user",
+        "created_at": "2026-11-30T18:44:06Z",
+        "content_excerpt": "Thank you again for your application\nWorkday NoReply Broadcom<[REDACTED_EMAIL]>\n[REDACTED_EMAIL]\n\nDear Cathy NAGARAJAN ,\n\nWe\u2019d like to thank you again for submitting your application for R027991 - Business Development, Purchasing & Vendor Relations Manager. We regret to inform you that we've decided to proceed with another candidate.\n\nWe are always seeking talented individuals to join the team, and encourage you to check back frequently for future job openings by clicking on 'Jobs at Broadcom' button.",
+        "topics": [
+          "application",
+          "broadcom",
+          "redacted_email",
+          "thank"
         ]
       }
     },
@@ -21076,16 +21084,6 @@
       }
     },
     {
-      "id": "topic:december",
-      "type": "topic_entity",
-      "name": "december",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'december' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "december"
-      }
-    },
-    {
       "id": "chat_turn:4dda7faa:S272",
       "type": "chat_turn",
       "name": "Chat 4dda7faa Turn S272 (assistant)",
@@ -21163,16 +21161,6 @@
           "krithika",
           "workspace"
         ]
-      }
-    },
-    {
-      "id": "topic:fuel",
-      "type": "topic_entity",
-      "name": "fuel",
-      "file_path": "chats/transcript_2b8bc1fe.jsonl",
-      "description": "Shared domain topic 'fuel' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "fuel"
       }
     },
     {
@@ -58237,18 +58225,18 @@
     },
     {
       "source": "chat_session:SHAREDSE",
-      "target": "topic:remote",
+      "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 56
+        "count": 57
       }
     },
     {
       "source": "chat_session:SHAREDSE",
-      "target": "topic:rejected",
+      "target": "topic:remote",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 55
+        "count": 56
       }
     },
     {
@@ -58541,15 +58529,15 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:manager",
+      "target": "topic:remote",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 33
+        "count": 34
       }
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:remote",
+      "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 33
@@ -58565,14 +58553,6 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:coreweave",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 21
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
       "target": "topic:jobs",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -58581,18 +58561,26 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:google",
+      "target": "topic:monday",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 18
+        "count": 19
       }
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:supply",
+      "target": "topic:google",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 18
+        "count": 15
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:senior",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
       }
     },
     {
@@ -58600,20 +58588,8 @@
       "target": "topic:planning",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 17
+        "count": 14
       }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "doc_file:Resume_And_Jobs/Job122_CoreWeave_4731381006_Krithika_Nagarajan_Resume.docx",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "doc_file:Resume_And_Jobs/Job125_Tenstorrent_5227927007_Krithika_Nagarajan_Resume.docx",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
     },
     {
       "source": "chat_session:b6556366",
@@ -58624,170 +58600,6 @@
     {
       "source": "chat_session:b6556366",
       "target": "doc_file:Resume_And_Jobs/Job128_Stripe_8158082_Krithika_Nagarajan_Resume.docx",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6660",
-      "target": "topic:coreweave",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 7
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6660",
-      "target": "topic:lumentum",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6660",
-      "target": "topic:manager",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6660",
-      "target": "topic:next",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6660",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6661",
-      "target": "topic:apply",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6661",
-      "target": "topic:coreweacve",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6661",
-      "target": "topic:didnt",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6661",
-      "target": "topic:today",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6661",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6666",
-      "target": "topic:coreweave",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6666",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6666",
-      "target": "topic:manager",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6666",
-      "target": "topic:amat",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6666",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6666",
-      "target": "doc_file:Resume_And_Jobs/Job122_CoreWeave_4731381006_Krithika_Nagarajan_Resume.docx",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6672",
-      "target": "topic:tenstorrent",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6672",
-      "target": "topic:active",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6672",
-      "target": "topic:coreweave",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6672",
-      "target": "topic:docx",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6672",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6672",
-      "target": "doc_file:Resume_And_Jobs/Job125_Tenstorrent_5227927007_Krithika_Nagarajan_Resume.docx",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
@@ -59096,6 +58908,142 @@
     {
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S6715",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6721",
+      "target": "topic:bonus",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6721",
+      "target": "topic:manager",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6721",
+      "target": "topic:monday",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6721",
+      "target": "topic:equity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S6721",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6722",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6722",
+      "target": "topic:monday",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S6722",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6739",
+      "target": "topic:december",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6739",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6739",
+      "target": "topic:intermodal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6739",
+      "target": "topic:november",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S6739",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6740",
+      "target": "topic:application",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6740",
+      "target": "topic:broadcom",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6740",
+      "target": "topic:redacted_email",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6740",
+      "target": "topic:thank",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S6740",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -60654,7 +60602,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "92c9bd5df5b2259a9f1b993b5d6fe141049a22a9313c2abaab720ca84ee2d688",
+    "chats/SHARED_SESSION_STATE.md": "0a8bedf1ff1d02af1d91f968f18304dcc04f069b18baee220228b45307189f96",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -60671,6 +60619,6 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
-    "repo.md": "35b66320c6e39eb164eaa9f3f7c65897d546dead27537c5818a24f782b3e2a0d"
+    "repo.md": "9fa1487976100f7e72e75e447bb24e6f695764f914b0c70391c226cbdb97878a"
   }
 }
