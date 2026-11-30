@@ -780,3 +780,16 @@
 - `Q1178` (`V.F.3` One-sided spec USL only -> Cpu/Cpk only, no Cp): `C` (`✅`)
 - `Q1179` (`V.C.2` Crossed Gage R&R for non-destructive measurements): `B` (`✅`)
 - `Q1180` (`V.C.2` Gage R&R %Contribution = (30*30)/100 = 9.0%): `A` (`✅`)
+
+
+## Round 95 Completed — Measure Mastery (`Q1181`–`Q1190` — 2026-11-30 | Score: `7/10 = 70.0%` | Monday `78/90 = 86.7%` | Cumulative: `1,264 / 1,565 = 80.8%`)
+- `Q1181` (`V.E.2` Binomial Expected Mean = n * p = 100 * 0.10 = 10): `B` (`✅` — flagged formula note, taught!)
+- `Q1182` (`V.F.5` Z_st = 3 * Cpk = 3 * 1.33 = 4.0 sigma): Picked `B` (2.5 sigma) vs. Correct `D` (4.0 sigma) (`❌` — Cpk-to-Sigma mini table provided!)
+- `Q1183` (`V.F.5` Standard 1.5 sigma short-term to long-term shift): `A` (`✅`)
+- `Q1184` (`V.C.2` Calibration compares against NIST master & removes bias): `C` (`✅`)
+- `Q1185` (`V.B.1` Continuous data carries more info & needs smaller n than attribute): `B` (`✅`)
+- `Q1186` (`V.D.3` Coefficient of Variation CV = s / Mean compares different units): `D` (`✅`)
+- `Q1187` (`V.A.2` VSM displays both Material flow and Information flow): `A` (`✅`)
+- `Q1188` (`V.D.1` Scatter plot for two paired continuous variables X and Y): `C` (`✅`)
+- `Q1189` (`V.B.2` Stratified random sampling — 10 from EVERY SINGLE ONE of 12 lines): Picked `C` Systematic vs. Correct `B` Stratified (`❌` — fatigue slip at Q90, taught!)
+- `Q1190` (`V.D.2` CLT — sample means X-bar with n=40 become approx Normal even from skewed data): Picked `B` vs. Correct `A` (`❌` — taught!)
