@@ -741,3 +741,16 @@
 - `Q1148` (`V.E.2` 1-Tail Normal Empirical Rule — > 50 hrs = +2 sigma upper tail = 2.5%): `B` (`✅`)
 - `Q1149` (`V.B.1` NOIR Ratio scale — weight in pounds with true zero): `A` (`✅`)
 - `Q1150` (`V.C.2` MSA 10-to-1 resolution rule — 0.50 mm / 10 = 0.05 mm): `C` (`✅`)
+
+
+## Round 92 Completed — Measure Phase Medium-to-Hard (`Q1151`–`Q1160` — 2026-11-30 | Score: `9/10 = 90.0%` | Last 4 Measure Rounds: `38/40 = 95.0%`!! | Cumulative: `1,239 / 1,535 = 80.7%`)
+- `Q1151` (`V.E.1` Combination C(5,3) = 10 — order does NOT matter): `B` (`✅`)
+- `Q1152` (`V.E.1` Permutation P(5,3) = 60 — order DOES matter): `D` (`✅`)
+- `Q1153` (`V.C.2` Gage R&R ANOVA detects Operator-by-Part interaction): `A` (`✅`)
+- `Q1154` (`V.F.4` Non-Normal Capability — Box-Cox/Johnson or Weibull/Lognormal): `C` (`✅`)
+- `Q1155` (`V.F.3` Cpk can never exceed Cp): `B` (`✅`)
+- `Q1156` (`V.A.1` VSM Process Cycle Efficiency PCE = 2 / 20 = 10%): `A` (`✅`)
+- `Q1157` (`V.D.2` CLT Square-Root Law — 1/3 standard error requires 3^2 = 9x sample size): Picked `A` (3x) vs. Correct `D` (9x) (`❌` — taught!)
+- `Q1158` (`V.A.1` Hidden Factory exposed by Rolled Throughput Yield RTY): `C` (`✅`)
+- `Q1159` (`V.E.1` Bayes' Theorem 2-Machine — 28 / (12 + 28) = 70%): `B` (`✅` — NAILED!)
+- `Q1160` (`V.B.2` Stratified random sampling — 20 from EACH precision grade): `D` (`✅`)
