@@ -728,3 +728,16 @@
 - `Q1138` (`V.E.1` Addition Rule — 0.30 + 0.20 - 0.06 = 0.44): `D` (`✅`)
 - `Q1139` (`V.F.1` Capability Prerequisites — Stable, MSA verified, approx Normal): `B` (`✅`)
 - `Q1140` (`V.F.2` Control Limits VOP subgroup averages vs Spec Limits VOC individual units): `C` (`✅`)
+
+
+## Round 91 Completed — Sampling Cure + Measure Mastery (`Q1141`–`Q1150` — 2026-11-30 | Score: `10/10 = 100.0%` PERFECT!! | Last 3 Rounds: `29/30 = 96.7%`! | Cumulative: `1,230 / 1,525 = 80.7%` NEW LIFETIME ALL-TIME HIGH!!)
+- `Q1141` (`V.B.2` Systematic sampling — every 20th invoice): `C` (`✅` — FIXED!)
+- `Q1142` (`V.B.2` Stratified random sampling — 30 from EVERY regional hub): `A` (`✅`)
+- `Q1143` (`V.B.2` Cluster sampling — 5 entire stores, skip other 195): `D` (`✅`)
+- `Q1144` (`V.B.2` Convenience sampling — first 10 workers by breakroom door): `B` (`✅`)
+- `Q1145` (`V.B.2` Simple random sampling — pure equal-chance RNG): `C` (`✅` — `5/5 = 100%` ALL SAMPLING METHODS!)
+- `Q1146` (`V.E.1` Independent multiplication rule — 0.10 * 0.20 = 0.02): `A` (`✅`)
+- `Q1147` (`V.E.1` Dependent probability without replacement — (3/10)*(2/9) = 6.7%): `D` (`✅`)
+- `Q1148` (`V.E.2` 1-Tail Normal Empirical Rule — > 50 hrs = +2 sigma upper tail = 2.5%): `B` (`✅`)
+- `Q1149` (`V.B.1` NOIR Ratio scale — weight in pounds with true zero): `A` (`✅`)
+- `Q1150` (`V.C.2` MSA 10-to-1 resolution rule — 0.50 mm / 10 = 0.05 mm): `C` (`✅`)
