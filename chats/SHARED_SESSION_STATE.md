@@ -68,7 +68,7 @@
   2. **Stanford Health Care** — *Category Manager – SC Category Mgmt* (`R2659261`, Palo Alto — **Rejected 2026-11-18**)
   3. **Gilead Sciences** — *Sr. Supply Chain Specialist, Clinical Logistics* (`R0055571`, Foster City)
   4. **Gilead Sciences** — *Supply Chain Specialist IV, GCSC Delivery* (`R0055230`, Foster City)
-  5. **Intuitive Surgical** — *Sr. Analyst, Supply Chain Risk & Network Visibility* (`JOB214003`, Sunnyvale)
+  5. **Intuitive Surgical** — *Sr. Analyst, Supply Chain Risk & Network Visibility* (`JOB214003`, Sunnyvale — **Closed/Near-Offer 2026-11-30**)
   6. **Genentech (Roche)** — *Vendor Operations / Procurement & Contracts* (South San Francisco)
   7. **SB Energy (SoftBank)** — *Manager, Supply Chain Governance & Assurance* (`6207734004`, Redwood City)
   8. **Waymo (Alphabet)** — *Global Vendor Operations Manager* (`8348363`, Mountain View — **Rejected 2026-11-18**)
@@ -198,7 +198,7 @@
   116. **Oracle (NYSE: ORCL)** — *Supply Chain Operations – Senior Supply Demand Planner 3* (`Job ID 343634`, Santa Clara CA ~11 mi, 91.4K–187K USD + bonus/equity, Pure Senior IC3, tailored `Job116` — applied **2026-11-29**, *New*! `Active: 13` at Oracle, `347821` STILL Under Consideration!)
   117. **Oklo (NYSE: OKLO)** — *Contract Manager* (`ID 6233014004`, Santa Clara CA or Remote, 110K–150K USD + equity, Pure IC, NO J.D., tailored `Job117` + Cover Letter — applied **2026-11-29**, *Application Received*!)
   118. **Oklo (NYSE: OKLO)** — *Project Delivery Lead* (`ID 6269324004`, Santa Clara CA or Remote, 150K–190K USD + equity, Pure IC, tailored `Job118` + Cover Letter — applied **2026-11-29**, *Application Received*! `Active: 2` at Oklo!)
-- **Day-17 Monday Cadence (2026-11-30 — `10 / 10` EXCEPTION SPRINT COMPLETE BEFORE 10:20 AM PST!! [`#119–#128` across `8` Companies! 5-Day Nov 26–30 Total = `55` Submissions!!] `149` Unique Tracked = `120` Active, `29` Closed/Rejected after Broadcom `R027991` rejected `2026-11-30`! Next Tailored Resume: `Job129`)**:
+- **Day-17 Monday Cadence (2026-11-30 — `10 / 10` EXCEPTION SPRINT COMPLETE BEFORE 10:20 AM PST!! [`#119–#128` across `8` Companies! 5-Day Nov 26–30 Total = `55` Submissions!!] `149` Unique Tracked = `119` Active, `30` Closed/Rejected after Broadcom `R027991` & Intuitive `JOB214003` closed `2026-11-30`! Next Tailored Resume: `Job129`)**:
   119. **PsiQuantum** — *Senior Operations Planning Analyst* (`ID 8203718003`, Milpitas CA ~12 mi, 138K–162.1K USD + equity, Pure IC, tailored `Job119` + Cover Letter — applied **2026-11-30**, *Application Received*!)
   120. **Google (NASDAQ: GOOGL)** — *Program Manager III, Spares Management, Data Center Equipment* (`ID 105661674035258054`, Sunnyvale CA ~9 mi, 159K–230K USD + bonus/RSUs, Pure IC, tailored `Job120` — applied **2026-11-30**, *Submitted*! **Note: Google 3-apps/30-day rolling cap reached — next Google slot opens ~2026-12-20!**)
   121. **CoreWeave (NASDAQ: CRWV)** — *Global Supply Manager* (`ID 4732148006`, Sunnyvale CA ~9 mi Hybrid 3d/wk, 134K–179K USD + bonus/equity, Pure IC, tailored `Job121` — applied **2026-11-30**, *Under Review*!)
