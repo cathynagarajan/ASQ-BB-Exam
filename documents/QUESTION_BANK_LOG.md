@@ -702,3 +702,16 @@
 - `Q1118` (`V.E.2` Exponential — continuous time between breakdowns vs Poisson count): Picked `A` Poisson vs. Correct `D` Exponential (`❌` — taught!)
 - `Q1119` (`V.F.3` Cpk calculation — min((51-50.4)/0.6, (50.4-49)/0.6) = 1.00): `A` (`✅`)
 - `Q1120` (`V.F.5` DPMO calculation — (5 / (250*4)) * 1,000,000 = 5,000): `C` (`✅`)
+
+
+## Round 89 Completed — Pure Measure Phase Lock-In (`Q1121`–`Q1130` — 2026-11-30 | Score: `10/10 = 100.0%` PERFECT!! | Cumulative: `1,211 / 1,505 = 80.5%` NEW LIFETIME ALL-TIME HIGH!!)
+- `Q1121` (`V.B.2` Rational subgrouping — minimize within, maximize between): `B` (`✅` — FIXED!)
+- `Q1122` (`V.C.2` MSA Stability — drift over 10 weeks on same 100.0 C bath): `D` (`✅` — FIXED!)
+- `Q1123` (`V.E.2` Exponential — continuous wait time between incoming calls): `C` (`✅` — FIXED!)
+- `Q1124` (`V.E.2` Poisson — whole-number count of calls per hour): `A` (`✅`)
+- `Q1125` (`V.C.2` MSA Reproducibility — Appraiser Variation between Inspector A vs B/C): `B` (`✅`)
+- `Q1126` (`V.D.3` Skewed data — Median and Interquartile Range IQR): `D` (`✅`)
+- `Q1127` (`V.A.1` Little's Law — Lead Time = 120 / 30 = 4.0 hours): `A` (`✅`)
+- `Q1128` (`V.A.1` Rolled Throughput Yield RTY — 0.90 * 0.80 * 0.90 = 64.8%): `C` (`✅`)
+- `Q1129` (`V.F.4` Cp=1.60, Cpk=0.85, Pp=1.55, Ppk=0.82 -> stable, tight spread, off-center): `B` (`✅`)
+- `Q1130` (`V.D.5` Analytic study — improve future production performance): `D` (`✅`)
