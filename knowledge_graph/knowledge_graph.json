@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-11-30T15:40:50.008600+00:00",
+    "generated_at": "2026-11-30T15:41:32.553799+00:00",
     "total_files_indexed": 163,
-    "total_nodes": 1488,
+    "total_nodes": 1489,
     "total_edges": 4585,
     "node_type_counts": {
       "chat_session": 6,
@@ -12,7 +12,7 @@
       "document_file": 107,
       "document_section": 685,
       "html_template": 1,
-      "topic_entity": 587
+      "topic_entity": 588
     }
   },
   "last_change_check": {
@@ -27,15 +27,15 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 28,
-      "nodes_deleted": 19,
-      "edges_upserted": 39,
-      "edges_deleted": 31,
+      "nodes_upserted": 9,
+      "nodes_deleted": 4,
+      "edges_upserted": 18,
+      "edges_deleted": 10,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
       "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 1488,
+      "total_nodes_in_db": 1489,
       "total_edges_in_db": 4585,
       "total_files_tracked": 164
     }
@@ -1412,7 +1412,7 @@
       "id": "topic:transportation",
       "type": "topic_entity",
       "name": "transportation",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "Resume_And_Jobs/Job36_Ciena_R031966_Krithika_Nagarajan_Resume.docx",
       "description": "Shared domain topic 'transportation' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "transportation"
@@ -1610,7 +1610,7 @@
       "id": "topic:enterprise",
       "type": "topic_entity",
       "name": "enterprise",
-      "file_path": "Resume_And_Jobs/Job71_Reddit_8359289_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'enterprise' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "enterprise"
@@ -17444,7 +17444,7 @@
       "id": "topic:company",
       "type": "topic_entity",
       "name": "company",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/Unit2_Process_Mgmt_And_Measures_Table.docx",
       "description": "Shared domain topic 'company' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "company"
@@ -18754,16 +18754,6 @@
       }
     },
     {
-      "id": "topic:apply",
-      "type": "topic_entity",
-      "name": "apply",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "apply"
-      }
-    },
-    {
       "id": "topic:sunnyvale",
       "type": "topic_entity",
       "name": "sunnyvale",
@@ -18771,6 +18761,16 @@
       "description": "Shared domain topic 'sunnyvale' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "sunnyvale"
+      }
+    },
+    {
+      "id": "topic:apply",
+      "type": "topic_entity",
+      "name": "apply",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "apply"
       }
     },
     {
@@ -18798,43 +18798,23 @@
       "type": "chat_session",
       "name": "Chat Session b6556366",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (2476 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session b6556366 (2478 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
         "short_id": "b6556366",
-        "turn_count": 2476,
+        "turn_count": 2478,
         "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
           "manager",
           "supply",
           "year",
-          "apply",
           "sunnyvale",
-          "chain",
+          "apply",
           "coreweave",
+          "chain",
           "days"
         ]
-      }
-    },
-    {
-      "id": "topic:ladders",
-      "type": "topic_entity",
-      "name": "ladders",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'ladders' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "ladders"
-      }
-    },
-    {
-      "id": "topic:already",
-      "type": "topic_entity",
-      "name": "already",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'already' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "already"
       }
     },
     {
@@ -18848,63 +18828,13 @@
       }
     },
     {
-      "id": "chat_turn:b6556366:S6479",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6479 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S6479] **100% honest answer: DO NOT pay for Ladders \u2014 save your money!** - **Are the jobs real?** Mostly yes, **but they are NOT exclusive.** Ladders simply scrapes public corporate career sites (the exact same Greenhouse, Work",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6479,
-        "role": "assistant",
-        "created_at": "2026-11-30T02:50:09Z",
-        "content_excerpt": "**100% honest answer: DO NOT pay for Ladders \u2014 save your money!**\n\n- **Are the jobs real?** Mostly yes, **but they are NOT exclusive.** Ladders simply scrapes public corporate career sites (the exact same Greenhouse, Workday, Lever, and Oracle portals we already search directly for free!) \u2014 and many Ladders listings are **already stale/closed** or have Ladders-estimated salaries.\n- **Does paying unlock a recruiter shortcut?** **No.** Paying mainly just unhides the apply link that is already 100% free on the company's own career page.\n- **Zero-Dollar Hack:** Whenever Ladders emails you a title + city that catches your eye, **never pay to click it** \u2014 just paste the job title + city (or company) right here to me, and I will verify whether it is still live (`HTTP 200`, zero knockouts) and gra",
-        "topics": [
-          "ladders",
-          "already",
-          "company",
-          "free"
-        ]
-      }
-    },
-    {
-      "id": "topic:analyst",
+      "id": "topic:ladders",
       "type": "topic_entity",
-      "name": "analyst",
+      "name": "ladders",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'analyst' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'ladders' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "analyst"
-      }
-    },
-    {
-      "id": "topic:senior",
-      "type": "topic_entity",
-      "name": "senior",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'senior' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "senior"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6480",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6480 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S6480] County Connection Is Offering $150K+ Ladders<[REDACTED_EMAIL]> You ladders logo Jobs That Fit You Director of Transportation / Concord, CA / $123K - $181K* District Transportation Manager / Fairfield, CA / $130K - $162K*",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6480,
-        "role": "user",
-        "created_at": "2026-11-30T02:50:35Z",
-        "content_excerpt": "County Connection Is Offering $150K+\nLadders<[REDACTED_EMAIL]>\nYou\nladders logo\nJobs That Fit You\t\nDirector of Transportation / Concord, CA  /  $123K - $181K*\nDistrict Transportation Manager / Fairfield, CA  /  $130K - $162K*\nDIRECTOR - MAINTENANCE, OPERATIONS and TRANSPORTATION (Promotional & Open Competitive) / San Lorenzo, CA  /  $164K - $197K*\nTransportation Operations Specialist / Sacramento, CA  /  $113K - $188K*\nManager, Bus Transportation / San Carlos, CA  /  $143K - $200K*\nOperations Oversight Senior Engineer / Virtual / Travel  /  $148K - $201K* Remote\nSupply Chain Analyst / Virtual / Travel  /  $120K - $150K* Remote\nFerry Maintenance Planner / Larkspur, CA  /  $122K - $148K*\nPrincipal Administrative Analyst, Procurement (1824) 2026-2027 / San Francisco, CA  /  $139K - $168K*\nFle",
-        "topics": [
-          "analyst",
-          "transportation",
-          "operations",
-          "senior"
-        ]
+        "keyword": "ladders"
       }
     },
     {
@@ -19198,6 +19128,16 @@
       }
     },
     {
+      "id": "topic:already",
+      "type": "topic_entity",
+      "name": "already",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'already' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "already"
+      }
+    },
+    {
       "id": "chat_turn:b6556366:S6523",
       "type": "chat_turn",
       "name": "Chat b6556366 Turn S6523 (assistant)",
@@ -19274,6 +19214,86 @@
           "building",
           "stay",
           "additional"
+        ]
+      }
+    },
+    {
+      "id": "topic:fuel",
+      "type": "topic_entity",
+      "name": "fuel",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'fuel' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "fuel"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S6533",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S6533 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S6533] Good morning, **Cathy**! Logged and synced (`511bfda`): - Marked **Roblox \u2014 *Vendor Operations, Automation* (`8174264`)** (submitted back on Nov 14, Day 1) as **Rejected (`2026-11-30`)** in [SHARED_SESSION_STATE.md](file",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 6533,
+        "role": "assistant",
+        "created_at": "2026-11-30T15:40:56Z",
+        "content_excerpt": "Good morning, **Cathy**! Logged and synced (`511bfda`):\n\n- Marked **Roblox \u2014 *Vendor Operations, Automation* (`8174264`)** (submitted back on Nov 14, Day 1) as **Rejected (`2026-11-30`)** in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md).\n- **Updated Pipeline:** **`139` Unique Tracked** -> **`114` Active (`82.0%`)** | **`25` Closed/Rejected** *(KG synced: `1,488` nodes | `4,585` edges | `1,488` vectors; daily 8:00 AM PST `EMS report` watch also restored)*.\n\nCompletely normal for an automation-heavy vendor ops role from 16 days ago \u2014 onto much stronger core Supply Chain / Operations bullseyes today!\n\nWhenever you are ready, just let me know what you'd like to start with:\n1. **`start monday`** -> Build tailored **`Job119` (PsiQuantum `820",
+        "topics": [
+          "monday",
+          "operations",
+          "automation",
+          "fuel"
+        ]
+      }
+    },
+    {
+      "id": "topic:career",
+      "type": "topic_entity",
+      "name": "career",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'career' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "career"
+      }
+    },
+    {
+      "id": "topic:hewlett",
+      "type": "topic_entity",
+      "name": "hewlett",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'hewlett' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "hewlett"
+      }
+    },
+    {
+      "id": "topic:packard",
+      "type": "topic_entity",
+      "name": "packard",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'packard' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "packard"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S6534",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S6534 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S6534] HPE position closed - 1208530 NPI Sourcing Manager, Sunnyvale, CA Hewlett Packard Enterprise<[REDACTED_EMAIL]> You Dear Krithika, Thank you for your interest in the Hewlett Packard Enterprise (HPE) position of 1208530 NP",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 6534,
+        "role": "user",
+        "created_at": "2026-11-30T15:41:06Z",
+        "content_excerpt": "HPE position closed - 1208530 NPI Sourcing Manager, Sunnyvale, CA\nHewlett Packard Enterprise<[REDACTED_EMAIL]>\nYou\n\nDear Krithika,\n\nThank you for your interest in the Hewlett Packard Enterprise (HPE) position of 1208530 NPI Sourcing Manager, Sunnyvale, CA . We decided to move forward with another candidate.\n\nHPE is always looking for talented people who truly desire to make a difference, therefore we encourage you to visit HPE\u2019s Career Page often, as new career opportunities will become available. Stay connected with HPE by joining our talent community so we can notify you about relevant positions as they become available.\n\nThank you again for applying, and we wish you success in your career search.\n\nNote: If you have submitted multiple applications, this notification is only applicable to",
+        "topics": [
+          "career",
+          "enterprise",
+          "hewlett",
+          "packard"
         ]
       }
     },
@@ -19813,16 +19833,6 @@
           "krithika",
           "workspace"
         ]
-      }
-    },
-    {
-      "id": "topic:fuel",
-      "type": "topic_entity",
-      "name": "fuel",
-      "file_path": "chats/transcript_2b8bc1fe.jsonl",
-      "description": "Shared domain topic 'fuel' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "fuel"
       }
     },
     {
@@ -53404,7 +53414,7 @@
       "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 53
+        "count": 52
       }
     },
     {
@@ -53716,7 +53726,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 47
+        "count": 46
       }
     },
     {
@@ -53724,7 +53734,7 @@
       "target": "topic:supply",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 38
+        "count": 37
       }
     },
     {
@@ -53737,23 +53747,15 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:apply",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 26
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
       "target": "topic:sunnyvale",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 26
+        "count": 27
       }
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:chain",
+      "target": "topic:apply",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 25
@@ -53764,6 +53766,14 @@
       "target": "topic:coreweave",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
+        "count": 25
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:chain",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
         "count": 24
       }
     },
@@ -53772,84 +53782,8 @@
       "target": "topic:days",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 21
+        "count": 22
       }
-    },
-    {
-      "source": "chat_turn:b6556366:S6479",
-      "target": "topic:ladders",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6479",
-      "target": "topic:already",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6479",
-      "target": "topic:company",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6479",
-      "target": "topic:free",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6479",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6480",
-      "target": "topic:analyst",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 8
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6480",
-      "target": "topic:transportation",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6480",
-      "target": "topic:operations",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6480",
-      "target": "topic:senior",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6480",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
     },
     {
       "source": "chat_turn:b6556366:S6489",
@@ -54228,6 +54162,82 @@
     {
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S6524",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6533",
+      "target": "topic:monday",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6533",
+      "target": "topic:operations",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6533",
+      "target": "topic:automation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6533",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S6533",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6534",
+      "target": "topic:career",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6534",
+      "target": "topic:enterprise",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6534",
+      "target": "topic:hewlett",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6534",
+      "target": "topic:packard",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S6534",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -55775,7 +55785,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "530fa2eb0c1a502912a752d021da72dd0a7b3f0af785c2c6bfa128dbd3621a8d",
+    "chats/SHARED_SESSION_STATE.md": "cb7c8844ab41636d9aeb040f8f077e19759aca1208d51ddbf9cf0525f637de60",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -55792,6 +55802,6 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
-    "repo.md": "216d20c3b039b3589cb9cff3fbf559f156a19e2df896d87e666e91868a8d65a8"
+    "repo.md": "e33dee26952b12c7c7177fabadb93dffdb3687e567012863645d34516dd803bd"
   }
 }
