@@ -676,3 +676,16 @@
   - **Next Session (`Round 87 — Q1101–Q1110`):** Quick revision warm-up (`PERT sigma = (P-O)/6` + Daily Hard-Topics Rotation) -> then slow, Cheat-Card-FIRST start into **`Unit 6 Analyze VI.C` (`FMEA`, `5 Whys / Fishbone`, `8 Wastes`)**!
 - **Copilot Set 15 Audited (`C341`–`C375` — `35` Qs: `8/10` on Set 15A [caught 2 Copilot grading/key hallucinations!] + `22/25 = 88.0%` on Set 15B [caught 4-letter shift!] = `30 / 35 = 85.7%`!! Combined Sunday `135` Qs: `111 / 135 = 82.2%`!! New Lifetime ALL-TIME HIGH: `1,186 / 1,475 = 80.4%`!!):**
   - Missed (`❌` — `3` Qs on Set 15B): `C358` (Error grows as measured value increases = **C. Linearity**, picked B Stability), `C362` (Regulatory paperwork required by law = **B. BVA**, picked C NVA), `C375` (Best overall financial selection metric = **C. NPV**, picked B Payback).
+
+
+## Round 87 Completed — Units 1–5 & Daily Hard-Topics Revision (`Q1101`–`Q1110` — 2026-11-30 | Score: `8/10 = 80.0%` | Cumulative: `1,194 / 1,485 = 80.4%`)
+- `Q1101` (`IV.C` PERT sigma = (24 - 6) / 6 = 3.0 days): `A` (`✅` — fixed from Q1096!)
+- `Q1102` (`V.D.3` Kurtosis — Platykurtic flat wide peak, excess < 0): `C` (`✅` — Skewness & Kurtosis cheat sheet provided!)
+- `Q1103` (`V.C.2` MSA Linearity — bias changes across 10/50/100 lb range): `B` (`✅`)
+- `Q1104` (`V.C.2` Gage R&R %Contribution = (20*20)/100 = 4% Marginal 1%–9%): `D` (`✅`)
+- `Q1105` (`V.B.2` Stratified random sampling — 5% from EVERY SINGLE ONE of 40 mills): Picked `B` Cluster vs. Correct `A` Stratified (`❌` — taught!)
+- `Q1106` (`IV.C` Resource smoothing — shifts strictly within float, finish date unchanged): `C` (`✅`)
+- `Q1107` (`V.F.4` Cp=1.65, Cpk=1.62, Pp=1.05, Ppk=1.01 -> well-centered short-term, shift/drift over time): Picked `D` (>1.33) vs. Correct `B` (`❌` — reading slip on Pp=1.05/Ppk=1.01, taught!)
+- `Q1108` (`VIII.A` u-chart — varying pallet count + multiple tears/defects per pallet): `D` (`✅`)
+- `Q1109` (`V.E.1` Bayes' Theorem 1,000-item box — 90/(90+90) = 50%): `B` (`✅`)
+- `Q1110` (`I.A.3` Business Value-Added BVA — legally required FDA allergen audit): `A` (`✅`)
