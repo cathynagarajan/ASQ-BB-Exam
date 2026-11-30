@@ -715,3 +715,16 @@
 - `Q1128` (`V.A.1` Rolled Throughput Yield RTY — 0.90 * 0.80 * 0.90 = 64.8%): `C` (`✅`)
 - `Q1129` (`V.F.4` Cp=1.60, Cpk=0.85, Pp=1.55, Ppk=0.82 -> stable, tight spread, off-center): `B` (`✅`)
 - `Q1130` (`V.D.5` Analytic study — improve future production performance): `D` (`✅`)
+
+
+## Round 90 Completed — Pure Measure Phase Deep Mastery (`Q1131`–`Q1140` — 2026-11-30 | Score: `9/10 = 90.0%` | Back-to-back `19/20 = 95.0%`! | Cumulative: `1,220 / 1,515 = 80.5%`)
+- `Q1131` (`V.A.1` Takt Time = 420 / 70 = 6.0 min/pallet): `C` (`✅`)
+- `Q1132` (`V.B.1` NOIR Interval scale — degrees Fahrenheit, no true zero): `B` (`✅`)
+- `Q1133` (`V.B.2` Systematic sampling — every 25th bag): Picked `A` Stratified vs. Correct `D` Systematic (`❌` — taught!)
+- `Q1134` (`V.B.3` Operational Definition before collecting baseline data): `A` (`✅`)
+- `Q1135` (`V.C.2` MSA Bias — tight 10.31-10.33 cluster off 10.00 master): `C` (`✅`)
+- `Q1136` (`V.C.2` Attribute Agreement Analysis — Cohen's / Fleiss' Kappa): `B` (`✅`)
+- `Q1137` (`V.D.4` Multi-Vari Chart — Positional, Cyclical, Temporal): `A` (`✅`)
+- `Q1138` (`V.E.1` Addition Rule — 0.30 + 0.20 - 0.06 = 0.44): `D` (`✅`)
+- `Q1139` (`V.F.1` Capability Prerequisites — Stable, MSA verified, approx Normal): `B` (`✅`)
+- `Q1140` (`V.F.2` Control Limits VOP subgroup averages vs Spec Limits VOC individual units): `C` (`✅`)
