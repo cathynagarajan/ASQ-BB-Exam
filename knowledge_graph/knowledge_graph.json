@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-11-30T23:37:23.235989+00:00",
+    "generated_at": "2026-11-30T23:38:10.726261+00:00",
     "total_files_indexed": 174,
-    "total_nodes": 1583,
+    "total_nodes": 1581,
     "total_edges": 5034,
     "node_type_counts": {
       "chat_session": 6,
@@ -12,7 +12,7 @@
       "document_file": 118,
       "document_section": 758,
       "html_template": 1,
-      "topic_entity": 598
+      "topic_entity": 596
     }
   },
   "last_change_check": {
@@ -27,15 +27,15 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 41,
-      "nodes_deleted": 25,
-      "edges_upserted": 54,
-      "edges_deleted": 42,
+      "nodes_upserted": 9,
+      "nodes_deleted": 6,
+      "edges_upserted": 21,
+      "edges_deleted": 12,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
       "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 1583,
+      "total_nodes_in_db": 1581,
       "total_edges_in_db": 5034,
       "total_files_tracked": 175
     }
@@ -5855,7 +5855,7 @@
       "id": "topic:process",
       "type": "topic_entity",
       "name": "process",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/PValue_And_Cp_Cpk_Quick_Tables.docx",
       "description": "Shared domain topic 'process' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "process"
@@ -8081,7 +8081,7 @@
       "id": "topic:financial",
       "type": "topic_entity",
       "name": "financial",
-      "file_path": "Resume_And_Jobs/Job99_Twilio_8240694_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'financial' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "financial"
@@ -16252,7 +16252,7 @@
       "id": "topic:continuous",
       "type": "topic_entity",
       "name": "continuous",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
       "description": "Shared domain topic 'continuous' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "continuous"
@@ -19804,7 +19804,7 @@
       "id": "topic:rejected",
       "type": "topic_entity",
       "name": "rejected",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'rejected' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "rejected"
@@ -20095,6 +20095,16 @@
       }
     },
     {
+      "id": "topic:airbnb",
+      "type": "topic_entity",
+      "name": "airbnb",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'airbnb' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "airbnb"
+      }
+    },
+    {
       "id": "topic:individual",
       "type": "topic_entity",
       "name": "individual",
@@ -20105,6 +20115,30 @@
       }
     },
     {
+      "id": "chat_session:b6556366",
+      "type": "chat_session",
+      "name": "Chat Session b6556366",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Chat Session b6556366 (2698 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "short_id": "b6556366",
+        "turn_count": 2698,
+        "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+        "source": "antigravity_transcript",
+        "topics": [
+          "sigma",
+          "z_st",
+          "z_lt",
+          "mean",
+          "sample",
+          "airbnb",
+          "error",
+          "individual"
+        ]
+      }
+    },
+    {
       "id": "topic:sampling",
       "type": "topic_entity",
       "name": "sampling",
@@ -20112,120 +20146,6 @@
       "description": "Shared domain topic 'sampling' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "sampling"
-      }
-    },
-    {
-      "id": "topic:standard",
-      "type": "topic_entity",
-      "name": "standard",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'standard' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "standard"
-      }
-    },
-    {
-      "id": "chat_session:b6556366",
-      "type": "chat_session",
-      "name": "Chat Session b6556366",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (2696 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "short_id": "b6556366",
-        "turn_count": 2696,
-        "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
-        "source": "antigravity_transcript",
-        "topics": [
-          "sigma",
-          "z_st",
-          "mean",
-          "z_lt",
-          "sample",
-          "individual",
-          "sampling",
-          "standard"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6982",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6982 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S6982] Keeping clean **10-question chunks** so we never risk a row shift \u2014 here is **`Round 95` (`10` of your final `20` today!)**: --- ### ASQ CSSBB Round 95 (`Q1181\u2013Q1190` \u2014 Measure Mastery | `10` Left After This! | Open-Book",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6982,
-        "role": "assistant",
-        "created_at": "2026-11-30T23:21:34Z",
-        "content_excerpt": "Keeping clean **10-question chunks** so we never risk a row shift \u2014 here is **`Round 95` (`10` of your final `20` today!)**:\n\n---\n\n### ASQ CSSBB Round 95 (`Q1181\u2013Q1190` \u2014 Measure Mastery | `10` Left After This! | Open-Book)\n\n**Q1181.** A process has a **`10%` (`p = 0.10`)** defect rate. If an inspector checks a random sample of **`n = 100`** independent units, what is the **expected mean number of defective units** (`n x p`)?\n- A. `1`\n- B. `10`\n- C. `90`\n- D. `100`\n\n**Q1182.** A capable process has **`Cpk = 1.33`**. Using the standard Six Sigma conversion **`Z_short-term = 3 x Cpk`**, what is the approximate **short-term sigma level (`Z_st`)**?\n- A. `1.33` sigma\n- B. `2.5` sigma\n- C. `3.0` sigma\n- D. `4.0` sigma\n\n**Q1183.** Under standard ASQ / Motorola Six Sigma convention, when convertin",
-        "topics": [
-          "sigma",
-          "continuous",
-          "process",
-          "sampling"
-        ]
-      }
-    },
-    {
-      "id": "topic:ddint",
-      "type": "topic_entity",
-      "name": "ddint",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'ddint' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "ddint"
-      }
-    },
-    {
-      "id": "topic:dont",
-      "type": "topic_entity",
-      "name": "dont",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'dont' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "dont"
-      }
-    },
-    {
-      "id": "topic:formila",
-      "type": "topic_entity",
-      "name": "formila",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'formila' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "formila"
-      }
-    },
-    {
-      "id": "topic:gave",
-      "type": "topic_entity",
-      "name": "gave",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'gave' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "gave"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6983",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6983 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S6983] b(ddint know this did it since you gave the formila),b (dont understand the question),a,c,b,d,a,c,c,b",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6983,
-        "role": "user",
-        "created_at": "2026-11-30T23:28:57Z",
-        "content_excerpt": "b(ddint know this did it since you gave the formila),b (dont understand the question),a,c,b,d,a,c,c,b",
-        "topics": [
-          "ddint",
-          "dont",
-          "formila",
-          "gave"
-        ]
       }
     },
     {
@@ -20473,6 +20393,16 @@
       }
     },
     {
+      "id": "topic:standard",
+      "type": "topic_entity",
+      "name": "standard",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'standard' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "standard"
+      }
+    },
+    {
       "id": "chat_turn:b6556366:S6997",
       "type": "chat_turn",
       "name": "Chat b6556366 Turn S6997 (assistant)",
@@ -20490,16 +20420,6 @@
           "standard",
           "z_st"
         ]
-      }
-    },
-    {
-      "id": "topic:airbnb",
-      "type": "topic_entity",
-      "name": "airbnb",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'airbnb' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "airbnb"
       }
     },
     {
@@ -20529,6 +20449,66 @@
           "manager",
           "operations",
           "role"
+        ]
+      }
+    },
+    {
+      "id": "topic:shared_session_state",
+      "type": "topic_entity",
+      "name": "shared_session_state",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'shared_session_state' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shared_session_state"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7004",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7004 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7004] Logged and synced (`5846912`), **Cathy**! - Marked **Airbnb \u2014 *Senior Vendor Operations Manager* (`8403001`)** as **Rejected (`2026-11-30`)** in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7004,
+        "role": "assistant",
+        "created_at": "2026-11-30T23:37:28Z",
+        "content_excerpt": "Logged and synced (`5846912`), **Cathy**!\n\n- Marked **Airbnb \u2014 *Senior Vendor Operations Manager* (`8403001`)** as **Rejected (`2026-11-30`)** in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md) *(your other Airbnb role `8402949` is still active!)*.\n- **Updated Pipeline:** **`149` Unique Tracked** -> **`117` Active (`78.5%`)** | **`32` Closed/Rejected** *(KG synced: `1,583` nodes | `5,034` edges | `1,583` vectors)*.\n\nSend your **final 10 letters** for **`Round 96 (Q1191\u2013Q1200)`** right above whenever you're ready to seal **`100` today**!",
+        "topics": [
+          "active",
+          "airbnb",
+          "rejected",
+          "shared_session_state"
+        ]
+      }
+    },
+    {
+      "id": "topic:lead",
+      "type": "topic_entity",
+      "name": "lead",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'lead' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "lead"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7005",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7005 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S7005] Your application to Senior Financial Operations Lead, Vendor Operations at Airbnb Airbnb Recruiting<[REDACTED_EMAIL]> You Hi Krithika, Thank you for taking the time to apply for the Senior Financial Operations Lead, Vend",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7005,
+        "role": "user",
+        "created_at": "2026-11-30T23:37:39Z",
+        "content_excerpt": "Your application to Senior Financial Operations Lead, Vendor Operations at Airbnb\nAirbnb Recruiting<[REDACTED_EMAIL]>\nYou\n\nHi Krithika,\n\nThank you for taking the time to apply for the Senior Financial Operations Lead, Vendor Operations role at Airbnb. We\u2019re truly inspired by the talented people who find their way to us and we're grateful that you included us in your search.\n\nUnfortunately, your qualifications are not a match for the role at this time. However, Airbnb is always looking to connect with talent, so we encourage you to keep an eye on our Careers Page for new opportunities.\n\nWe wish you the very best in your job search and future traveling adventures.",
+        "topics": [
+          "airbnb",
+          "operations",
+          "financial",
+          "lead"
         ]
       }
     },
@@ -58169,7 +58149,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 73
+        "count": 72
       }
     },
     {
@@ -58185,7 +58165,7 @@
       "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 58
+        "count": 59
       }
     },
     {
@@ -58475,7 +58455,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 70
+        "count": 69
       }
     },
     {
@@ -58489,7 +58469,7 @@
       "target": "topic:sigma",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 58
+        "count": 45
       }
     },
     {
@@ -58497,15 +58477,7 @@
       "target": "topic:z_st",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 21
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:mean",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 17
+        "count": 19
       }
     },
     {
@@ -58513,7 +58485,15 @@
       "target": "topic:z_lt",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 16
+        "count": 15
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:mean",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 13
       }
     },
     {
@@ -58521,7 +58501,23 @@
       "target": "topic:sample",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 15
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:airbnb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:error",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
       }
     },
     {
@@ -58529,105 +58525,13 @@
       "target": "topic:individual",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 13
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:sampling",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 13
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:standard",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 12
+        "count": 10
       }
     },
     {
       "source": "chat_session:b6556366",
       "target": "doc:documents/QUESTION_BANK_LOG.md",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6982",
-      "target": "topic:sigma",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 13
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6982",
-      "target": "topic:continuous",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6982",
-      "target": "topic:process",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6982",
-      "target": "topic:sampling",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6982",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6983",
-      "target": "topic:ddint",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6983",
-      "target": "topic:dont",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6983",
-      "target": "topic:formila",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6983",
-      "target": "topic:gave",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6983",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -58965,6 +58869,82 @@
     {
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S6998",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7004",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7004",
+      "target": "topic:airbnb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7004",
+      "target": "topic:rejected",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7004",
+      "target": "topic:shared_session_state",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7004",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7005",
+      "target": "topic:airbnb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7005",
+      "target": "topic:operations",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7005",
+      "target": "topic:financial",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7005",
+      "target": "topic:lead",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7005",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -60523,7 +60503,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "c381f38a271332fdaabfb7e796413a17bb7b1560c1076e2908a2570b98f2d048",
+    "chats/SHARED_SESSION_STATE.md": "cf127445f2f00af829d841d18c4e12e6bd7bdbb6aa3bf7e9fd46fb605ade68c9",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -60540,6 +60520,6 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
-    "repo.md": "68df3a2033e7dcd2beee61cac3ef7f15035f14fe524e49b4ad8d008950a5bd13"
+    "repo.md": "31ebe5e560a1d9ee72f60341461714182ae4c038f8f1c0979cd30316b8e708bc"
   }
 }
