@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-11-30T17:55:33.160773+00:00",
+    "generated_at": "2026-11-30T17:58:00.505406+00:00",
     "total_files_indexed": 171,
     "total_nodes": 1552,
-    "total_edges": 4911,
+    "total_edges": 4914,
     "node_type_counts": {
       "chat_session": 6,
       "chat_turn": 48,
@@ -27,16 +27,16 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 31,
-      "nodes_deleted": 12,
-      "edges_upserted": 49,
-      "edges_deleted": 44,
+      "nodes_upserted": 4,
+      "nodes_deleted": 2,
+      "edges_upserted": 23,
+      "edges_deleted": 5,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 2,
+      "files_upserted": 1,
       "files_deleted": 0,
       "total_nodes_in_db": 1552,
-      "total_edges_in_db": 4911,
+      "total_edges_in_db": 4914,
       "total_files_tracked": 172
     }
   },
@@ -19412,16 +19412,6 @@
       }
     },
     {
-      "id": "topic:rejected",
-      "type": "topic_entity",
-      "name": "rejected",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "Shared domain topic 'rejected' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "rejected"
-      }
-    },
-    {
       "id": "topic:tailored",
       "type": "topic_entity",
       "name": "tailored",
@@ -19429,6 +19419,16 @@
       "description": "Shared domain topic 'tailored' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "tailored"
+      }
+    },
+    {
+      "id": "topic:rejected",
+      "type": "topic_entity",
+      "name": "rejected",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'rejected' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "rejected"
       }
     },
     {
@@ -19458,8 +19458,8 @@
           "manager",
           "pure",
           "active",
-          "rejected",
           "tailored",
+          "rejected",
           "remote",
           "bonus"
         ]
@@ -19696,6 +19696,16 @@
       }
     },
     {
+      "id": "topic:coreweave",
+      "type": "topic_entity",
+      "name": "coreweave",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'coreweave' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "coreweave"
+      }
+    },
+    {
       "id": "topic:apply",
       "type": "topic_entity",
       "name": "apply",
@@ -19716,36 +19726,26 @@
       }
     },
     {
-      "id": "topic:next",
-      "type": "topic_entity",
-      "name": "next",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'next' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "next"
-      }
-    },
-    {
       "id": "chat_session:b6556366",
       "type": "chat_session",
       "name": "Chat Session b6556366",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (2507 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session b6556366 (2508 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
         "short_id": "b6556366",
-        "turn_count": 2507,
+        "turn_count": 2508,
         "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
+          "coreweave",
           "manager",
-          "supplier",
           "supply",
           "apply",
-          "jobright",
+          "supplier",
           "active",
-          "demand",
-          "next"
+          "jobright",
+          "demand"
         ]
       }
     },
@@ -19757,45 +19757,6 @@
       "description": "Shared domain topic 'call' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "call"
-      }
-    },
-    {
-      "id": "topic:done",
-      "type": "topic_entity",
-      "name": "done",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'done' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "done"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S6621",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S6621 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S6621] will be on a call, be back once done",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 6621,
-        "role": "user",
-        "created_at": "2026-11-30T17:00:52Z",
-        "content_excerpt": "will be on a call, be back once done",
-        "topics": [
-          "back",
-          "call",
-          "done"
-        ]
-      }
-    },
-    {
-      "id": "topic:coreweave",
-      "type": "topic_entity",
-      "name": "coreweave",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'coreweave' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "coreweave"
       }
     },
     {
@@ -19816,6 +19777,16 @@
           "cathy",
           "coreweave"
         ]
+      }
+    },
+    {
+      "id": "topic:next",
+      "type": "topic_entity",
+      "name": "next",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'next' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "next"
       }
     },
     {
@@ -20121,6 +20092,36 @@
           "coreweacve",
           "didnt",
           "today"
+        ]
+      }
+    },
+    {
+      "id": "topic:right",
+      "type": "topic_entity",
+      "name": "right",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "right"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S6666",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S6666 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S6666] Thank you for catching that, **Cathy** \u2014 I checked your screenshots from this morning, and here is the 100% verified truth: - **CoreWeave #1 (`4732148006` \u2014 *Global Supply Manager*):** You **DID** submit this one at `8:5",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 6666,
+        "role": "assistant",
+        "created_at": "2026-11-30T17:55:38Z",
+        "content_excerpt": "Thank you for catching that, **Cathy** \u2014 I checked your screenshots from this morning, and here is the 100% verified truth:\n\n- **CoreWeave #1 (`4732148006` \u2014 *Global Supply Manager*):** You **DID** submit this one at `8:59 AM PST` right before your call (you uploaded the CoreWeave *\"Thank you for your applying to CoreWeave. Your application is under review.\"* screenshot!).\n- **CoreWeave #2 (`4731381006` \u2014 *Procurement Operations & MEP Delivery Manager*):** You did **NOT** submit this one yet (you went on your call right as I sent it!). I just removed it from the submitted log (`c7c7570`) so every single entry stays 100% screenshot-verified:\n  - **Corrected Monday Score:** **`6` confirmed today** (`PsiQuantum`, `Google Spares PM III`, `CoreWeave Global Supply`, `SB Energy`, `AMAT R2628748`,",
+        "topics": [
+          "coreweave",
+          "right",
+          "manager",
+          "amat"
         ]
       }
     },
@@ -56747,7 +56748,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 108
+        "count": 109
       }
     },
     {
@@ -56755,7 +56756,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 94
+        "count": 95
       }
     },
     {
@@ -56763,7 +56764,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 91
+        "count": 92
       }
     },
     {
@@ -56771,20 +56772,20 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 71
-      }
-    },
-    {
-      "source": "chat_session:SHAREDSE",
-      "target": "topic:rejected",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 55
+        "count": 72
       }
     },
     {
       "source": "chat_session:SHAREDSE",
       "target": "topic:tailored",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 56
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 55
@@ -56803,7 +56804,7 @@
       "target": "topic:bonus",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 49
+        "count": 50
       }
     },
     {
@@ -57053,7 +57054,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 108
+        "count": 109
       }
     },
     {
@@ -57061,7 +57062,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 94
+        "count": 95
       }
     },
     {
@@ -57069,7 +57070,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 91
+        "count": 92
       }
     },
     {
@@ -57077,7 +57078,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 68
+        "count": 69
       }
     },
     {
@@ -57088,10 +57089,34 @@
     },
     {
       "source": "chat_session:b6556366",
+      "target": "topic:coreweave",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 21
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 18
+        "count": 21
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 19
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:apply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
       }
     },
     {
@@ -57104,15 +57129,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:supply",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 17
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:apply",
+      "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 16
@@ -57128,7 +57145,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:active",
+      "target": "topic:demand",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 15
@@ -57136,19 +57153,9 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:demand",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 14
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:next",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 14
-      }
+      "target": "doc_file:Resume_And_Jobs/Job122_CoreWeave_4731381006_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
     },
     {
       "source": "chat_session:b6556366",
@@ -57166,36 +57173,6 @@
       "source": "chat_session:b6556366",
       "target": "doc_file:Resume_And_Jobs/Job125_Tenstorrent_5227927007_Krithika_Nagarajan_Resume.docx",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S6621",
-      "target": "topic:back",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6621",
-      "target": "topic:call",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S6621",
-      "target": "topic:done",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S6621",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -57606,6 +57583,50 @@
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S6661",
       "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6666",
+      "target": "topic:coreweave",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6666",
+      "target": "topic:right",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6666",
+      "target": "topic:manager",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S6666",
+      "target": "topic:amat",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S6666",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S6666",
+      "target": "doc_file:Resume_And_Jobs/Job122_CoreWeave_4731381006_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
@@ -59160,7 +59181,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "f39c5eb8d4f307b4d45a095cf621958cda665bd930b979fb78e0dd652cf40e07",
+    "chats/SHARED_SESSION_STATE.md": "1eab589eddb8c1478c777519b1bfa721d3c7a954b0052837534ef28336840036",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
