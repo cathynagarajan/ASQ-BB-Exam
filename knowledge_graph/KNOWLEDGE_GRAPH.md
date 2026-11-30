@@ -1,10 +1,10 @@
 # Kubernetes Repository Knowledge Graph
 
 - **Repository Root**: `/home/krithika/workspace/ASQ-BB-Exam`
-- **Last Updated**: `2026-11-30T02:53:25.300623+00:00`
+- **Last Updated**: `2026-11-30T03:00:05.792840+00:00`
 - **Indexed Files**: `163`
-- **Total Graph Nodes**: `1489`
-- **Total Graph Edges**: `4582`
+- **Total Graph Nodes**: `1488`
+- **Total Graph Edges**: `4583`
 
 ## Entity Counts by Type
 
@@ -16,7 +16,7 @@
 | `document_file` | 107 |
 | `document_section` | 685 |
 | `html_template` | 1 |
-| `topic_entity` | 588 |
+| `topic_entity` | 587 |
 
 ## Cluster Nodes
 
