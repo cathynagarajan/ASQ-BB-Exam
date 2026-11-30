@@ -3,7 +3,7 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-11-29`
+- **Last Synced**: `2026-11-30`
 
 ---
 
@@ -73,7 +73,7 @@
   7. **SB Energy (SoftBank)** — *Manager, Supply Chain Governance & Assurance* (`6207734004`, Redwood City)
   8. **Waymo (Alphabet)** — *Global Vendor Operations Manager* (`8348363`, Mountain View — **Rejected 2026-11-18**)
   9. **Zoox (Amazon)** — *Procurement Operations Manager* (`68996f74-85e8-435d-9369-906438670794`, Foster City)
-  10. **Roblox** — *Vendor Operations, Automation* (`8174264`, San Mateo)
+  10. **Roblox** — *Vendor Operations, Automation* (`8174264`, San Mateo — **Rejected 2026-11-30**)
 - **10 Submitted Applications — Day 2 (2026-11-15 — Project 1 Complete, 20 Total!)**:
   11. **Wing (Alphabet)** — *Sourcing Manager* (`8929330002`, Palo Alto Hybrid — **Rejected 2026-11-17**)
   12. **NVIDIA** — *Sr. Program Manager, Logistics & Fulfillment Tech* (`JR2021872`, Santa Clara)
@@ -185,7 +185,7 @@
   105. **Pinterest (NYSE: PINS)** — *Sr. Project & Program Manager, Quality - Trust & Safety* (`ID 8115849`, 100% Remote US PinFlex, 98.56K–202.92K USD + equity, Pure IC, tailored `Job102` — applied **2026-11-28**, *Submitted*!)
   106. **Affirm (NASDAQ: AFRM)** — *Senior Program Manager I* (`ID 8012093003`, 100% Remote US, 165K–225K USD Bay Area base + Equity Grade 6, Pure IC, tailored `Job105` — applied **2026-11-28**, *Submitted*! `Active: 2` at Affirm!)
   - *(Note: Also freshly re-submitted **Samsara `8328373`** — *Senior Supply Planning Manager - US*, 100% Remote US, 109.18K–146.8K USD with tailored `Job106` on `2026-11-28`; previously tracked under `#59` on `2026-11-22`.)*
-- **Day-16 Sunday Holiday Sprint (2026-11-29 — `12 / 10` BRAND-NEW UNIQUE EXCEEDED [`#107–#118` across `8` Distinct Companies! 4-Day Thanksgiving Weekend Total = `45` Submissions!!] `139` Unique Tracked = `115` Active, `24` Closed/Rejected! Next Tailored Resume: `Job119`)**:
+- **Day-16 Sunday Holiday Sprint (2026-11-29 — `12 / 10` BRAND-NEW UNIQUE EXCEEDED [`#107–#118` across `8` Distinct Companies! 4-Day Thanksgiving Weekend Total = `45` Submissions!!] `139` Unique Tracked = `114` Active, `25` Closed/Rejected after Roblox `8174264` rejected `2026-11-30`! Next Tailored Resume: `Job119`)**:
   107. **Applied Materials (NASDAQ: AMAT)** — *Senior Sourcing Specialist* (`Req R2633378`, Santa Clara CA ~11 mi, 124K–171K USD + bonus/stock, Pure IC, tailored `Job107` — applied **2026-11-29**, *In Process*! `Active: 7` at AMAT!)
   108. **Zscaler (NASDAQ: ZS)** — *Staff Program Manager – Product Operations & NPI* (`ID 5250694007`, Santa Clara CA Hybrid 3d/wk ~11 mi, 164K–205K USD + equity, Pure Staff IC, tailored `Job108` — applied **2026-11-29**, *Application Received*!)
   109. **SB Energy (SoftBank)** — *Senior Manager, Strategic Category Management - Data Center Supply Chain* (`ID 6218098004`, Redwood City CA ~5 mi / Remote considered, 140K–200K USD, Pure IC, tailored `Job109` — applied **2026-11-29**, *Application Received*! `Active: 6` at SB Energy!)
