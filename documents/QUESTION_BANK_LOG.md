@@ -806,3 +806,16 @@
 - `Q1198` (`V.F.5` DPMO = 0.02 * 1,000,000 = 20,000): `B` (`✅`)
 - `Q1199` (`V.E.2` Empirical Rule +/- 3 sigma = 99.7%): Picked `B` (95.4%) vs. Correct `C` (99.7%) (`❌` — fatigue slip at Q100, taught!)
 - `Q1200` (`V.A.2` VSM 36 hrs waiting in silo = NVA waste): `A` (`✅`)
+
+
+## Audited Copilot Set 16 Recorded (`C376`–`C385` — 2026-11-30 | Copilot miscounted `8/10` -> VERIFIED TRUE SCORE: `9 / 10 = 90.0%`!! | Cumulative: `1,279 / 1,585 = 80.7%`)
+- `C376` (`V.F.3` Cpk = min(1.0, 2.33) = 1.00): `A` (`✅`)
+- `C377` (`IV.C` PERT Te = (3+24+15)/6 = 7.0): `B` (`✅`)
+- `C378` (`V.C.2` %GRR=7% < 10% & ndc=8 >= 5 -> Acceptable): `C` (`✅`)
+- `C379` (`V.F.3` Cp=2.0, Cpk=1.0 -> off-center from target): Picked `A` vs. Correct `B` (`❌` — ONLY 1 miss in the entire set!)
+- `C380` (`VI.A.2` p=0.001 & VIF=15 -> significant predictor with severe multicollinearity): `A` (`✅`)
+- `C381` (`V.E.2` +/- 2 sigma = 95%): `B` (`✅`)
+- `C382` (`V.E.1` Neither occurs = 0.80 * 0.85 = 0.68): `C` (`✅`)
+- `C383` (`VIII.A` Proportion defective + varying n -> p-chart): `C` (`✅`)
+- `C384` (`V.A.1` Bottleneck Step 2 = 4.8 > Takt 4.0): `B` (`✅`)
+- `C385` (`V.F.5` Z_lt = Z_st - 1.5 = 5.0 - 1.5 = 3.5): `C` (`✅` — NAILED straight from our cheat sheet!)
