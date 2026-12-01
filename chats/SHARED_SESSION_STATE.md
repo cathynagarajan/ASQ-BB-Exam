@@ -3,7 +3,7 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-11-30`
+- **Last Synced**: `2026-12-01`
 
 ---
 
@@ -183,7 +183,7 @@
   103. **Twilio (NYSE: TWLO)** — *Commercial Finance Manager, Carrier Relations* (`ID 8240694`, 100% Remote US, 127.92K–159.9K USD Bay Area band + equity, Senior IC, tailored `Job99` — applied **2026-11-28**, *Submitted*!)
   104. **Samsara (NYSE: IOT)** — *Sr Finance Program Manager* (`ID 8223708`, 100% Remote CA, 102.04K–154.35K USD + equity, Pure IC, tailored `Job101` — applied **2026-11-28** -> **Rejected 2026-11-30**)
   105. **Pinterest (NYSE: PINS)** — *Sr. Project & Program Manager, Quality - Trust & Safety* (`ID 8115849`, 100% Remote US PinFlex, 98.56K–202.92K USD + equity, Pure IC, tailored `Job102` — applied **2026-11-28**, *Submitted*!)
-  106. **Affirm (NASDAQ: AFRM)** — *Senior Program Manager I* (`ID 8012093003`, 100% Remote US, 165K–225K USD Bay Area base + Equity Grade 6, Pure IC, tailored `Job105` — applied **2026-11-28**, *Submitted*! `Active: 2` at Affirm!)
+  106. **Affirm (NASDAQ: AFRM)** — *Senior Program Manager I* (`ID 8012093003`, 100% Remote US, 165K–225K USD Bay Area base + Equity Grade 6, Pure IC, tailored `Job105` — applied **2026-11-28** -> **Rejected 2026-12-01**; `8037635003` Contract Mgmt still Active!)
   - *(Note: Also freshly re-submitted **Samsara `8328373`** — *Senior Supply Planning Manager - US*, 100% Remote US, 109.18K–146.8K USD with tailored `Job106` on `2026-11-28` -> **Rejected `2026-11-30`**; previously tracked/counted as closed under `#59` on `2026-11-22`. `1` other Samsara role still Active: `8327792`!)*
 - **Day-16 Sunday Holiday Sprint (2026-11-29 — `12 / 10` BRAND-NEW UNIQUE EXCEEDED [`#107–#118` across `8` Distinct Companies! 4-Day Thanksgiving Weekend Total = `45` Submissions!!] `139` Unique Tracked = `112` Active, `27` Closed/Rejected after Roblox `8174264`, HPE `1208530`, & Samsara `8223708` closed `2026-11-30`! Next Tailored Resume: `Job119`)**:
   107. **Applied Materials (NASDAQ: AMAT)** — *Senior Sourcing Specialist* (`Req R2633378`, Santa Clara CA ~11 mi, 124K–171K USD + bonus/stock, Pure IC, tailored `Job107` — applied **2026-11-29**, *In Process*! `Active: 7` at AMAT!)
@@ -198,7 +198,7 @@
   116. **Oracle (NYSE: ORCL)** — *Supply Chain Operations – Senior Supply Demand Planner 3* (`Job ID 343634`, Santa Clara CA ~11 mi, 91.4K–187K USD + bonus/equity, Pure Senior IC3, tailored `Job116` — applied **2026-11-29**, *New*! `Active: 13` at Oracle, `347821` STILL Under Consideration!)
   117. **Oklo (NYSE: OKLO)** — *Contract Manager* (`ID 6233014004`, Santa Clara CA or Remote, 110K–150K USD + equity, Pure IC, NO J.D., tailored `Job117` + Cover Letter — applied **2026-11-29**, *Application Received*!)
   118. **Oklo (NYSE: OKLO)** — *Project Delivery Lead* (`ID 6269324004`, Santa Clara CA or Remote, 150K–190K USD + equity, Pure IC, tailored `Job118` + Cover Letter — applied **2026-11-29**, *Application Received*! `Active: 2` at Oklo!)
-- **Day-17 Monday Cadence (2026-11-30 — `10 / 10` EXCEPTION SPRINT COMPLETE BEFORE 10:20 AM PST!! [`#119–#128` across `8` Companies! 5-Day Nov 26–30 Total = `55` Submissions!!] `149` Unique Tracked = `115` Active, `34` Closed/Rejected after Broadcom `R027991`, Intuitive `JOB214003`, SB Energy `6218098004`, Airbnb `8403001`/`8402949`, & Genentech `#6` closed `2026-11-30`! Next Tailored Resume: `Job129`)**:
+- **Day-17 Monday Cadence (2026-11-30 — `10 / 10` EXCEPTION SPRINT COMPLETE BEFORE 10:20 AM PST!! [`#119–#128` across `8` Companies! 5-Day Nov 26–30 Total = `55` Submissions!!] `149` Unique Tracked = `114` Active, `35` Closed/Rejected after Affirm `8012093003` rejected `2026-12-01`! Next Tailored Resume: `Job129` | Daily Floor: `5–10/weekday` on core Supply Chain / Planning / Logistics / Sourcing / Subcontracts)**:
   119. **PsiQuantum** — *Senior Operations Planning Analyst* (`ID 8203718003`, Milpitas CA ~12 mi, 138K–162.1K USD + equity, Pure IC, tailored `Job119` + Cover Letter — applied **2026-11-30**, *Application Received*!)
   120. **Google (NASDAQ: GOOGL)** — *Program Manager III, Spares Management, Data Center Equipment* (`ID 105661674035258054`, Sunnyvale CA ~9 mi, 159K–230K USD + bonus/RSUs, Pure IC, tailored `Job120` — applied **2026-11-30**, *Submitted*! **Note: Google 3-apps/30-day rolling cap reached — next Google slot opens ~2026-12-20!**)
   121. **CoreWeave (NASDAQ: CRWV)** — *Global Supply Manager* (`ID 4732148006`, Sunnyvale CA ~9 mi Hybrid 3d/wk, 134K–179K USD + bonus/equity, Pure IC, tailored `Job121` — applied **2026-11-30**, *Under Review*!)
