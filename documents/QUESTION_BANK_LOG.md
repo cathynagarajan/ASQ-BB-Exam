@@ -819,3 +819,16 @@
 - `C383` (`VIII.A` Proportion defective + varying n -> p-chart): `C` (`✅`)
 - `C384` (`V.A.1` Bottleneck Step 2 = 4.8 > Takt 4.0): `B` (`✅`)
 - `C385` (`V.F.5` Z_lt = Z_st - 1.5 = 5.0 - 1.5 = 3.5): `C` (`✅` — NAILED straight from our cheat sheet!)
+
+
+## Audited Copilot Set 17 Recorded (`C386`–`C395` — 2026-11-30 | Copilot hallucinated `7/10` [miscounted 8/10 AND got Q3 ndc=3 wrong!] -> VERIFIED TRUE SCORE: `9 / 10 = 90.0%`!! | Monday `102/120 = 85.0%`! | Cumulative: `1,288 / 1,595 = 80.8%`)
+- `C386` (`V.F.3` Cpk = min(1.00, 2.33) = 1.00): `A` (`✅`)
+- `C387` (`IV.C` PERT Te = (2+32+14)/6 = 8): `B` (`✅`)
+- `C388` (`V.C.2` %GRR=24% & ndc=3 < 5 -> AIAG Unacceptable): `C` (`✅` — COPILOT HALLUCINATED `B`! Cathy was 100% RIGHT per AIAG `ndc >= 5`!)
+- `C389` (`V.F.3` Cp=0.75, Cpk=0.75 -> centered but not capable): `A` (`✅`)
+- `C390` (`VI.A.2` p=0.42 > 0.05 & VIF=1.1 < 5 -> Predictor not significant): Picked `B` Multicollinearity vs. Correct `C` (`❌` — ONLY 1 real miss!)
+- `C391` (`V.E.2` +/- 1 sigma = 68%): `A` (`✅`)
+- `C392` (`V.E.1` Independent both occur = 0.40 * 0.10 = 0.04): `A` (`✅`)
+- `C393` (`VIII.A` Defects per unit + varying n -> u-chart): `D` (`✅`)
+- `C394` (`V.A.1` Bottleneck Step 3 = 7.2 > Takt 6.0): `C` (`✅`)
+- `C395` (`V.F.5` Z_lt = 4.2 - 1.5 = 2.7): `A` (`✅`)
