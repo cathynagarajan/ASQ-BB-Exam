@@ -832,3 +832,11 @@
 - `C393` (`VIII.A` Defects per unit + varying n -> u-chart): `D` (`✅`)
 - `C394` (`V.A.1` Bottleneck Step 3 = 7.2 > Takt 6.0): `C` (`✅`)
 - `C395` (`V.F.5` Z_lt = 4.2 - 1.5 = 2.7): `A` (`✅`)
+
+
+## Audited Copilot Set 18 Recorded (`C396`–`C400` — 2026-11-30 | Score: `4 / 5 = 80.0%` | MILESTONE: `1,600` TOTAL UNIQUE QUESTIONS COMPLETE!! | Cumulative: `1,292 / 1,600 = 80.8%`)
+- `C396` (`V.F.3` Cpk = min(4/6, 16/6) = 0.67): `A` (`✅`)
+- `C397` (`V.C.2` %GRR=6% & ndc=2 -> best option B "ndc is too low"; C had false reason "%GRR > 30%"): Picked `C` vs. Best `B` (`❌` — "Right Word + Wrong Reason" trap taught!)
+- `C398` (`VI.A.2` p=0.003 & VIF=1.4 -> significant with little multicollinearity): `A` (`✅` — FIXED from Set 17!)
+- `C399` (`V.F.3` Cp=1.80, Cpk=0.90 -> mean substantially off-center): `C` (`✅` — FIXED from Set 16!)
+- `C400` (`V.E.2` Normal 1-tail above +2 sigma = 2.5%): `C` (`✅`)
