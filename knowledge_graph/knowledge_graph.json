@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-01T15:43:34.880284+00:00",
+    "generated_at": "2026-12-01T15:45:48.029476+00:00",
     "total_files_indexed": 174,
-    "total_nodes": 1591,
+    "total_nodes": 1590,
     "total_edges": 5039,
     "node_type_counts": {
       "chat_session": 6,
@@ -12,7 +12,7 @@
       "document_file": 118,
       "document_section": 758,
       "html_template": 1,
-      "topic_entity": 606
+      "topic_entity": 605
     }
   },
   "last_change_check": {
@@ -27,15 +27,15 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 7,
+      "nodes_upserted": 12,
       "nodes_deleted": 7,
-      "edges_upserted": 14,
+      "edges_upserted": 18,
       "edges_deleted": 14,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
       "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 1591,
+      "total_nodes_in_db": 1590,
       "total_edges_in_db": 5039,
       "total_files_tracked": 175
     }
@@ -5855,7 +5855,7 @@
       "id": "topic:process",
       "type": "topic_entity",
       "name": "process",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/PValue_And_Cp_Cpk_Quick_Tables.docx",
       "description": "Shared domain topic 'process' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "process"
@@ -15955,7 +15955,7 @@
       "id": "topic:team",
       "type": "topic_entity",
       "name": "team",
-      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'team' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "team"
@@ -16100,7 +16100,7 @@
       "id": "topic:measure",
       "type": "topic_entity",
       "name": "measure",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
       "description": "Shared domain topic 'measure' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "measure"
@@ -17889,7 +17889,7 @@
       "id": "topic:mean",
       "type": "topic_entity",
       "name": "mean",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/PValue_And_Cp_Cpk_Quick_Tables.docx",
       "description": "Shared domain topic 'mean' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "mean"
@@ -19908,7 +19908,7 @@
       "id": "topic:single",
       "type": "topic_entity",
       "name": "single",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
       "description": "Shared domain topic 'single' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "single"
@@ -20085,33 +20085,13 @@
       }
     },
     {
-      "id": "topic:because",
+      "id": "topic:interest",
       "type": "topic_entity",
-      "name": "because",
+      "name": "interest",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'because' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'interest' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "because"
-      }
-    },
-    {
-      "id": "topic:homa",
-      "type": "topic_entity",
-      "name": "homa",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'homa' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "homa"
-      }
-    },
-    {
-      "id": "topic:kukke",
-      "type": "topic_entity",
-      "name": "kukke",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'kukke' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "kukke"
+        "keyword": "interest"
       }
     },
     {
@@ -20125,13 +20105,23 @@
       }
     },
     {
-      "id": "topic:tuesday",
+      "id": "topic:shared_session_state",
       "type": "topic_entity",
-      "name": "tuesday",
-      "file_path": "chats/transcript_6e8422d1.jsonl",
-      "description": "Shared domain topic 'tuesday' connecting multi-modal documents and workspace chats",
+      "name": "shared_session_state",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'shared_session_state' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "tuesday"
+        "keyword": "shared_session_state"
+      }
+    },
+    {
+      "id": "topic:synced",
+      "type": "topic_entity",
+      "name": "synced",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'synced' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "synced"
       }
     },
     {
@@ -20139,93 +20129,33 @@
       "type": "chat_session",
       "name": "Chat Session b6556366",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (2736 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session b6556366 (2738 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
         "short_id": "b6556366",
-        "turn_count": 2736,
+        "turn_count": 2738,
         "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
-          "tomorrow",
-          "cathy",
-          "because",
-          "homa",
           "krithika",
-          "kukke",
-          "morning",
-          "tuesday"
-        ]
-      }
-    },
-    {
-      "id": "topic:sub-topic",
-      "type": "topic_entity",
-      "name": "sub-topic",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'sub-topic' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "sub-topic"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7062",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7062 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S7062] **100% YES, Cathy \u2014 I've got you completely covered on Measure (`M`)!** Next study session (just say **`teach M`** whenever you're ready after tomorrow's meetings): 1. First, I will show you the **COMPLETE 2022 ASQ BoK M",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7062,
-        "role": "assistant",
-        "created_at": "2026-12-01T00:02:58Z",
-        "content_excerpt": "**100% YES, Cathy \u2014 I've got you completely covered on Measure (`M`)!**\n\nNext study session (just say **`teach M`** whenever you're ready after tomorrow's meetings):\n1. First, I will show you the **COMPLETE 2022 ASQ BoK Measure (`Domain V`) Checklist (`V.A.1` through `V.F.6`)** so not a single tiny sub-topic is ever missed.\n2. Second, I will give you **crystal-clear, tab-separated paste-ready Cheat Sheet Tables** for your Word Bible covering every single sub-topic in plain English \u2014 **zero surprises, zero hallucinations**.\n3. Third \u2014 and ONLY after you've reviewed and pasted the tables \u2014 we quiz calmly open-book until Measure feels effortless!\n\nEnjoy your dinner, smooth DDR5 RAM swap, and a deeply blessed **Kukke Subrahmanya Homa** tonight, Cathy! See you tomorrow for **`tuesday fuel`**!",
-        "topics": [
-          "measure",
           "cathy",
-          "single",
-          "sub-topic"
+          "tomorrow",
+          "interest",
+          "morning",
+          "roles",
+          "shared_session_state",
+          "synced"
         ]
       }
     },
     {
-      "id": "topic:predictor",
+      "id": "topic:because",
       "type": "topic_entity",
-      "name": "predictor",
+      "name": "because",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'predictor' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'because' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "predictor"
-      }
-    },
-    {
-      "id": "topic:significant",
-      "type": "topic_entity",
-      "name": "significant",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'significant' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "significant"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7063",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7063 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S7063] B Final 5 (Exam-Level) Q1. A stable process has: USL = 50 LSL = 30 Mean = 46 \u03c3 = 2 What is Cpk? A. 0.67 B. 1.00 C. 1.33 D. 1.67 Q2. A variable Gage R&R study reports: %GRR = 6% ndc = 2 Best conclusion? A. Acceptable meas",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7063,
-        "role": "user",
-        "created_at": "2026-12-01T00:04:47Z",
-        "content_excerpt": "B Final 5 (Exam-Level)\n\nQ1. A stable process has:\n\nUSL = 50\nLSL = 30\nMean = 46\n\u03c3 = 2\n\nWhat is Cpk?\n\nA. 0.67\n B. 1.00\n C. 1.33\n D. 1.67\n\nQ2. A variable Gage R&R study reports:\n\n%GRR = 6%\nndc = 2\n\nBest conclusion?\n\nA. Acceptable measurement system\n B. Marginal because ndc is too low\n C. Unacceptable because %GRR > 30%\n D. Process not stable\n\nQ3. A predictor in a regression model has:\n\np = 0.003\nVIF = 1.4\n\nInterpretation?\n\nA. Significant predictor with little multicollinearity concern\n B. Significant predictor with severe multicollinearity\n C. Not significant predictor\n D. Influential outlier\n\nQ4. A process has:\n\nCp = 1.80\nCpk = 0.90\n\nWhich statement is most accurate?\n\nA. Large variation problem only\n B. Centered and capable\n C. Mean is substantially off-center\n D. Process unstable\n\nQ5. A nor",
-        "topics": [
-          "predictor",
-          "process",
-          "mean",
-          "significant"
-        ]
+        "keyword": "because"
       }
     },
     {
@@ -20568,16 +20498,6 @@
       }
     },
     {
-      "id": "topic:interest",
-      "type": "topic_entity",
-      "name": "interest",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'interest' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "interest"
-      }
-    },
-    {
       "id": "topic:know",
       "type": "topic_entity",
       "name": "know",
@@ -20664,6 +20584,66 @@
           "thank",
           "interest",
           "krithika"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7092",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7092 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7092] Logged and synced (`4049005`), **Cathy**! - Marked **Palantir Technologies \u2014 *Commercial Contracts Specialist*** (submitted Nov 28) as **Rejected (`2026-12-01`)** in [SHARED_SESSION_STATE.md](file:///home/krithika/worksp",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7092,
+        "role": "assistant",
+        "created_at": "2026-12-01T15:43:39Z",
+        "content_excerpt": "Logged and synced (`4049005`), **Cathy**!\n\n- Marked **Palantir Technologies \u2014 *Commercial Contracts Specialist*** (submitted Nov 28) as **Rejected (`2026-12-01`)** in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md).\n- **Updated Pipeline:** **`149` Unique Tracked** -> **`113` Active (`75.8%`)** | **`36` Closed/Rejected** *(KG synced: `1,591` nodes | `5,039` edges | `1,591` vectors)*.\n\nReady whenever you want **`tuesday fuel`**, **`search jobs`** (for today's `5\u201310` core Supply Chain / Planning / Logistics / Sourcing roles!), or **`teach M`**!",
+        "topics": [
+          "rejected",
+          "shared_session_state",
+          "synced",
+          "active"
+        ]
+      }
+    },
+    {
+      "id": "topic:twilio",
+      "type": "topic_entity",
+      "name": "twilio",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'twilio' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "twilio"
+      }
+    },
+    {
+      "id": "topic:career",
+      "type": "topic_entity",
+      "name": "career",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'career' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "career"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7093",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7093 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S7093] Thank you for your interest in Twilio Twilio<[REDACTED_EMAIL]> You Hi Krithika, We hope this message finds you well. Thank you for your genuine interest in Twilio. We understand the dedication and hard work that goes int",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7093,
+        "role": "user",
+        "created_at": "2026-12-01T15:43:50Z",
+        "content_excerpt": "Thank you for your interest in Twilio\nTwilio<[REDACTED_EMAIL]>\nYou\n\nHi Krithika,\n\nWe hope this message finds you well. Thank you for your genuine interest in Twilio.\n\nWe understand the dedication and hard work that goes into a job search, and want you to know how much we appreciate the time and effort you put into applying for the Commercial Finance Manager, Carrier Relations position. Unfortunately, after careful consideration, the hiring team has decided not to move forward with your candidature at this time.\n\nWhile this particular role wasn\u2019t a fit, we encourage you to bookmark our career site and apply to other roles you may find interesting.\n\nYou can also stay connected by following our LinkedIn . And check out the Twilio blog for company updates, employee stories, and digital insight",
+        "topics": [
+          "twilio",
+          "career",
+          "interest",
+          "team"
         ]
       }
     },
@@ -21277,6 +21257,16 @@
       "description": "Shared domain topic 'canada' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "canada"
+      }
+    },
+    {
+      "id": "topic:tuesday",
+      "type": "topic_entity",
+      "name": "tuesday",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'tuesday' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "tuesday"
       }
     },
     {
@@ -58262,7 +58252,7 @@
       "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 63
+        "count": 64
       }
     },
     {
@@ -58571,15 +58561,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:tomorrow",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 9
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:cathy",
+      "target": "topic:krithika",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 8
@@ -58587,31 +58569,23 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:because",
+      "target": "topic:cathy",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 7
       }
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:homa",
+      "target": "topic:tomorrow",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 7
       }
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:krithika",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:kukke",
+      "target": "topic:interest",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 6
@@ -58627,7 +58601,23 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:tuesday",
+      "target": "topic:roles",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:shared_session_state",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:synced",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 6
@@ -58637,82 +58627,6 @@
       "source": "chat_session:b6556366",
       "target": "doc:documents/QUESTION_BANK_LOG.md",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7062",
-      "target": "topic:measure",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7062",
-      "target": "topic:cathy",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7062",
-      "target": "topic:single",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7062",
-      "target": "topic:sub-topic",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7062",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7063",
-      "target": "topic:predictor",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7063",
-      "target": "topic:process",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7063",
-      "target": "topic:mean",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7063",
-      "target": "topic:significant",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7063",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -59090,6 +59004,82 @@
     {
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S7086",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7092",
+      "target": "topic:rejected",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7092",
+      "target": "topic:shared_session_state",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7092",
+      "target": "topic:synced",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7092",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7092",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7093",
+      "target": "topic:twilio",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7093",
+      "target": "topic:career",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7093",
+      "target": "topic:interest",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7093",
+      "target": "topic:team",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7093",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -60648,7 +60638,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "e175a459b2a7d82187074bdf0bb0756eb48008cd2b72f26a0ccdf52227e3697c",
+    "chats/SHARED_SESSION_STATE.md": "b2a66323d3ca30b9c045ec613b2990004b4072cd61ae3b20577c034d463ded4d",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -60665,6 +60655,6 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
-    "repo.md": "7d6b7b507d373e834c60d7d4d4238503cf48bb960b5a73705fb03c915599c8d1"
+    "repo.md": "2e51e4401099faf8da4136cf11e827b5cdf3168f3a98b947b194f8a3db3a92b6"
   }
 }
