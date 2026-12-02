@@ -1,43 +1,48 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-02T14:51:05.459746+00:00",
-    "total_files_indexed": 185,
-    "total_nodes": 1696,
-    "total_edges": 5505,
+    "generated_at": "2026-12-02T16:25:32.529535+00:00",
+    "total_files_indexed": 189,
+    "total_nodes": 1723,
+    "total_edges": 5680,
     "node_type_counts": {
       "chat_session": 6,
       "chat_turn": 48,
       "document": 54,
-      "document_file": 129,
-      "document_section": 833,
+      "document_file": 133,
+      "document_section": 861,
       "html_template": 1,
-      "topic_entity": 625
+      "topic_entity": 620
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [],
+    "added": [
+      "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx"
+    ],
     "modified": [
       "chats/SHARED_SESSION_STATE.md"
     ],
     "removed": [],
-    "files_parsed": 0,
+    "files_parsed": 4,
     "files_cached_reused": 184,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 26,
-      "nodes_deleted": 5,
-      "edges_upserted": 31,
-      "edges_deleted": 18,
+      "nodes_upserted": 88,
+      "nodes_deleted": 33,
+      "edges_upserted": 249,
+      "edges_deleted": 63,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 2,
+      "files_upserted": 6,
       "files_deleted": 0,
-      "total_nodes_in_db": 1696,
-      "total_edges_in_db": 5505,
-      "total_files_tracked": 186
+      "total_nodes_in_db": 1723,
+      "total_edges_in_db": 5680,
+      "total_files_tracked": 190
     }
   },
   "nodes": [
@@ -611,7 +616,7 @@
       "id": "topic:alto",
       "type": "topic_entity",
       "name": "alto",
-      "file_path": "Resume_And_Jobs/Job58_Leidos_R00197280_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'alto' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "alto"
@@ -776,7 +781,7 @@
       "id": "topic:certified",
       "type": "topic_entity",
       "name": "certified",
-      "file_path": "Resume_And_Jobs/Job99_Twilio_8240694_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'certified' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "certified"
@@ -924,7 +929,7 @@
       "id": "topic:cscp",
       "type": "topic_entity",
       "name": "cscp",
-      "file_path": "Resume_And_Jobs/Job93_Calico_8784701002_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'cscp' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "cscp"
@@ -1705,7 +1710,7 @@
       "id": "topic:planning",
       "type": "topic_entity",
       "name": "planning",
-      "file_path": "Resume_And_Jobs/Job84_Lumentum_20261643_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'planning' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "planning"
@@ -1715,7 +1720,7 @@
       "id": "topic:supply",
       "type": "topic_entity",
       "name": "supply",
-      "file_path": "Resume_And_Jobs/Job88_Oracle_343643_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'supply' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "supply"
@@ -1905,7 +1910,7 @@
       "id": "topic:sourcing",
       "type": "topic_entity",
       "name": "sourcing",
-      "file_path": "Resume_And_Jobs/Job98_Zoox_c3877eb0_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'sourcing' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "sourcing"
@@ -2149,7 +2154,7 @@
       "id": "topic:complex",
       "type": "topic_entity",
       "name": "complex",
-      "file_path": "Resume_And_Jobs/Job108_Zscaler_5250694007_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
       "description": "Shared domain topic 'complex' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "complex"
@@ -2256,7 +2261,7 @@
       "id": "topic:cssgb",
       "type": "topic_entity",
       "name": "cssgb",
-      "file_path": "Resume_And_Jobs/Job40_Jabil_J2464637_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'cssgb' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "cssgb"
@@ -2652,7 +2657,7 @@
       "id": "topic:modeling",
       "type": "topic_entity",
       "name": "modeling",
-      "file_path": "Resume_And_Jobs/Job132_NVIDIA_JR2030028_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
       "description": "Shared domain topic 'modeling' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "modeling"
@@ -2710,7 +2715,7 @@
       "id": "topic:variance",
       "type": "topic_entity",
       "name": "variance",
-      "file_path": "Resume_And_Jobs/Job126_Logitech_148004_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
       "description": "Shared domain topic 'variance' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "variance"
@@ -2720,7 +2725,7 @@
       "id": "topic:demand",
       "type": "topic_entity",
       "name": "demand",
-      "file_path": "Resume_And_Jobs/Job137_KLA_2638659_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'demand' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "demand"
@@ -3510,7 +3515,7 @@
       "id": "topic:procurement",
       "type": "topic_entity",
       "name": "procurement",
-      "file_path": "Resume_And_Jobs/Job95_Affirm_8037635003_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'procurement' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "procurement"
@@ -3575,7 +3580,7 @@
       "id": "topic:clara",
       "type": "topic_entity",
       "name": "clara",
-      "file_path": "Resume_And_Jobs/Job117_Oklo_6233014004_Cover_Letter.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'clara' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "clara"
@@ -5094,7 +5099,7 @@
       "id": "topic:degree",
       "type": "topic_entity",
       "name": "degree",
-      "file_path": "Resume_And_Jobs/Job134_AMAT_R2627702_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
       "description": "Shared domain topic 'degree' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "degree"
@@ -6649,7 +6654,7 @@
       "id": "topic:plans",
       "type": "topic_entity",
       "name": "plans",
-      "file_path": "Resume_And_Jobs/Job137_KLA_2638659_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
       "description": "Shared domain topic 'plans' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "plans"
@@ -6997,7 +7002,7 @@
       "id": "topic:control",
       "type": "topic_entity",
       "name": "control",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/Unit1_Quality_And_Change_Leaders_Table.docx",
       "description": "Shared domain topic 'control' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "control"
@@ -7088,6 +7093,498 @@
         "sections": [],
         "keywords": [],
         "format": "md"
+      }
+    },
+    {
+      "id": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "type": "document_file",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Document Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx (7 section(s)): KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green ",
+      "metadata": {
+        "format": "docx",
+        "section_count": 7,
+        "size_bytes": 4962,
+        "topics": [
+          "supply",
+          "planning",
+          "operational",
+          "vendor",
+          "across",
+          "microsoft",
+          "accuracy",
+          "analytics"
+        ]
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:1",
+      "type": "document_section",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx [Section 1]",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 1 of Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx: KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Senior Supply Chain Plannin",
+      "metadata": {
+        "section_index": 1,
+        "section_type": "section",
+        "text_excerpt": "KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB\nPalo Alto, CA 94306  |  (201) 707-0163  |  Krithika.rao@live.com\nPROFESSIONAL SUMMARY\nAPICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Senior Supply Chain Planning Analyst with a Master\u2019s degree (M.C.A. Engineering), B.Sc. (Chemistry), and 12+ years of experience defining supply process flows, developing weekly, monthly, and quarterly supply plans, balancing shortfalls and excess capacity, and driving operational KPI analytics across 40+ facilities ($50M+ annual spend). Senior individual contributor with hands-on ERP expertise, advanced Microsoft Excel modeling skills, and a proven track record of collaborating across global cross-functional teams and external vendors to deliver measurable improvements (+40% on-time delivery, -3",
+        "char_count": 909
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:2",
+      "type": "document_section",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx [Section 2]",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 2 of Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx: CORE COMPETENCIES \u2022 Service & Supply Planning Execution: Weekly, Monthly & Quarterly Supply Plans, Shortfall & Excess Inventory Balancing, Supply Process Flows & Vendor Requirements, Allocation & Build Prioritization (40",
+      "metadata": {
+        "section_index": 2,
+        "section_type": "section",
+        "text_excerpt": "CORE COMPETENCIES\n\u2022 Service & Supply Planning Execution: Weekly, Monthly & Quarterly Supply Plans, Shortfall & Excess Inventory Balancing, Supply Process Flows & Vendor Requirements, Allocation & Build Prioritization (40+ Facilities)\n\u2022 Supply Chain Analytics & KPI Optimization: Advanced Microsoft Excel (Scenario Modeling, PivotTables, Variance Analysis), Operational Metrics & Turnaround Efficiency KPIs, Monthly Accruals & Audit Controls ($2M Scope, +66% Reporting Accuracy)\n\u2022 Cross-Functional & Global Vendor Coordination: Demand, Production, Capacity & Purchasing Alignment, Multi-Region Partner Coordination, Supplier QBRs & Root-Cause Corrective Actions (Lean Six Sigma DMAIC, +40% OTD)\n\u2022 Enterprise ERP & Process Automation: Hands-On Enterprise ERP & Microsoft Dynamics 365 (TMS-D365), WMS, E",
+        "char_count": 905
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:3",
+      "type": "document_section",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx [Section 3]",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 3 of Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx: PROFESSIONAL EXPERIENCE Ardent Mills \u2014 Denver, CO (Remote from Palo Alto, CA) Transportation Specialist | 2016 \u2013 Present \u2022 Weekly, Monthly & Quarterly Supply Plans (40+ Facilities): Develop and execute multi-site supply,",
+      "metadata": {
+        "section_index": 3,
+        "section_type": "section",
+        "text_excerpt": "PROFESSIONAL EXPERIENCE\nArdent Mills \u2014 Denver, CO (Remote from Palo Alto, CA)\nTransportation Specialist  |  2016 \u2013 Present\n\u2022 Weekly, Monthly & Quarterly Supply Plans (40+ Facilities): Develop and execute multi-site supply, capacity, and logistics plans across 40+ North American facilities ($50M+ annual spend), aligning shifting customer demand signals with regional carrier and plant supply to reduce freight spend by 30%.\n\u2022 Supply Process Flows, Tools & Vendor Requirements: Define standardized operational process flows, planning templates, and supplier SLA requirements across Tier-1 and regional vendors; monitor vendor compliance and lead corrective action plans that improved on-time delivery by 40%.\n\u2022 Shortfall Mitigation, Excess Balancing & Prioritization: Collaborate daily with demand pl",
+        "char_count": 999
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:4",
+      "type": "document_section",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx [Section 4]",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 4 of Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx: \u2022 Operational Analytics, ERP Accuracy & Financial Controls: Analyze large operational and financial datasets in Excel and Dynamics 365 (TMS-D365) to track planned-vs-actual KPIs, reconcile monthly US/Canada open accruals",
+      "metadata": {
+        "section_index": 4,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Operational Analytics, ERP Accuracy & Financial Controls: Analyze large operational and financial datasets in Excel and Dynamics 365 (TMS-D365) to track planned-vs-actual KPIs, reconcile monthly US/Canada open accruals, and enforce $2M+ in accessorial audit controls\u2014lifting reporting accuracy by 66%.\n\u2022 Process Optimization & Workflow Automation: Streamline recurring planning, fuel/rate indexing, and exception reporting workflows using Power Platform, SharePoint, and ERP/TMS integrations, boosting planning workflow efficiency by 20%.\nSelected Supply Planning & Analytics Initiatives\n\u2022 Multi-Site Supply Rebalancing & Peak Surge Readiness: Built Excel scenario models and vendor allocation plans for high-priority customer network shifts and seasonal surges, balancing dedicated vs. contracted ",
+        "char_count": 1115
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:5",
+      "type": "document_section",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx [Section 5]",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 5 of Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx: \u2022 Turnaround & Bottleneck Root-Cause Elimination ($2M Scope): Applied Lean Six Sigma DMAIC analysis to recurring dwell, scheduling, and billing exceptions across 40+ sites, deploying audit controls and vendor corrective ",
+      "metadata": {
+        "section_index": 5,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Turnaround & Bottleneck Root-Cause Elimination ($2M Scope): Applied Lean Six Sigma DMAIC analysis to recurring dwell, scheduling, and billing exceptions across 40+ sites, deploying audit controls and vendor corrective actions that recovered overbillings and accelerated cycle efficiency.\nArdent Mills \u2014 Denver, CO\nTransportation Data Specialist  |  2015 \u2013 2016\n\u2022 Supply Chain Metrics & Forecast-to-Actual Analytics: Structured multi-site volume, lead-time, utilization, and cost-variance datasets across 40+ locations to sharpen weekly/monthly planning accuracy and executive KPI visibility.\n\u2022 ERP/TMS Master Data & System Integrity: Standardized master operational tables, vendor records, and planning templates across enterprise ERP and transportation systems.\nWhiteWave Foods \u2014 Broomfield, CO\nTr",
+        "char_count": 1070
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:6",
+      "type": "document_section",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx [Section 6]",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 6 of Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx: \u2022 Operational Variance Audits & Vendor Reviews: Audited operational and billing variances against contracted assumptions and supported quarterly vendor scorecard reviews. Dalin Inc. \u2014 Carlstadt, NJ EDI / Shipping & Procu",
+      "metadata": {
+        "section_index": 6,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Operational Variance Audits & Vendor Reviews: Audited operational and billing variances against contracted assumptions and supported quarterly vendor scorecard reviews.\nDalin Inc. \u2014 Carlstadt, NJ\nEDI / Shipping & Procurement Specialist  |  2010 \u2013 2012\n\u2022 Inventory Alignment, PO Planning & EDI Compliance: Aligned purchase orders, vendor lead times, warehouse stock levels, and EDI (850/856/810) fulfillment workflows to keep supply synchronized with customer demand.\n\u2022 Cross-Functional Exception Resolution: Coordinated with vendors, warehouses, and accounting to resolve inventory and shipment variances promptly.\nEDUCATION & ACTIVE CERTIFICATIONS\n\u2022 Graduate Degree: Master of Computer Applications \u2014 Engineering (M.C.A. Engg.)\n\u2022 Undergraduate Degree: Bachelor of Science (B.Sc.) \u2014 Chemistry",
+        "char_count": 794
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:7",
+      "type": "document_section",
+      "name": "Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx [Section 7]",
+      "file_path": "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 7 of Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx: \u2022 Active Certifications: Project Management Professional (PMP) | Certified Supply Chain Professional (CSCP) | ASQ Certified Six Sigma Green Belt (CSSGB) | ASQ Certified Six Sigma Yellow Belt (CSSYB) SYSTEMS & ANALYTICAL ",
+      "metadata": {
+        "section_index": 7,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Active Certifications: Project Management Professional (PMP)  |  Certified Supply Chain Professional (CSCP)  |  ASQ Certified Six Sigma Green Belt (CSSGB)  |  ASQ Certified Six Sigma Yellow Belt (CSSYB)\nSYSTEMS & ANALYTICAL TOOLKIT\nERP & Planning Systems: Microsoft Dynamics 365 (TMS-D365), Enterprise ERP/WMS, EDI (850/856/810), Power Apps, Power Automate, SharePoint  |  Analytics & Office Suite: Advanced Microsoft Excel (Supply/Scenario Modeling, PivotTables, Variance Analysis), Microsoft PowerPoint  |  Credentials & Methodologies: APICS CSCP, PMP, ASQ CSSGB & CSSYB (Lean Six Sigma DMAIC), Supply Planning & Operational KPI Governance.",
+        "char_count": 644
+      }
+    },
+    {
+      "id": "topic:order",
+      "type": "topic_entity",
+      "name": "order",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet.txt",
+      "description": "Shared domain topic 'order' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "order"
+      }
+    },
+    {
+      "id": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "type": "document_file",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Document Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx (7 section(s)): KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green ",
+      "metadata": {
+        "format": "docx",
+        "section_count": 7,
+        "size_bytes": 4912,
+        "topics": [
+          "demand",
+          "planning",
+          "accuracy",
+          "across",
+          "variance",
+          "microsoft",
+          "order",
+          "supply"
+        ]
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:1",
+      "type": "document_section",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx [Section 1]",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 1 of Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx: KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Demand & Supply Planning An",
+      "metadata": {
+        "section_index": 1,
+        "section_type": "section",
+        "text_excerpt": "KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB\nPalo Alto, CA 94306  |  (201) 707-0163  |  Krithika.rao@live.com\nPROFESSIONAL SUMMARY\nAPICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Demand & Supply Planning Analyst with a Master\u2019s degree (M.C.A. Engineering), B.Sc. (Chemistry), and 12+ years of experience balancing customer demand forecasts against multi-site supply capacity, building execution plans with business units, tracking forecast accuracy and variance metrics, and optimizing order fulfillment allocations across 40+ facilities ($50M+ annual spend). Senior individual contributor skilled in enterprise ERP platforms and advanced Microsoft Excel modeling who partners across sales, operations, finance, and external suppliers to deliver measurable results (+40% on-time del",
+        "char_count": 918
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:2",
+      "type": "document_section",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx [Section 2]",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 2 of Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx: CORE COMPETENCIES \u2022 Demand Planning & Forecast Accuracy: Demand Signal Analysis & Forecasting, Demand-to-Supply Balancing, Build & Execution Plans, Forecast Variance & Accuracy Metrics, Order Fulfillment Allocation & Pea",
+      "metadata": {
+        "section_index": 2,
+        "section_type": "section",
+        "text_excerpt": "CORE COMPETENCIES\n\u2022 Demand Planning & Forecast Accuracy: Demand Signal Analysis & Forecasting, Demand-to-Supply Balancing, Build & Execution Plans, Forecast Variance & Accuracy Metrics, Order Fulfillment Allocation & Peak Surge Planning (40+ Sites)\n\u2022 Supply Pipeline & Inventory Optimization: Lead-Time & Capacity Constraints Management, Finished Goods & Regional Inventory Positioning, Shortfall & Excess Mitigation, Multi-Scenario Trade-Off Modeling (-30% Cost, +40% OTD)\n\u2022 Quantitative Modeling & Financial Governance: Advanced Microsoft Excel (Forecast/Scenario Modeling, PivotTables, Variance Analysis), Monthly Open Accruals & Audit Controls ($2M Scope, +66% Reporting Accuracy), Executive KPI Dashboards\n\u2022 Enterprise ERP & Cross-Functional Systems: Microsoft Dynamics 365 (TMS-D365), Enterpris",
+        "char_count": 917
+      }
+    },
+    {
+      "id": "topic:forecast",
+      "type": "topic_entity",
+      "name": "forecast",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Shared domain topic 'forecast' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "forecast"
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:3",
+      "type": "document_section",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx [Section 3]",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 3 of Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx: PROFESSIONAL EXPERIENCE Ardent Mills \u2014 Denver, CO (Remote from Palo Alto, CA) Transportation Specialist | 2016 \u2013 Present \u2022 Demand-to-Supply Balancing & Execution Plans (40+ Facilities): Manage multi-site demand-to-supply",
+      "metadata": {
+        "section_index": 3,
+        "section_type": "section",
+        "text_excerpt": "PROFESSIONAL EXPERIENCE\nArdent Mills \u2014 Denver, CO (Remote from Palo Alto, CA)\nTransportation Specialist  |  2016 \u2013 Present\n\u2022 Demand-to-Supply Balancing & Execution Plans (40+ Facilities): Manage multi-site demand-to-supply planning across 40+ North American facilities ($50M+ annual spend), aligning customer demand forecasts, seasonal promotions, and order priorities with plant and carrier capacity\u2014reducing freight spend by 30%.\n\u2022 Forecast Variance, Accuracy Metrics & Fulfillment Allocations: Track planned-vs-actual demand and delivery KPIs across Tier-1 and regional accounts; surface capacity constraints and lead-time risks early and execute allocation adjustments that lifted on-time delivery by 40%.\n\u2022 Cross-Functional Business Unit Alignment: Partner weekly with commercial/sales teams, pl",
+        "char_count": 974
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:4",
+      "type": "document_section",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx [Section 4]",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 4 of Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx: \u2022 ERP Data Integrity & Quantitative Variance Controls: Maintain planning parameters, rate tables, monthly US/Canada open accruals, and $2M+ accessorial audit controls across Dynamics 365 (TMS-D365) and Excel\u2014raising repo",
+      "metadata": {
+        "section_index": 4,
+        "section_type": "section",
+        "text_excerpt": "\u2022 ERP Data Integrity & Quantitative Variance Controls: Maintain planning parameters, rate tables, monthly US/Canada open accruals, and $2M+ accessorial audit controls across Dynamics 365 (TMS-D365) and Excel\u2014raising reporting accuracy by 66%.\n\u2022 Planning Workflow Standardization & Automation: Streamline recurring demand/rate indexing, exception tracking, and executive reporting workflows using Power Platform, SharePoint, and ERP integrations\u2014increasing operational workflow efficiency by 20%.\nSelected Demand & Supply Planning Initiatives\n\u2022 Seasonal Peak & Multi-Site Demand Surge Modeling: Built Excel scenario models and allocation plans for high-priority customer network shifts and seasonal surges, balancing dedicated vs. contracted capacity to protect order fulfillment and avoid expedited f",
+        "char_count": 1058
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:5",
+      "type": "document_section",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx [Section 5]",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 5 of Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx: \u2022 Root-Cause Bottleneck & Variance Elimination ($2M Scope): Applied Lean Six Sigma DMAIC analysis to recurring transit, scheduling, and billing variances across 40+ locations, institutionalizing audit controls and correc",
+      "metadata": {
+        "section_index": 5,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Root-Cause Bottleneck & Variance Elimination ($2M Scope): Applied Lean Six Sigma DMAIC analysis to recurring transit, scheduling, and billing variances across 40+ locations, institutionalizing audit controls and corrective actions.\nArdent Mills \u2014 Denver, CO\nTransportation Data Specialist  |  2015 \u2013 2016\n\u2022 Forecast-to-Actual & Demand Analytics: Structured multi-site volume, lead-time, capacity utilization, and variance datasets across 40+ facilities to strengthen demand forecasting accuracy and executive planning visibility.\n\u2022 ERP/TMS Master Data Governance: Standardized master operational tables, customer/carrier schedules, and KPI dashboards across enterprise ERP and transportation systems.\nWhiteWave Foods \u2014 Broomfield, CO\nTransportation & Logistics Specialist  |  2014 \u2013 2015\n\u2022 Daily Or",
+        "char_count": 1013
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:6",
+      "type": "document_section",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx [Section 6]",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 6 of Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx: \u2022 Variance Audits & Carrier Scorecard Support: Audited operational and billing variances against contracted assumptions and supported quarterly performance reviews. Dalin Inc. \u2014 Carlstadt, NJ EDI / Shipping & Procurement",
+      "metadata": {
+        "section_index": 6,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Variance Audits & Carrier Scorecard Support: Audited operational and billing variances against contracted assumptions and supported quarterly performance reviews.\nDalin Inc. \u2014 Carlstadt, NJ\nEDI / Shipping & Procurement Specialist  |  2010 \u2013 2012\n\u2022 Demand-to-Fulfillment Coordination & EDI Operations: Aligned purchase orders, supplier lead times, warehouse inventory, and EDI (850/856/810) order fulfillment to maintain high customer fill rates and accurate revenue delivery.\n\u2022 Inventory & Shipping Variance Resolution: Coordinated with suppliers, warehouses, and accounting to reconcile order and shipping discrepancies promptly.\nEDUCATION & ACTIVE CERTIFICATIONS\n\u2022 Graduate Degree: Master of Computer Applications \u2014 Engineering (M.C.A. Engg.)\n\u2022 Undergraduate Degree: Bachelor of Science (B.Sc.) \u2014",
+        "char_count": 810
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:7",
+      "type": "document_section",
+      "name": "Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx [Section 7]",
+      "file_path": "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 7 of Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx: \u2022 Active Certifications: Project Management Professional (PMP) | Certified Supply Chain Professional (CSCP) | ASQ Certified Six Sigma Green Belt (CSSGB) | ASQ Certified Six Sigma Yellow Belt (CSSYB) SYSTEMS & ANALYTICAL ",
+      "metadata": {
+        "section_index": 7,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Active Certifications: Project Management Professional (PMP)  |  Certified Supply Chain Professional (CSCP)  |  ASQ Certified Six Sigma Green Belt (CSSGB)  |  ASQ Certified Six Sigma Yellow Belt (CSSYB)\nSYSTEMS & ANALYTICAL TOOLKIT\nDemand Planning & ERP Systems: Advanced Microsoft Excel (Forecast/Scenario Modeling, PivotTables), Microsoft Dynamics 365 (TMS-D365), Enterprise ERP/WMS, EDI (850/856/810), Power Apps, Power Automate, SharePoint, Microsoft PowerPoint  |  Credentials & Methodologies: APICS Certified Supply Chain Professional (CSCP), Project Management Professional (PMP), ASQ Certified Six Sigma Green Belt (CSSGB) & Yellow Belt (CSSYB), S&OP, Demand Forecasting & Lean Six Sigma (DMAIC).",
+        "char_count": 706
+      }
+    },
+    {
+      "id": "topic:distribution",
+      "type": "topic_entity",
+      "name": "distribution",
+      "file_path": "Resume_And_Jobs/Job61_Samsara_8328373_Krithika_Nagarajan_Resume.docx",
+      "description": "Shared domain topic 'distribution' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "distribution"
+      }
+    },
+    {
+      "id": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "type": "document_file",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Document Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx (7 section(s)): KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green ",
+      "metadata": {
+        "format": "docx",
+        "section_count": 7,
+        "size_bytes": 4993,
+        "topics": [
+          "planning",
+          "demand",
+          "distribution",
+          "across",
+          "operational",
+          "supply",
+          "sigma",
+          "ai-assisted"
+        ]
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:1",
+      "type": "document_section",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx [Section 1]",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 1 of Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx: KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Senior Supply & Demand Plan",
+      "metadata": {
+        "section_index": 1,
+        "section_type": "section",
+        "text_excerpt": "KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB\nPalo Alto, CA 94306  |  (201) 707-0163  |  Krithika.rao@live.com\nPROFESSIONAL SUMMARY\nAPICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Senior Supply & Demand Planning Specialist with a Master\u2019s degree (M.C.A. Engineering), B.Sc. (Chemistry), and 12+ years of experience owning end-to-end demand forecasting, multi-site supply allocation, distribution workflow design, operational procurement, and inventory optimization across 40+ facilities ($50M+ annual spend). Senior individual contributor skilled at translating complex operational datasets into executive planning recommendations, leveraging AI-assisted and automated workflow tools to scale repetitive planning processes, and delivering measurable results (+40% on-time delivery, -",
+        "char_count": 920
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:2",
+      "type": "document_section",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx [Section 2]",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 2 of Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx: \u2022 End-to-End Supply & Demand Management: Demand Planning & Scenario Simulation, Multi-Site Supply Allocation, Forward & Reverse Distribution Workflows, Regional Capacity Scaling, Inventory & Safety Stock Optimization (40",
+      "metadata": {
+        "section_index": 2,
+        "section_type": "section",
+        "text_excerpt": "\u2022 End-to-End Supply & Demand Management: Demand Planning & Scenario Simulation, Multi-Site Supply Allocation, Forward & Reverse Distribution Workflows, Regional Capacity Scaling, Inventory & Safety Stock Optimization (40+ Sites)\n\u2022 Operational Procurement & Distribution Channels: Operational Procurement Ownership, Carrier & Supplier Qualification, Distribution Channel Design & Optimization, Contract & Rate Governance ($50M+ Scope, -30% Spend)\n\u2022 Planning Automation & AI-Assisted Modeling: Automated Planning Workflows (Power Apps, Power Automate, SharePoint), AI-Assisted Analysis & Scenario Modeling, Advanced Microsoft Excel (Forecasting & Sensitivity Models), +20% Efficiency / +66% Accuracy\n\u2022 Enterprise ERP/MRP & Executive Alignment: Microsoft Dynamics 365 (TMS-D365), Enterprise ERP/WMS, EDI",
+        "char_count": 934
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:3",
+      "type": "document_section",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx [Section 3]",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 3 of Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx: PROFESSIONAL EXPERIENCE Ardent Mills \u2014 Denver, CO (Remote from Palo Alto, CA) Transportation Specialist | 2016 \u2013 Present \u2022 End-to-End Supply, Demand & Distribution Ownership (40+ Facilities): Lead multi-site demand-to-su",
+      "metadata": {
+        "section_index": 3,
+        "section_type": "section",
+        "text_excerpt": "PROFESSIONAL EXPERIENCE\nArdent Mills \u2014 Denver, CO (Remote from Palo Alto, CA)\nTransportation Specialist  |  2016 \u2013 Present\n\u2022 End-to-End Supply, Demand & Distribution Ownership (40+ Facilities): Lead multi-site demand-to-supply planning, regional allocation, and distribution execution across 40+ North American facilities ($50M+ annual spend), dynamically matching shifting customer demand with plant and logistics capacity\u2014reducing freight spend by 30%.\n\u2022 Planning Systems, Automation & AI-Assisted Workflows: Partner across operations, IT, and finance to define requirements and modernize foundational planning and rate-governance workflows; leverage Power Platform, SharePoint, Dynamics 365 (TMS-D365), and AI-assisted analytical tools to automate repetitive reporting (+20% workflow efficiency, +",
+        "char_count": 1117
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:4",
+      "type": "document_section",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx [Section 4]",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 4 of Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx: \u2022 Complex Data Analysis & Scenario Simulation: Build quantitative Excel scenario and sensitivity models evaluating demand surges, network reroutes, dedicated vs. contracted capacity, and inventory/transit trade-offs\u2014tran",
+      "metadata": {
+        "section_index": 4,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Complex Data Analysis & Scenario Simulation: Build quantitative Excel scenario and sensitivity models evaluating demand surges, network reroutes, dedicated vs. contracted capacity, and inventory/transit trade-offs\u2014translating complex datasets into clear executive presentations.\n\u2022 Financial Controls & Variance Governance ($2M Scope): Reconcile monthly US/Canada open accruals and audit $2M+ in annual accessorial charges across executed agreements, applying Lean Six Sigma root-cause corrective actions to eliminate recurring bottlenecks and leakage.\nSelected Supply, Demand & Automation Initiatives\n\u2022 Dynamic Multi-Site Distribution Scaling & Surge Planning: Designed allocation models, backup supplier qualification, and rapid-launch distribution workflows for high-priority customer network shi",
+        "char_count": 1150
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:5",
+      "type": "document_section",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx [Section 5]",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 5 of Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx: \u2022 Accessorial & Bottleneck Root-Cause Elimination ($2M Scope): Applied Lean Six Sigma DMAIC analysis to recurring dwell, scheduling, and billing exceptions across 40+ sites, deploying audit controls and partner correctiv",
+      "metadata": {
+        "section_index": 5,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Accessorial & Bottleneck Root-Cause Elimination ($2M Scope): Applied Lean Six Sigma DMAIC analysis to recurring dwell, scheduling, and billing exceptions across 40+ sites, deploying audit controls and partner corrective actions that stabilized network flow.\nArdent Mills \u2014 Denver, CO\nTransportation Data Specialist  |  2015 \u2013 2016\n\u2022 Demand, Lead-Time & Network Analytics: Structured multi-site volume, lead-time, utilization, and forecast-vs-actual datasets across 40+ facilities to strengthen demand sensing, scenario simulation, and executive capacity decisions.\n\u2022 ERP/TMS Master Data & Planning Architecture: Standardized master operational tables, vendor profiles, and KPI dashboards across enterprise ERP and transportation systems.\nWhiteWave Foods \u2014 Broomfield, CO\nTransportation & Logistics ",
+        "char_count": 1043
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:6",
+      "type": "document_section",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx [Section 6]",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 6 of Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx: \u2022 Operational Audits & Partner Reviews: Audited operational and billing variances against contracted assumptions and supported quarterly partner KPI reviews. Dalin Inc. \u2014 Carlstadt, NJ EDI / Shipping & Procurement Specia",
+      "metadata": {
+        "section_index": 6,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Operational Audits & Partner Reviews: Audited operational and billing variances against contracted assumptions and supported quarterly partner KPI reviews.\nDalin Inc. \u2014 Carlstadt, NJ\nEDI / Shipping & Procurement Specialist  |  2010 \u2013 2012\n\u2022 Inventory Management, Procurement & EDI Fulfillment: Managed purchase order scheduling, vendor lead times, warehouse inventory alignment, and EDI (850/856/810) fulfillment workflows to keep supply synchronized with customer demand.\n\u2022 Cross-Functional Variance Resolution: Coordinated with suppliers, warehouses, and finance to reconcile inventory and shipping discrepancies promptly.\nEDUCATION & ACTIVE CERTIFICATIONS\n\u2022 Graduate Degree: Master of Computer Applications \u2014 Engineering (M.C.A. Engg.)\n\u2022 Undergraduate Degree: Bachelor of Science (B.Sc.) \u2014 Chemi",
+        "char_count": 804
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:7",
+      "type": "document_section",
+      "name": "Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx [Section 7]",
+      "file_path": "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 7 of Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx: \u2022 Active Certifications: Project Management Professional (PMP) | Certified Supply Chain Professional (CSCP) | ASQ Certified Six Sigma Green Belt (CSSGB) | ASQ Certified Six Sigma Yellow Belt (CSSYB) SYSTEMS & ANALYTICAL ",
+      "metadata": {
+        "section_index": 7,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Active Certifications: Project Management Professional (PMP)  |  Certified Supply Chain Professional (CSCP)  |  ASQ Certified Six Sigma Green Belt (CSSGB)  |  ASQ Certified Six Sigma Yellow Belt (CSSYB)\nSYSTEMS & ANALYTICAL TOOLKIT\nPlanning, ERP & Automation: Microsoft Dynamics 365 (TMS-D365), Enterprise ERP/WMS, EDI (850/856/810), Power Apps, Power Automate, SharePoint, AI-Assisted Analytical Tools  |  Quantitative & Executive Tools: Advanced Microsoft Excel (Forecasting, Scenario Simulation, PivotTables), Microsoft PowerPoint  |  Credentials & Methodologies: APICS CSCP, PMP, ASQ CSSGB & CSSYB (Lean Six Sigma DMAIC), Supply & Demand Planning.",
+        "char_count": 653
+      }
+    },
+    {
+      "id": "topic:invoice",
+      "type": "topic_entity",
+      "name": "invoice",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'invoice' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "invoice"
+      }
+    },
+    {
+      "id": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "type": "document_file",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Document Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx (7 section(s)): KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green ",
+      "metadata": {
+        "format": "docx",
+        "section_count": 7,
+        "size_bytes": 4984,
+        "topics": [
+          "procurement",
+          "vendor",
+          "invoice",
+          "power",
+          "supplier",
+          "rate",
+          "across",
+          "automate"
+        ]
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:1",
+      "type": "document_section",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx [Section 1]",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 1 of Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx: KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB Palo Alto, CA 94306 | (201) 707-0163 | Krithika.rao@live.com PROFESSIONAL SUMMARY APICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Strategic Sourcing & Procur",
+      "metadata": {
+        "section_index": 1,
+        "section_type": "section",
+        "text_excerpt": "KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB\nPalo Alto, CA 94306  |  (201) 707-0163  |  Krithika.rao@live.com\nPROFESSIONAL SUMMARY\nAPICS CSCP-, PMP-, and ASQ Certified Six Sigma Green Belt (CSSGB) Strategic Sourcing & Procurement Operations Specialist with a Master\u2019s degree (M.C.A. Engineering), B.Sc. (Chemistry), and 12+ years of hands-on procurement execution, RFQ quote analysis, purchase order lifecycle management, supplier onboarding and compliance, invoice reconciliation, and workflow automation across 40+ facilities ($50M+ annual spend). Senior individual contributor who serves as the operational bridge across deployment/operations, finance, legal, logistics, and global suppliers\u2014leveraging Power Automate and modern AI tools to streamline procurement workflows and deliver measurable ",
+        "char_count": 952
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:2",
+      "type": "document_section",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx [Section 2]",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 2 of Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx: CORE COMPETENCIES \u2022 Strategic Sourcing & RFQ Execution: End-to-End RFQ Cycles, Vendor Quote Analysis & Supplier Comparisons, Commercial Recommendation Packages, Rapid-Response Expediting & Emergency Sourcing ($50M+ Spend",
+      "metadata": {
+        "section_index": 2,
+        "section_type": "section",
+        "text_excerpt": "CORE COMPETENCIES\n\u2022 Strategic Sourcing & RFQ Execution: End-to-End RFQ Cycles, Vendor Quote Analysis & Supplier Comparisons, Commercial Recommendation Packages, Rapid-Response Expediting & Emergency Sourcing ($50M+ Spend Scope)\n\u2022 Procurement Operations & PO Lifecycle: Purchase Order Creation & Change Orders, Invoice Reconciliation & Payment Follow-Up ($2M Audit Scope), Supplier Onboarding, NDA & Compliance Documentation, ERP/Procurement Data Integrity\n\u2022 Vendor Coordination & Cross-Functional Unblocking: Global & Multi-Region Supplier Point of Contact, Lead-Time & Shipment Status Tracking, Cross-Functional Coordination across Operations, Finance, Legal & Logistics (+40% OTD)\n\u2022 Workflow Automation & Modern AI Tooling: Power Automate, Power Apps, SharePoint, Active Use of Modern AI Tools (Cop",
+        "char_count": 956
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:3",
+      "type": "document_section",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx [Section 3]",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 3 of Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx: PROFESSIONAL EXPERIENCE Ardent Mills \u2014 Denver, CO (Remote from Palo Alto, CA) Transportation Specialist | 2016 \u2013 Present \u2022 RFQ Cycles, Quote Analysis & Commercial Recommendations ($50M+ Spend): Lead competitive RFQ/RFP c",
+      "metadata": {
+        "section_index": 3,
+        "section_type": "section",
+        "text_excerpt": "PROFESSIONAL EXPERIENCE\nArdent Mills \u2014 Denver, CO (Remote from Palo Alto, CA)\nTransportation Specialist  |  2016 \u2013 Present\n\u2022 RFQ Cycles, Quote Analysis & Commercial Recommendations ($50M+ Spend): Lead competitive RFQ/RFP cycles, multi-vendor bid-tabulation comparisons, rate benchmarking, and commercial award recommendation packages across 40+ North American sites\u2014delivering a 30% freight spend reduction.\n\u2022 Supplier Onboarding, Compliance & Vendor Coordination: Serve as primary operational point of contact for Tier-1 and regional suppliers, managing vendor onboarding, contract/compliance documentation, lead-time commitments, and status tracking\u2014improving supplier on-time delivery by 40%.\n\u2022 End-to-End Billing, Invoice Reconciliation & Financial Controls: Reconcile executed contract rates aga",
+        "char_count": 994
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:4",
+      "type": "document_section",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx [Section 4]",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 4 of Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx: \u2022 Urgent Deployment Support & Cross-Functional Unblocking: Provide rapid-response sourcing, backup supplier qualification, and expedited capacity coordination for high-priority customer network shifts, partnering seamles",
+      "metadata": {
+        "section_index": 4,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Urgent Deployment Support & Cross-Functional Unblocking: Provide rapid-response sourcing, backup supplier qualification, and expedited capacity coordination for high-priority customer network shifts, partnering seamlessly with Operations, Finance, Commercial, and Logistics to keep deployments on schedule.\n\u2022 Process Improvement, Power Automate & AI-Assisted Workflows: Design and automate procurement status trackers, multi-region rate indexing, and exception alerts using Power Automate, Power Apps, SharePoint, Dynamics 365 (TMS-D365), and modern AI tools\u2014lifting workflow efficiency by 20%.\nSelected Procurement Execution & Automation Initiatives\n\u2022 Automated Procurement Tracking & Rate Control Tower: Streamlined recurring multi-region rate indexing, accrual tracking, and invoice discrepancy ",
+        "char_count": 932
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:5",
+      "type": "document_section",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx [Section 5]",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 5 of Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx: \u2022 Invoice Reconciliation & Accessorial Controls ($2M Scope): Built structured contract rate verification and invoice reconciliation workflows across $50M+ annual spend, eliminating recurring billing errors and accelerati",
+      "metadata": {
+        "section_index": 5,
+        "section_type": "section",
+        "text_excerpt": "\u2022 Invoice Reconciliation & Accessorial Controls ($2M Scope): Built structured contract rate verification and invoice reconciliation workflows across $50M+ annual spend, eliminating recurring billing errors and accelerating payment resolution.\n\u2022 Rapid-Response Supplier Qualification & Peak Expediting: Executed fast-turnaround RFQs, vendor onboarding, and dual-source contracting for urgent customer site transitions, ensuring uninterrupted on-time execution during peak surges.\nArdent Mills \u2014 Denver, CO\nTransportation Data Specialist  |  2015 \u2013 2016\n\u2022 Procurement Visibility & Asset/Rate Data Integrity: Maintained structured spend, vendor performance, and master rate datasets across 40+ locations to deliver accurate procurement status reporting and leadership visibility.\n\u2022 ERP/TMS Master Data G",
+        "char_count": 946
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:6",
+      "type": "document_section",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx [Section 6]",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 6 of Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx: WhiteWave Foods \u2014 Broomfield, CO Transportation & Logistics Specialist | 2014 \u2013 2015 \u2022 Daily Logistics & Vendor Execution: Managed daily carrier scheduling, shipment status tracking, and urgent exception escalation acros",
+      "metadata": {
+        "section_index": 6,
+        "section_type": "section",
+        "text_excerpt": "WhiteWave Foods \u2014 Broomfield, CO\nTransportation & Logistics Specialist  |  2014 \u2013 2015\n\u2022 Daily Logistics & Vendor Execution: Managed daily carrier scheduling, shipment status tracking, and urgent exception escalation across high-volume lanes to keep deliveries on schedule and minimize detention costs.\n\u2022 Invoice Reconciliation & Vendor Reviews: Reconciled carrier invoices against contracted rates, resolved commercial discrepancies, and supported quarterly vendor performance reviews.\nDalin Inc. \u2014 Carlstadt, NJ\nEDI / Shipping & Procurement Specialist  |  2010 \u2013 2012\n\u2022 Purchase Order Lifecycle, Onboarding & EDI Operations: Owned purchase order creation, change orders, competitive vendor quoting, supplier onboarding, and EDI (850/856/810) order/shipment/invoice compliance aligned with customer ",
+        "char_count": 1009
+      }
+    },
+    {
+      "id": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:7",
+      "type": "document_section",
+      "name": "Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx [Section 7]",
+      "file_path": "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "description": "Section 7 of Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx: EDUCATION & ACTIVE CERTIFICATIONS \u2022 Graduate Degree: Master of Computer Applications \u2014 Engineering (M.C.A. Engg.) \u2022 Undergraduate Degree: Bachelor of Science (B.Sc.) \u2014 Chemistry \u2022 Active Certifications: Project Managemen",
+      "metadata": {
+        "section_index": 7,
+        "section_type": "section",
+        "text_excerpt": "EDUCATION & ACTIVE CERTIFICATIONS\n\u2022 Graduate Degree: Master of Computer Applications \u2014 Engineering (M.C.A. Engg.)\n\u2022 Undergraduate Degree: Bachelor of Science (B.Sc.) \u2014 Chemistry\n\u2022 Active Certifications: Project Management Professional (PMP)  |  Certified Supply Chain Professional (CSCP)  |  ASQ Certified Six Sigma Green Belt (CSSGB)  |  ASQ Certified Six Sigma Yellow Belt (CSSYB)\nSYSTEMS & ANALYTICAL TOOLKIT\nProcurement, Automation & AI Tools: Power Automate, Power Apps, SharePoint, Modern AI Tools (Copilot, Gemini, Claude) for Procurement & Analysis, Microsoft Dynamics 365 (TMS-D365), Enterprise ERP/WMS, EDI (850/856/810)  |  Analytics & Reporting: Advanced Microsoft Excel (RFQ Bid Comparisons, PivotTables, PO Trackers), Microsoft PowerPoint  |  Credentials & Methodologies: APICS CSCP, PM",
+        "char_count": 844
       }
     },
     {
@@ -7402,7 +7899,7 @@
       "id": "topic:process",
       "type": "topic_entity",
       "name": "process",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/PValue_And_Cp_Cpk_Quick_Tables.docx",
       "description": "Shared domain topic 'process' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "process"
@@ -8273,16 +8770,6 @@
         "sections": [],
         "keywords": [],
         "format": "md"
-      }
-    },
-    {
-      "id": "topic:distribution",
-      "type": "topic_entity",
-      "name": "distribution",
-      "file_path": "Resume_And_Jobs/Job61_Samsara_8328373_Krithika_Nagarajan_Resume.docx",
-      "description": "Shared domain topic 'distribution' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "distribution"
       }
     },
     {
@@ -11033,16 +11520,6 @@
       }
     },
     {
-      "id": "topic:order",
-      "type": "topic_entity",
-      "name": "order",
-      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet.txt",
-      "description": "Shared domain topic 'order' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "order"
-      }
-    },
-    {
       "id": "doc_file:Resume_And_Jobs/Job57_RTX_01890100_Krithika_Nagarajan_Resume.docx",
       "type": "document_file",
       "name": "Job57_RTX_01890100_Krithika_Nagarajan_Resume.docx",
@@ -11075,16 +11552,6 @@
         "section_type": "section",
         "text_excerpt": "KRITHIKA (CATHY) NAGARAJAN, PMP, CSCP, CSSGB, CSSYB\nPalo Alto, CA 94306  |  (201) 707-0163  |  Krithika.rao@live.com\nPROFESSIONAL SUMMARY\nPMP-, APICS CSCP-, and ASQ Six Sigma Green & Yellow Belt-certified Procurement, Supplier Management, and Supply Chain Operations Professional with a Master of Computer Applications (M.C.A. Engineering) and 10+ years of experience managing supplier relationships, commercial pricing agreements, order scheduling and expediting, invoice and billing resolution, RFP/RFQ sourcing support, and continuous improvement across a $50M+ annual third-party portfolio (40+ North American sites). Proven track record elevating supplier On-Time Delivery by 40%, resolving $2M+ in annual invoice and accessorial discrepancies, extending contracted rate visibility from 1 to 24 ",
         "char_count": 946
-      }
-    },
-    {
-      "id": "topic:invoice",
-      "type": "topic_entity",
-      "name": "invoice",
-      "file_path": "chats/transcript_6e8422d1.jsonl",
-      "description": "Shared domain topic 'invoice' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "invoice"
       }
     },
     {
@@ -15841,7 +16308,7 @@
       "id": "topic:means",
       "type": "topic_entity",
       "name": "means",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
       "description": "Shared domain topic 'means' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "means"
@@ -15957,7 +16424,7 @@
       "id": "topic:average",
       "type": "topic_entity",
       "name": "average",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
       "description": "Shared domain topic 'average' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "average"
@@ -16218,7 +16685,7 @@
       "id": "topic:step",
       "type": "topic_entity",
       "name": "step",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/Unit1_Quality_And_Change_Leaders_Table.docx",
       "description": "Shared domain topic 'step' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "step"
@@ -17352,7 +17819,7 @@
       "id": "topic:team",
       "type": "topic_entity",
       "name": "team",
-      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'team' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "team"
@@ -17497,7 +17964,7 @@
       "id": "topic:measure",
       "type": "topic_entity",
       "name": "measure",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
       "description": "Shared domain topic 'measure' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "measure"
@@ -18298,7 +18765,7 @@
       "id": "topic:bonus",
       "type": "topic_entity",
       "name": "bonus",
-      "file_path": "documents/Unit1_Quality_And_Change_Leaders_Table.docx",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
       "description": "Shared domain topic 'bonus' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "bonus"
@@ -20047,7 +20514,7 @@
       "id": "topic:good",
       "type": "topic_entity",
       "name": "good",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/Unit2_Process_Mgmt_And_Measures_Table.docx",
       "description": "Shared domain topic 'good' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "good"
@@ -21181,7 +21648,7 @@
       "id": "topic:manager",
       "type": "topic_entity",
       "name": "manager",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'manager' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "manager"
@@ -21201,7 +21668,7 @@
       "id": "topic:rejected",
       "type": "topic_entity",
       "name": "rejected",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "file_path": "chats/transcript_b6556366.jsonl",
       "description": "Shared domain topic 'rejected' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "rejected"
@@ -21215,16 +21682,6 @@
       "description": "Shared domain topic 'nasdaq' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "nasdaq"
-      }
-    },
-    {
-      "id": "topic:remote",
-      "type": "topic_entity",
-      "name": "remote",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "Shared domain topic 'remote' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "remote"
       }
     },
     {
@@ -21247,7 +21704,7 @@
           "tailored",
           "rejected",
           "nasdaq",
-          "remote"
+          "bonus"
         ]
       }
     },
@@ -21482,33 +21939,33 @@
       }
     },
     {
-      "id": "topic:black",
+      "id": "topic:nvidia",
       "type": "topic_entity",
-      "name": "black",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'black' connecting multi-modal documents and workspace chats",
+      "name": "nvidia",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'nvidia' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "black"
+        "keyword": "nvidia"
       }
     },
     {
-      "id": "topic:drill",
+      "id": "topic:apply",
       "type": "topic_entity",
-      "name": "drill",
+      "name": "apply",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'drill' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "drill"
+        "keyword": "apply"
       }
     },
     {
-      "id": "topic:questions",
+      "id": "topic:year",
       "type": "topic_entity",
-      "name": "questions",
+      "name": "year",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'questions' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'year' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "questions"
+        "keyword": "year"
       }
     },
     {
@@ -21516,442 +21973,22 @@
       "type": "chat_session",
       "name": "Chat Session b6556366",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (2874 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session b6556366 (2884 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
         "short_id": "b6556366",
-        "turn_count": 2874,
+        "turn_count": 2884,
         "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
-          "belt",
-          "black",
-          "drill",
-          "process",
-          "time",
-          "questions",
-          "step",
-          "control"
-        ]
-      }
-    },
-    {
-      "id": "topic:switch",
-      "type": "topic_entity",
-      "name": "switch",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'switch' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "switch"
-      }
-    },
-    {
-      "id": "topic:accurate",
-      "type": "topic_entity",
-      "name": "accurate",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'accurate' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "accurate"
-      }
-    },
-    {
-      "id": "topic:precise",
-      "type": "topic_entity",
-      "name": "precise",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'precise' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "precise"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7412",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7412 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S7412] **Correct Answer: `C. Precise but not accurate`** Quick 2-switch check using your table: - **Switch #1 \u2014 Accuracy (Average vs. True `100.00`):** Average = **`100.80`** (off by `+0.80 mm` -> **Not Accurate / High Bias**).",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7412,
-        "role": "assistant",
-        "created_at": "2026-12-02T03:09:50Z",
-        "content_excerpt": "**Correct Answer: `C. Precise but not accurate`**\n\nQuick 2-switch check using your table:\n- **Switch #1 \u2014 Accuracy (Average vs. True `100.00`):** Average = **`100.80`** (off by `+0.80 mm` -> **Not Accurate / High Bias**).\n- **Switch #2 \u2014 Precision (Spread):** `100.81 - 100.79 = 0.02 mm` (**Spread LOW**, super tight cluster -> **Precise**!).\n\n*(And if the next question asks how to fix it -> **Calibrate / re-zero** against the `100 mm` master!)*",
-        "topics": [
-          "switch",
-          "accurate",
-          "average",
-          "precise"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7413",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7413 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S7413] Black Belt Drill #1 A process has: USL = 80 LSL = 50 Mean = 68 \u03c3within = 3 What is the Cpk? A. 1.33 B. 1.78 C. 2.00 D. 1.11 Black Belt Drill #2 A variable Gage R&R study reports: %Study Variation = 7% ndc = 11 How should",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7413,
-        "role": "user",
-        "created_at": "2026-12-02T03:13:38Z",
-        "content_excerpt": "Black Belt Drill #1\n\nA process has:\n\nUSL = 80\nLSL = 50\nMean = 68\n\u03c3within = 3\n\nWhat is the Cpk?\n\nA. 1.33\n B. 1.78\n C. 2.00\n D. 1.11\n\nBlack Belt Drill #2\n\nA variable Gage R&R study reports:\n\n%Study Variation = 7%\nndc = 11\n\nHow should the measurement system be classified?\n\nA. Unacceptable\n B. Marginal, may be acceptable depending on application\n C. Acceptable\n D. Accurate but not precise\n\nBlack Belt Drill #3\n\nA shipment lead-time distribution is strongly right-skewed with several extreme late deliveries. Which measure of center is most appropriate?\n\nA. Mean\n B. Median\n C. Range\n D. Standard Deviation\n\nBlack Belt Drill #4\n\nA stable process has:\n\nUSL = 110\nLSL = 90\nMean = 104\n\u03c3within = 2\n\nWhat is Cpk?\n\nA. 1.00\n B. 1.50\n C. 2.00\n D. 2.33\n\nBlack Belt Drill #5\n\nIf Event A and Event B are independe",
-        "topics": [
-          "black",
-          "belt",
-          "drill",
-          "process"
-        ]
-      }
-    },
-    {
-      "id": "topic:consumed",
-      "type": "topic_entity",
-      "name": "consumed",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'consumed' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "consumed"
-      }
-    },
-    {
-      "id": "topic:copilot",
-      "type": "topic_entity",
-      "name": "copilot",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'copilot' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "copilot"
-      }
-    },
-    {
-      "id": "topic:lifetime",
-      "type": "topic_entity",
-      "name": "lifetime",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'lifetime' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "lifetime"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7419",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7419 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S7419] ### Audited Copilot Set 19 (`C401\u2013C425`) \u2014 VERIFIED **`22 / 25 = 88.0%`!!** *(Independent audit complete: `0` Copilot grading errors this time!)* - **BRAND-NEW ALL-TIME LIFETIME RECORD:** **`1,395 / 1,725 = 80.9%`** *(on",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7419,
-        "role": "assistant",
-        "created_at": "2026-12-02T03:14:44Z",
-        "content_excerpt": "### Audited Copilot Set 19 (`C401\u2013C425`) \u2014 VERIFIED **`22 / 25 = 88.0%`!!**\n*(Independent audit complete: `0` Copilot grading errors this time!)*\n\n- **BRAND-NEW ALL-TIME LIFETIME RECORD:** **`1,395 / 1,725 = 80.9%`** *(only `5` correct answers away from **`1,400` lifetime correct!!**)*\n- **TUESDAY `125`-Q MARATHON COMPLETE:** `81 / 100` Antigravity + `22 / 25` Copilot = **`103 / 125 = 82.4%`** \u2014 **BACK-TO-BACK `125`-QUESTION DAYS (`250` questions in 48 hours!!)**!\n\n### Quick 1-Sentence Review of the Only 3 Misses (`#8`, `#14`, `#23`)\n1. **`#8` (`C408` \u2014 7 consecutive points steadily increasing -> `B`):** Even when every dot stays inside the control limits, **`6` or `7+` consecutive points climbing or dropping steadily** is a classic Nelson/Western Electric **trend rule (out of control / sp",
-        "topics": [
-          "consumed",
-          "copilot",
-          "lifetime",
-          "questions"
-        ]
-      }
-    },
-    {
-      "id": "topic:easy",
-      "type": "topic_entity",
-      "name": "easy",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'easy' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "easy"
-      }
-    },
-    {
-      "id": "topic:gone",
-      "type": "topic_entity",
-      "name": "gone",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'gone' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "gone"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7420",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7420 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S7420] good learnings - are these copilot questions easy or what do you think? these i remember mostly from GB, from AIC which we have not gone thru",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7420,
-        "role": "user",
-        "created_at": "2026-12-02T03:19:10Z",
-        "content_excerpt": "good learnings - are these copilot questions easy or what do you think? these i remember mostly from GB, from AIC which we have not gone thru",
-        "topics": [
-          "copilot",
-          "easy",
-          "gone",
-          "good"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7421",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7421 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S7421] Your instincts are **100% spot-on**, Cathy \u2014 here is the completely honest assessment: ### 1. What those Copilot sets actually are - Most of those 25 Copilot questions (`IQR`, `\u00b12 sigma = 95%`, `Spaghetti`, `Pareto`, `Hi",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7421,
-        "role": "assistant",
-        "created_at": "2026-12-02T03:19:10Z",
-        "content_excerpt": "Your instincts are **100% spot-on**, Cathy \u2014 here is the completely honest assessment:\n\n### 1. What those Copilot sets actually are\n- Most of those 25 Copilot questions (`IQR`, `\u00b12 sigma = 95%`, `Spaghetti`, `Pareto`, `Histogram`, `Bottleneck`, `p-chart`, 1-step `Cpk`) are **Green Belt / Easy-to-Medium Black Belt level**.\n- **Are they still useful? YES!** Roughly **35%\u201340%** of the real Prometric ASQ CSSBB exam *is* straightforward 1-step questions like those \u2014 banking automatic speed on them buys you precious extra minutes for the harder Black Belt questions! *(Just keep letting me audit Copilot because it occasionally misgrades or gets AIAG keys wrong.)*\n\n### 2. Where the REAL Black Belt (`A / I / C / DFSS`) exam steps way above Green Belt\nHere is what we haven't deeply locked in yet (an",
-        "topics": [
-          "belt",
-          "black",
-          "copilot",
-          "exam"
-        ]
-      }
-    },
-    {
-      "id": "topic:largest",
-      "type": "topic_entity",
-      "name": "largest",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'largest' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "largest"
-      }
-    },
-    {
-      "id": "topic:long",
-      "type": "topic_entity",
-      "name": "long",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'long' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "long"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7422",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7422 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S7422] you said M has the largest # of questions, now you say AI also have 25 questions? that means we need to spend long time with both A and I too?",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7422,
-        "role": "user",
-        "created_at": "2026-12-02T03:20:40Z",
-        "content_excerpt": "you said M has the largest # of questions, now you say AI also have 25 questions? that means we need to spend long time with both A and I too?",
-        "topics": [
-          "questions",
-          "largest",
-          "long",
-          "means"
-        ]
-      }
-    },
-    {
-      "id": "topic:weeks",
-      "type": "topic_entity",
-      "name": "weeks",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'weeks' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "weeks"
-      }
-    },
-    {
-      "id": "topic:calm",
-      "type": "topic_entity",
-      "name": "calm",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'calm' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "calm"
-      }
-    },
-    {
-      "id": "topic:budgeted",
-      "type": "topic_entity",
-      "name": "budgeted",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'budgeted' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "budgeted"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7425",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7425 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S7425] Good catch, Cathy \u2014 I casually rounded `A` and `I` up to `25` in that message! Here are the **EXACT official 2022 ASQ CSSBB question counts** from your [ASQ_CSSBB_March27_2027_Study_Plan.md](file:///home/krithika/workspa",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7425,
-        "role": "assistant",
-        "created_at": "2026-12-02T03:20:51Z",
-        "content_excerpt": "Good catch, Cathy \u2014 I casually rounded `A` and `I` up to `25` in that message! Here are the **EXACT official 2022 ASQ CSSBB question counts** from your [ASQ_CSSBB_March27_2027_Study_Plan.md](file:///home/krithika/workspace/ASQ-BB-Exam/documents/ASQ_CSSBB_March27_2027_Study_Plan.md) (`150` scored questions + `15` unscored = `165`):\n\n| Domain | Official 2022 ASQ Scored Qs | Share of Exam | Your Status Today (`Dec 1`) |\n|---|---:|---:|---|\n| **I\u2013IV (Foundations + Define)** | `12 + 12 + 15 + 20 =` **`59` Qs** | `39.3%` | **100% COMPLETE!** |\n| **V. Measure (`M`)** | **`25` Qs** *(#1 Biggest!)* | `16.7%` | **Nearly locked (`19/20` tonight \u2014 `3` weeks AHEAD of Dec 20 plan!)** |\n| **VI. Analyze (`A`)** | **`22` Qs** *(#2)* | `14.7%` | **3 calm weeks budgeted** *(even MORE time since you're ahead!",
-        "topics": [
-          "weeks",
-          "calm",
-          "budgeted",
-          "measure"
-        ]
-      }
-    },
-    {
-      "id": "topic:emphasize",
-      "type": "topic_entity",
-      "name": "emphasize",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'emphasize' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "emphasize"
-      }
-    },
-    {
-      "id": "topic:going",
-      "type": "topic_entity",
-      "name": "going",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'going' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "going"
-      }
-    },
-    {
-      "id": "topic:points",
-      "type": "topic_entity",
-      "name": "points",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'points' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "points"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7426",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7426 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S7426] so tomorrow you are going to start with A? and daily you add these DM questions that emphasize weak points?",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7426,
-        "role": "user",
-        "created_at": "2026-12-02T03:22:02Z",
-        "content_excerpt": "so tomorrow you are going to start with A? and daily you add these DM questions that emphasize weak points?",
-        "topics": [
-          "daily",
-          "emphasize",
-          "going",
-          "points"
-        ]
-      }
-    },
-    {
-      "id": "topic:shared_session_state",
-      "type": "topic_entity",
-      "name": "shared_session_state",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'shared_session_state' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "shared_session_state"
-      }
-    },
-    {
-      "id": "topic:start",
-      "type": "topic_entity",
-      "name": "start",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'start' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "start"
-      }
-    },
-    {
-      "id": "topic:tomorrow",
-      "type": "topic_entity",
-      "name": "tomorrow",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'tomorrow' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "tomorrow"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7431",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7431 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S7431] **YES \u2014 100% LOCKED IN FOR TOMORROW (Wednesday, Dec 2), Cathy!** 1. **First 10 Questions Every Day (`D` & `M` Warm-Up \u2014 `Round 107`):** Always starts with **10 spaced-repetition questions** hitting **Define (`D`)** & **M",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7431,
-        "role": "assistant",
-        "created_at": "2026-12-02T03:22:35Z",
-        "content_excerpt": "**YES \u2014 100% LOCKED IN FOR TOMORROW (Wednesday, Dec 2), Cathy!**\n\n1. **First 10 Questions Every Day (`D` & `M` Warm-Up \u2014 `Round 107`):** Always starts with **10 spaced-repetition questions** hitting **Define (`D`)** & **Measure (`M`)** weak spots (`Stratified vs. Cluster`, `CR = 1/Cp`, `7 trending points`, `Stability/Linearity`, `Spread LOW = HIGH Precision`, `Gage R&R %Contribution`, `Bayes`, `Permutation vs. Combination`, `PERT`, `DPMO/RTY`) so nothing ever goes rusty!\n2. **Then Start Analyze (`A` \u2014 `Domain VI`) ONE Bite-Sized Topic at a Time:** Following our new slow-teaching rule \u2014 **NO giant overwhelming tables!** We start gently with **`VI.A.1\u20132` (Correlation `r`/`R^2` & Regression `p-value / VIF / Adjusted R^2 / Residuals`)** -> 1 calm real-life example + 1 tiny Word Bible paste-rea",
-        "topics": [
-          "questions",
-          "shared_session_state",
-          "start",
-          "tomorrow"
-        ]
-      }
-    },
-    {
-      "id": "topic:need",
-      "type": "topic_entity",
-      "name": "need",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'need' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "need"
-      }
-    },
-    {
-      "id": "topic:slokas",
-      "type": "topic_entity",
-      "name": "slokas",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'slokas' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "slokas"
-      }
-    },
-    {
-      "id": "topic:tired",
-      "type": "topic_entity",
-      "name": "tired",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'tired' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "tired"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S7432",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S7432 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S7432] i need to do slokas then going to bed, very tired",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 7432,
-        "role": "user",
-        "created_at": "2026-12-02T03:22:54Z",
-        "content_excerpt": "i need to do slokas then going to bed, very tired",
-        "topics": [
-          "going",
-          "need",
-          "slokas",
-          "tired"
+          "nvidia",
+          "supply",
+          "demand",
+          "planning",
+          "active",
+          "apply",
+          "manager",
+          "year"
         ]
       }
     },
@@ -22056,6 +22093,346 @@
       }
     },
     {
+      "id": "topic:correct",
+      "type": "topic_entity",
+      "name": "correct",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'correct' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "correct"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7447",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7447 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7447] Good morning, Cathy! Both updates are logged cleanly in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md): - **Zillow (`P751339`)** \u2014 *Strategic Sourcing Manager* -> `Re",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7447,
+        "role": "assistant",
+        "created_at": "2026-12-02T14:51:11Z",
+        "content_excerpt": "Good morning, Cathy! Both updates are logged cleanly in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md):\n\n- **Zillow (`P751339`)** \u2014 *Strategic Sourcing Manager* -> `Rejected 2026-12-02` *(your Zillow `P751645` Sourcing PM is still Active)*\n- **Oracle (`335290`)** \u2014 *Strategic Sourcing Manager \u2013 External Mfg* -> `Rejected 2026-12-02` *(you still have **`12` active Oracle roles**, including **`347821` *Under Consideration***!)*\n- **Live Pipeline:** `160` Unique Tracked = **`119` Active (`74.4%`)** | `41` Closed/Rejected\n- **Git & KG Sync:** Pushed `026910d` (`1,696` nodes | `5,505` edges | `1,696` vectors) + re-enabled your 8:00 AM PST **`EMS report`** timer!\n\nWhenever you're ready for Wednesday, just say:\n- **`search jobs`** *(or paste a",
+        "topics": [
+          "active",
+          "rejected",
+          "sourcing",
+          "correct"
+        ]
+      }
+    },
+    {
+      "id": "topic:posted",
+      "type": "topic_entity",
+      "name": "posted",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'posted' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "posted"
+      }
+    },
+    {
+      "id": "topic:jose",
+      "type": "topic_entity",
+      "name": "jose",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'jose' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "jose"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7448",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7448 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S7448] Indeed<[REDACTED_EMAIL]> You Indeed Logo Find Jobs Sign in 19 new Supply Chain $135,000+ jobs in Palo Alto, CA These jobs match your saved job alert \u00b9 Director, Refurbished CM Operations NVIDIA Santa Clara, CA $217,500 -",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7448,
+        "role": "user",
+        "created_at": "2026-12-02T14:51:24Z",
+        "content_excerpt": "Indeed<[REDACTED_EMAIL]>\nYou\n \n \nIndeed Logo\t\nFind Jobs\n\nSign in\n\n19 new Supply Chain $135,000+ jobs in Palo Alto, CA\nThese jobs match your saved job alert \u00b9\n\nDirector, Refurbished CM Operations\n \t\nNVIDIA\n\nSanta Clara, CA\n\n$217,500 - $416,000 a year\n\nJust posted\n\nStrategic Sourcing Manager - Contract Manufacturing and NAND\n \t\nWestern Digital\n\nSan Jose, CA\n\n$151,700 - $202,200 a year\n\n \t\nEasily apply\n\n \t\nResponsive employer\n\n1 day ago\n\nOrder Fulfillment Manager, Finished Goods\nHark\n\nSan Jose, CA\n\n$120,000 - $200,000 a year\n\n1 day ago\n\nDemand Planning Analyst\n \t\nNVIDIA\n\nSanta Clara, CA\n\n$93,750 - $227,500 a year\n\nJust posted\n\nDemand Planning Analyst\n \t\nNVIDIA\n\nSanta Clara, CA\n\n$120,000 - $227,500 a year\n\nJust posted\n\nProgram Manager II, Supply Chain Procurement, Google Data Center\nGoogle\n\nSu",
+        "topics": [
+          "year",
+          "manager",
+          "posted",
+          "jose"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7467",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7467 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7467] Awesome Wednesday Indeed digest, Cathy \u2014 **3 brand-new, live Pure-IC NVIDIA Planning roles (`Santa Clara ~11 mi`, just posted!)** PLUS **Crusoe Sunnyvale (`~9 mi`)** straight from their official Ashby portal! ### Honest ",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7467,
+        "role": "assistant",
+        "created_at": "2026-12-02T14:53:41Z",
+        "content_excerpt": "Awesome Wednesday Indeed digest, Cathy \u2014 **3 brand-new, live Pure-IC NVIDIA Planning roles (`Santa Clara ~11 mi`, just posted!)** PLUS **Crusoe Sunnyvale (`~9 mi`)** straight from their official Ashby portal!\n\n### Honest Triage of All 19 Indeed Roles (`2026-12-02` \u2014 Live ATS Verified)\n\n| Verdict | Company & Role | Why |\n|---|---|---|\n| **APPLY #1 (`Job140` READY BELOW)** | **NVIDIA (`JR2030155`)** \u2014 *Senior Service Supply Planning Analyst* (`Santa Clara ~11 mi`, **142.5K\u2013279.5K USD**) | **Just Posted**, Pure Senior IC (`8+ yrs`, ERP + advanced Excel, weekly/monthly/quarterly supply plans \u2014 ZERO SQL/Python, ZERO people management!) |\n| **APPLY #2 (`Job141` next)** | **NVIDIA (`JR2030057`)** \u2014 *Demand Planning Analyst* (`Santa Clara ~11 mi`, **120K\u2013227.5K USD**) | **Just Posted**, Pure IC (`",
+        "topics": [
+          "nvidia",
+          "planning",
+          "supply",
+          "clara"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7473",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7473 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7473] **`#140` LOGGED (`1 / 5\u201310` today \u2014 `161` Unique Tracked = `120` Active [`74.5%`] / `41` Closed | `Active: 6` at NVIDIA!!)** Since your **NVIDIA Workday** tab is ALREADY open, let's knock out **NVIDIA #2 (`JR2030057`)** ",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7473,
+        "role": "assistant",
+        "created_at": "2026-12-02T15:10:45Z",
+        "content_excerpt": "**`#140` LOGGED (`1 / 5\u201310` today \u2014 `161` Unique Tracked = `120` Active [`74.5%`] / `41` Closed | `Active: 6` at NVIDIA!!)**\n\nSince your **NVIDIA Workday** tab is ALREADY open, let's knock out **NVIDIA #2 (`JR2030057`)** in 60 seconds!\n\n---\n\n### FIRE #2 (`Job141`) \u2014 NVIDIA (`JR2030057`): *Demand Planning Analyst*\n\n- **Click to Apply (Just Posted \u2014 Santa Clara ~11 mi!):**\n  [Apply to NVIDIA JR2030057 \u2014 Demand Planning Analyst](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Demand-Planning-Analyst_JR2030057)\n  *(If Workday opens to search, just type `JR2030057`!)*\n- **Comp:** **120,000 \u2013 227,500 USD** base + NVIDIA RSUs\n- **Fit:** Pure IC (`5+ yrs`, ERP + Excel, demand forecasts, build plans, variance/accuracy metrics, order fulfillment allocations ",
+        "topics": [
+          "nvidia",
+          "demand",
+          "certified",
+          "belt"
+        ]
+      }
+    },
+    {
+      "id": "topic:jr2029738",
+      "type": "topic_entity",
+      "name": "jr2029738",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'jr2029738' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "jr2029738"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7478",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7478 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7478] **`#141` LOGGED (`2 / 5\u201310` today \u2014 `162` Unique Tracked = `121` Active [`74.7%`] / `41` Closed | `Active: 7` at NVIDIA!!)** Since your **NVIDIA Workday** tab is still open, grab **NVIDIA #3 (`JR2029738`)** in 45 seconds",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7478,
+        "role": "assistant",
+        "created_at": "2026-12-02T15:13:11Z",
+        "content_excerpt": "**`#141` LOGGED (`2 / 5\u201310` today \u2014 `162` Unique Tracked = `121` Active [`74.7%`] / `41` Closed | `Active: 7` at NVIDIA!!)**\n\nSince your **NVIDIA Workday** tab is still open, grab **NVIDIA #3 (`JR2029738`)** in 45 seconds using the exact same **`Job141`** resume!\n\n---\n\n### FIRE #3 (`Job141` reuse) \u2014 NVIDIA (`JR2029738`): *Demand Planning Analyst*\n\n- **Click to Apply (Just Posted \u2014 Santa Clara ~11 mi!):**\n  [Apply to NVIDIA JR2029738 \u2014 Demand Planning Analyst](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Demand-Planning-Analyst_JR2029738)\n  *(If Workday opens to search, just type `JR2029738`!)*\n- **Comp:** **93,750 \u2013 227,500 USD** base + NVIDIA RSUs\n- **Resume Ready (`chmod 600`):**\n  [Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx](file:",
+        "topics": [
+          "nvidia",
+          "jr2029738",
+          "active",
+          "alto"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7487",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7487 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7487] **`#142` LOGGED (`3 / 5\u201310` today \u2014 `163` Unique Tracked = `122` Active [`74.8%`] / `41` Closed | `Active: 8` at NVIDIA!!)** *(Quick transparency on what I just vetted & blocked: **Waymo `8047200`** [50% travel], **Waymo",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7487,
+        "role": "assistant",
+        "created_at": "2026-12-02T15:16:20Z",
+        "content_excerpt": "**`#142` LOGGED (`3 / 5\u201310` today \u2014 `163` Unique Tracked = `122` Active [`74.8%`] / `41` Closed | `Active: 8` at NVIDIA!!)**\n\n*(Quick transparency on what I just vetted & blocked: **Waymo `8047200`** [50% travel], **Waymo `8275413`** [EE/silicon + 20% int'l travel], **Wing `8617189002`** [5d onsite], **Zoox `a50dec1e`** [people manager `3+ yrs`], and **Rubrik `8140226`** [SaaS ARR/SQL] \u2014 ALL caught & blocked before wasting a click!)*\n\n---\n\n### FIRE #4 (`Job142` \u2014 HUGE LOCAL HYBRID BULLSEYE!) \u2014 Waymo (`8248270`): *Sr. Supply & Demand Manager*\n\n- **Click to Apply (Verified Live Greenhouse \u2014 `5 miles` from Palo Alto!!):**\n  [Apply to Waymo 8248270 \u2014 Sr. Supply & Demand Manager (Mountain View Hybrid)](https://careers.withwaymo.com/jobs?gh_jid=8248270)\n- **Location / Mode:** **Mountain View, CA",
+        "topics": [
+          "supply",
+          "demand",
+          "cscp",
+          "cssgb"
+        ]
+      }
+    },
+    {
+      "id": "topic:please",
+      "type": "topic_entity",
+      "name": "please",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'please' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "please"
+      }
+    },
+    {
+      "id": "topic:thank",
+      "type": "topic_entity",
+      "name": "thank",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "thank"
+      }
+    },
+    {
+      "id": "topic:waymo",
+      "type": "topic_entity",
+      "name": "waymo",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'waymo' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "waymo"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7488",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7488 (user)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[USER S7488] Thank You for Applying to Waymo! [REDACTED_EMAIL] You Hi Krithika, Thank you for applying to the Sr. Supply & Demand Manager role! We appreciate your interest in joining our team. We are currently reviewing your applicat",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7488,
+        "role": "user",
+        "created_at": "2026-12-02T15:23:28Z",
+        "content_excerpt": "Thank You for Applying to Waymo!\n[REDACTED_EMAIL]\nYou\nHi Krithika,\n\nThank you for applying to the Sr. Supply & Demand Manager role! We appreciate your interest in joining our team. We are currently reviewing your application and our Talent Acquisition team will contact you if your qualifications are a good fit for the role or future opportunities. \n\nIn the meantime, to get to know our culture and our people, please visit the below resources. \n\nWorking at Waymo\nTeams\nBenefits\nHow we hire\nWe would love to stay in touch. Please follow us on LinkedIn and X for the latest updates.\n\nThank you,\nThe Talent Acquisition team at Waymo\n\nPlease don\u2019t reply to this email. This email is sent from an unattended mailbox.",
+        "topics": [
+          "please",
+          "team",
+          "thank",
+          "waymo"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7492",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7492 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7492] **`#143` LOGGED (`4 / 5\u201310` today \u2014 `164` Unique Tracked = `123` Active [`75.0%`] / `41` Closed | `Active: 2` at Waymo!!)** --- ### FIRE #5 (`Job143` \u2014 HITS TODAY'S `5/DAY` FLOOR BEFORE 7:30 AM!!) \u2014 Crusoe (`c48758cc`): ",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7492,
+        "role": "assistant",
+        "created_at": "2026-12-02T15:24:03Z",
+        "content_excerpt": "**`#143` LOGGED (`4 / 5\u201310` today \u2014 `164` Unique Tracked = `123` Active [`75.0%`] / `41` Closed | `Active: 2` at Waymo!!)**\n\n---\n\n### FIRE #5 (`Job143` \u2014 HITS TODAY'S `5/DAY` FLOOR BEFORE 7:30 AM!!) \u2014 Crusoe (`c48758cc`): *Strategic Sourcing Specialist, Compute*\n\n- **Click to Apply (Direct Official Crusoe Ashby Portal \u2014 Sunnyvale `~9 mi`!):**\n  [Apply to Crusoe \u2014 Strategic Sourcing Specialist, Compute (Sunnyvale, CA)](https://jobs.ashbyhq.com/Crusoe/c48758cc-79a0-468d-9a8c-b50abc88c324)\n- **Location:** **Sunnyvale, CA (~9 mi from Palo Alto)**\n- **Comp:** **110,000 \u2013 135,000 USD** base + Bonus + RSUs\n- **Fit:** Pure IC (`5+ yrs` procurement/sourcing/ops, RFQ cycles, PO lifecycle, invoice reconciliation, supplier onboarding, **Power Automate + modern AI tools [Copilot/Gemini/Claude]** litera",
+        "topics": [
+          "procurement",
+          "invoice",
+          "active",
+          "certified"
+        ]
+      }
+    },
+    {
+      "id": "topic:ruhs",
+      "type": "topic_entity",
+      "name": "ruhs",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'ruhs' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "ruhs"
+      }
+    },
+    {
+      "id": "topic:complete",
+      "type": "topic_entity",
+      "name": "complete",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'complete' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "complete"
+      }
+    },
+    {
+      "id": "topic:falck",
+      "type": "topic_entity",
+      "name": "falck",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'falck' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "falck"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7496",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7496 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7496] Running your daily 8:00 AM PST **EMS & ER Tech Report** (AMR, Falck, and RUHS) \u2014 I'll post the complete summary as soon as the RUHS scan wraps up in a few seconds.",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7496,
+        "role": "assistant",
+        "created_at": "2026-12-02T16:00:48Z",
+        "content_excerpt": "Running your daily 8:00 AM PST **EMS & ER Tech Report** (AMR, Falck, and RUHS) \u2014 I'll post the complete summary as soon as the RUHS scan wraps up in a few seconds.",
+        "topics": [
+          "ruhs",
+          "complete",
+          "daily",
+          "falck"
+        ]
+      }
+    },
+    {
+      "id": "topic:county",
+      "type": "topic_entity",
+      "name": "county",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'county' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "county"
+      }
+    },
+    {
+      "id": "topic:tech",
+      "type": "topic_entity",
+      "name": "tech",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'tech' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "tech"
+      }
+    },
+    {
+      "id": "topic:today",
+      "type": "topic_entity",
+      "name": "today",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "today"
+      }
+    },
+    {
+      "id": "topic:riverside",
+      "type": "topic_entity",
+      "name": "riverside",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'riverside' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "riverside"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S7498",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S7498 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S7498] ### Daily EMS & ER Tech Report \u2014 Wednesday, December 2, 2026 (`8:00 AM PST`) | Portal | Target Region & Roles | Live Matches Today | Notes | |---|---|---:|---| | **AMR (GMR)** | Riverside County / Coachella Valley \u2014 EMT ",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 7498,
+        "role": "assistant",
+        "created_at": "2026-12-02T16:01:00Z",
+        "content_excerpt": "### Daily EMS & ER Tech Report \u2014 Wednesday, December 2, 2026 (`8:00 AM PST`)\n\n| Portal | Target Region & Roles | Live Matches Today | Notes |\n|---|---|---:|---|\n| **AMR (GMR)** | Riverside County / Coachella Valley \u2014 EMT | **0** | `1` other CA posting spotted (outside target area: *Special Events Paramedic \u2014 Compton, CA*). |\n| **Falck / Care Ambulance** | Orange County / LA County \u2014 EMT | **0** | `4` non-EMT OC/LA postings active today (*Dispatcher*, *Night Scheduler*, *Dispatch Supervisor*, *People & Culture Mgr*). |\n| **RUHS (`governmentjobs.com/careers/riverside`)** | Riverside County \u2014 ER Tech / ED Tech / Trauma Tech / EMT | **0** | Scanned **`74`** live County postings (`6` RUHS ED roles open today \u2014 all RN / Nurse Mgr / Physician / Patient Services Coordinator). |\n\nAll 3 target porta",
+        "topics": [
+          "county",
+          "tech",
+          "today",
+          "riverside"
+        ]
+      }
+    },
+    {
       "id": "topic:home",
       "type": "topic_entity",
       "name": "home",
@@ -22093,6 +22470,16 @@
       "description": "Shared domain topic 'pl-600' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "pl-600"
+      }
+    },
+    {
+      "id": "topic:tomorrow",
+      "type": "topic_entity",
+      "name": "tomorrow",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'tomorrow' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "tomorrow"
       }
     },
     {
@@ -22155,6 +22542,16 @@
           "tell",
           "yellow"
         ]
+      }
+    },
+    {
+      "id": "topic:black",
+      "type": "topic_entity",
+      "name": "black",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'black' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "black"
       }
     },
     {
@@ -22491,6 +22888,16 @@
           "demo",
           "didn"
         ]
+      }
+    },
+    {
+      "id": "topic:calm",
+      "type": "topic_entity",
+      "name": "calm",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'calm' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "calm"
       }
     },
     {
@@ -37095,6 +37502,1326 @@
     },
     {
       "source": "doc_sec:Resume_And_Jobs/Job139_AMAT_R2632099_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 20
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:operational",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:vendor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:microsoft",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:accuracy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:analytics",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:1",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cscp",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cssgb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:2",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:microsoft",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:coordination",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:efficiency",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:3",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:plans",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:capacity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:4",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:reporting",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:accuracy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:operational",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:5",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:transportation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:daily",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:master",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:6",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:vendor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:degree",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:inventory",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:operational",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:7",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:certified",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:microsoft",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:sigma",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:demand",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:accuracy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:variance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:microsoft",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:order",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:1",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:accuracy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cscp",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cssgb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:2",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:accuracy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:forecast",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:microsoft",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:modeling",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:3",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:demand",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:capacity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:delivery",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:4",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:reporting",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:demand",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:workflow",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:5",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:transportation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:allocation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:carrier",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:6",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:shipping",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:degree",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:inventory",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:order",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:7",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:certified",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:belt",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:professional",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:sigma",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:demand",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:distribution",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:operational",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:sigma",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:ai-assisted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:1",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:workflow",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cscp",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cssgb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:2",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:distribution",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:ai-assisted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:alignment",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:3",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:distribution",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:ai-assisted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:4",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:complex",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:demand",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:5",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:transportation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:allocation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:daily",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:6",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:inventory",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:degree",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:fulfillment",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:operational",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:7",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:certified",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:microsoft",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:sigma",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:analytical",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:procurement",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:vendor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:invoice",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:power",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:supplier",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:rate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "topic:automate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:1",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:procurement",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cscp",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:1",
+      "target": "topic:cssgb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:2",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:procurement",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:supplier",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:analysis",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:2",
+      "target": "topic:coordination",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:3",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:billing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:commercial",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:compliance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:3",
+      "target": "topic:contract",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:4",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:power",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:automate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:procurement",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:4",
+      "target": "topic:rate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:5",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:rate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:master",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:5",
+      "target": "topic:vendor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:6",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:vendor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:invoice",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:order",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:6",
+      "target": "topic:shipment",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "target": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:7",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:certified",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:microsoft",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:7",
+      "target": "topic:sigma",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx:7",
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -63192,7 +64919,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 126
+        "count": 131
       }
     },
     {
@@ -63200,7 +64927,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 106
+        "count": 111
       }
     },
     {
@@ -63208,7 +64935,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 103
+        "count": 104
       }
     },
     {
@@ -63216,7 +64943,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 83
+        "count": 86
       }
     },
     {
@@ -63224,7 +64951,7 @@
       "target": "topic:tailored",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 73
+        "count": 80
       }
     },
     {
@@ -63232,7 +64959,7 @@
       "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 70
+        "count": 71
       }
     },
     {
@@ -63240,15 +64967,15 @@
       "target": "topic:nasdaq",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 60
+        "count": 63
       }
     },
     {
       "source": "chat_session:SHAREDSE",
-      "target": "topic:remote",
+      "target": "topic:bonus",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 57
+        "count": 58
       }
     },
     {
@@ -63498,7 +65225,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 126
+        "count": 131
       }
     },
     {
@@ -63506,7 +65233,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 106
+        "count": 111
       }
     },
     {
@@ -63514,7 +65241,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 103
+        "count": 104
       }
     },
     {
@@ -63522,7 +65249,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 80
+        "count": 83
       }
     },
     {
@@ -63533,7 +65260,23 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:belt",
+      "target": "topic:nvidia",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 32
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 28
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "topic:demand",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 26
@@ -63541,15 +65284,15 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:black",
+      "target": "topic:planning",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 25
+        "count": 24
       }
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:drill",
+      "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 20
@@ -63557,7 +65300,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:process",
+      "target": "topic:apply",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 20
@@ -63565,7 +65308,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:time",
+      "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 19
@@ -63573,105 +65316,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:questions",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 14
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:step",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 9
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "topic:control",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 8
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "doc:documents/ASQ_CSSBB_March27_2027_Study_Plan.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "doc:documents/QUESTION_BANK_LOG.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7412",
-      "target": "topic:switch",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7412",
-      "target": "topic:accurate",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7412",
-      "target": "topic:average",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7412",
-      "target": "topic:precise",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7412",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7413",
-      "target": "topic:black",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 20
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7413",
-      "target": "topic:belt",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 19
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7413",
-      "target": "topic:drill",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 19
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7413",
-      "target": "topic:process",
+      "target": "topic:year",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 19
@@ -63679,324 +65324,20 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7413",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7419",
-      "target": "topic:consumed",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7419",
-      "target": "topic:copilot",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7419",
-      "target": "topic:lifetime",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7419",
-      "target": "topic:questions",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7419",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7419",
-      "target": "doc:documents/QUESTION_BANK_LOG.md",
+      "target": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
-      "source": "chat_turn:b6556366:S7420",
-      "target": "topic:copilot",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7420",
-      "target": "topic:easy",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7420",
-      "target": "topic:gone",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7420",
-      "target": "topic:good",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
       "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7420",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7421",
-      "target": "topic:belt",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7421",
-      "target": "topic:black",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7421",
-      "target": "topic:copilot",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7421",
-      "target": "topic:exam",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7421",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7422",
-      "target": "topic:questions",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7422",
-      "target": "topic:largest",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7422",
-      "target": "topic:long",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7422",
-      "target": "topic:means",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7422",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7425",
-      "target": "topic:weeks",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 7
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7425",
-      "target": "topic:calm",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7425",
-      "target": "topic:budgeted",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7425",
-      "target": "topic:measure",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7425",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7425",
-      "target": "doc:documents/ASQ_CSSBB_March27_2027_Study_Plan.md",
+      "target": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
-      "source": "chat_turn:b6556366:S7426",
-      "target": "topic:daily",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7426",
-      "target": "topic:emphasize",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7426",
-      "target": "topic:going",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7426",
-      "target": "topic:points",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
       "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7426",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7431",
-      "target": "topic:questions",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7431",
-      "target": "topic:shared_session_state",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7431",
-      "target": "topic:start",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7431",
-      "target": "topic:tomorrow",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7431",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S7432",
-      "target": "topic:going",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7432",
-      "target": "topic:need",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7432",
-      "target": "topic:slokas",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S7432",
-      "target": "topic:tired",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S7432",
-      "relation": "HAS_CHAT_TURN",
+      "target": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
@@ -64072,6 +65413,410 @@
     {
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S7434",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7447",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7447",
+      "target": "topic:rejected",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7447",
+      "target": "topic:sourcing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7447",
+      "target": "topic:correct",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7447",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7448",
+      "target": "topic:year",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 19
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7448",
+      "target": "topic:manager",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7448",
+      "target": "topic:posted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7448",
+      "target": "topic:jose",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7448",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7467",
+      "target": "topic:nvidia",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7467",
+      "target": "topic:planning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7467",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7467",
+      "target": "topic:clara",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7467",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7473",
+      "target": "topic:nvidia",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7473",
+      "target": "topic:demand",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7473",
+      "target": "topic:certified",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7473",
+      "target": "topic:belt",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7473",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7473",
+      "target": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7478",
+      "target": "topic:nvidia",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7478",
+      "target": "topic:jr2029738",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7478",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7478",
+      "target": "topic:alto",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7478",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7478",
+      "target": "doc_file:Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7487",
+      "target": "topic:supply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7487",
+      "target": "topic:demand",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7487",
+      "target": "topic:cscp",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7487",
+      "target": "topic:cssgb",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7487",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7487",
+      "target": "doc_file:Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7488",
+      "target": "topic:please",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7488",
+      "target": "topic:team",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7488",
+      "target": "topic:thank",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7488",
+      "target": "topic:waymo",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7488",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7492",
+      "target": "topic:procurement",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7492",
+      "target": "topic:invoice",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7492",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7492",
+      "target": "topic:certified",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7492",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7492",
+      "target": "doc_file:Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7496",
+      "target": "topic:ruhs",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7496",
+      "target": "topic:complete",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7496",
+      "target": "topic:daily",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7496",
+      "target": "topic:falck",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7496",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S7498",
+      "target": "topic:county",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7498",
+      "target": "topic:tech",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7498",
+      "target": "topic:today",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S7498",
+      "target": "topic:riverside",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S7498",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -65526,6 +67271,10 @@
     "Resume_And_Jobs/Job138_CoreWeave_4732151006_Krithika_Nagarajan_Resume.docx": "3248d11a4aacd44def80a37973aed5fd5dab1d46b7d66e141435e847f2884e6d",
     "Resume_And_Jobs/Job139_AMAT_R2632099_Krithika_Nagarajan_Resume.docx": "460b899ca45e17363d99189b3f920a02d21da339b92d0c708d010709c0fcb34b",
     "Resume_And_Jobs/Job13_SBEnergy_Project_Logistics_Program_Manager_6196705004.md": "df0070d4467cf82d4be76c18ffa074180057b26eb640d7ba03a16e2ae1344c17",
+    "Resume_And_Jobs/Job140_NVIDIA_JR2030155_Krithika_Nagarajan_Resume.docx": "03e161b5ba93a46a67d906f94561e8011ce6500e5b60d063df010a186a36d2da",
+    "Resume_And_Jobs/Job141_NVIDIA_JR2030057_Krithika_Nagarajan_Resume.docx": "95a97ab368c200bceec116afd8f3bd6c43fd998604b1d1890e0d2e3cc8a40750",
+    "Resume_And_Jobs/Job142_Waymo_8248270_Krithika_Nagarajan_Resume.docx": "5a4ee75a3992d96d2433a602e7773c4f26bf739ab9e335cc6c6ca872b2a1fddb",
+    "Resume_And_Jobs/Job143_Crusoe_c48758cc_Krithika_Nagarajan_Resume.docx": "fecb7383893d340edfd743a87b1f9623b917fd47422f3233bc002c19a83334b6",
     "Resume_And_Jobs/Job14_Robinhood_Senior_Sourcing_Manager_MenloPark_8211219.md": "f494d71d9ed4863e4df16e35589f9ae3528173e208c20742e5b0f3f1c38813ca",
     "Resume_And_Jobs/Job15_Amgen_Strategic_Sourcing_Manager_Remote_R260128.md": "826afe2dfd3e3fe8fccba75a3d7faca8b9ddc5113b17bdcbf670fa7860552fd4",
     "Resume_And_Jobs/Job18_Rubrik_Sr_Strategic_Sourcing_Manager_PaloAlto_8114559.md": "233da7c3d5e01a5715873ad200d3ccc48ccbd2d658a5079a1af6345762775c69",
@@ -65641,7 +67390,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "0fb1a4d82af70a87eaccd5b8f8d5c9795cae4c7dd8e8b12e36d96eac160c8f3b",
+    "chats/SHARED_SESSION_STATE.md": "f8ab8ca8dd31b76800c1a700c31120ed4de055609d688d6c31fe9be053454ac5",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -65658,6 +67407,6 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
-    "repo.md": "4e47b9cfddf6b80918b5e12c556d020b3dcf6b7cd3c9819dfc745a15d0960bed"
+    "repo.md": "491686cb3f5f4b0f25133a82fec8a96cbafdad72c284afb1893b057b3ce774fa"
   }
 }
