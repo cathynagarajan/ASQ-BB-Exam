@@ -931,3 +931,16 @@
 - `Q1268` (`V.B.4` Lower Fence = Q1 - 1.5*IQR = 50 - 30 = 20): Picked `A` (30 = 1.5*IQR only) vs. Correct `D` (20) (`❌` — remember to subtract 30 from Q1=50!)
 - `Q1269` (`V.C.2` %StudyVar=10% -> %Contribution = 10^2/100 = 1%): `A` (`✅` — guessed; reinforced "Square it, divide by 100!")
 - `Q1270` (`V.F.2` Cp=1.50, Cpk=1.50 -> perfectly centered and capable): `B` (`✅` — NAILED!)
+
+
+## Round 104 (Domain V — Measure Drive to 80 — `Q1271`–`Q1280` — 2026-12-01 | Score: `9 / 10 = 90.0%`!! [3rd 9/10 Tonight! ALL 3 Target Lock-Ins CURED 3/3! 80 Tuesday Qs Done!] | Cumulative: `1,354 / 1,680 = 80.6%`)
+- `Q1271` (`V.B.3` Pick 3 WHOLE warehouses, inspect all inside = Cluster Sampling): `D` (`✅` — CURED!)
+- `Q1272` (`V.B.4` Lower Fence = Q1 - 1.5*IQR = 30 - 30 = 0): `B` (`✅` — CURED!)
+- `Q1273` (`V.C.2` %StudyVar=25% -> %Contribution = 25^2/100 = 6.25%): `C` (`✅` — CURED!)
+- `Q1274` (`V.B.3` Pull every 50th bottle = Systematic Sampling): Picked `C` (Stratified) vs. Correct `A` (Systematic) (`❌` — ONLY miss! Every k-th = Systematic)
+- `Q1275` (`V.A.1` PCE = 2 / 20 = 10%): `D` (`✅`)
+- `Q1276` (`V.B.1` NOIR Celsius = Interval): `B` (`✅`)
+- `Q1277` (`V.E.1` Weibull beta=1.0 = Constant/random failure rate, same as Exponential): `A` (`✅`)
+- `Q1278` (`V.D.1` Independent Neither occurs = 0.90*0.80 = 0.72): `C` (`✅`)
+- `Q1279` (`V.F.2` Cp=1.80, Cpk=0.85 -> strong potential, mean off-center): `D` (`✅`)
+- `Q1280` (`VIII.A` Proportion defective + varying n -> p-chart): `A` (`✅`)
