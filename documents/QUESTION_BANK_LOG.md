@@ -879,3 +879,16 @@
 - `Q1228` (`V.F.4` DPMO: 10 / (500*4) * 1,000,000 = 5,000): `C` (`✅`)
 - `Q1229` (`V.B.3` Rational Subgrouping: common cause within, special cause between): `D` (`✅`)
 - `Q1230` (`VIII.A` Defects per unit + varying n -> u-chart): `A` (`✅`)
+
+
+## Round 100 (CENTURY ROUND #100!! Domain V — Measure Deep-Lock Open-Book #4 — `Q1231`–`Q1240` — 2026-12-01 | Score: `6 / 10 = 60.0%` | Cumulative: `1,323 / 1,640 = 80.7%`)
+- `Q1231` (`V.C.4` Calibration fixes High Bias / Spread LOW): `C` (`✅` — CURED!)
+- `Q1232` (`V.C.1` Same master drifting over 8 weeks = Stability vs Linearity): Picked `B` (Linearity) vs. Correct `A` (Stability) (`❌` — taught S=Same part over time vs L=Low-to-High range)
+- `Q1233` (`V.C.2` 10-to-1 Resolution Rule: 0.50 / 10 = 0.05 mm): `B` (`✅`)
+- `Q1234` (`V.A.2` Department handoffs = Swimlane Flowchart): `D` (`✅`)
+- `Q1235` (`V.B.4` Right-skewed -> Mean > Median, report Median): Picked `B` (guessed) vs. Correct `A` (`❌` — taught "Mean chases the tail / Bill Gates coffee shop")
+- `Q1236` (`V.E.1/2` Count per hour = Poisson; Wait time between = Exponential): `C` (`✅`)
+- `Q1237` (`V.D.1` Bayes 2-Machine Box: 40 / (30+40) = 57.1%): Picked `A` (40%) vs. Correct `B` (57.1%) (`❌` — reviewed 2-Machine 1,000-item box)
+- `Q1238` (`V.D.2` Ranked 1st/2nd/3rd of 5 = Permutation 5P3 = 60): Picked `A` (10 = 5C3) vs. Correct `D` (60) (`❌` — order matters -> do NOT divide!)
+- `Q1239` (`V.F.2` Cp=1.60, Cpk=1.58, Pp=1.05, Ppk=1.02 -> strong centered short-term with long-term drift): `A` (`✅`)
+- `Q1240` (`V.C.3` Passing bad parts to customer = Miss Rate / False Accept): `C` (`✅` — requested & delivered Attribute MSA Cheat Sheet!)
