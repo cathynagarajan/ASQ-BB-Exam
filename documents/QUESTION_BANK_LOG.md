@@ -853,3 +853,16 @@
 - `Q1208` (`V.D.2` Unranked 2 of 6 suppliers = Combination 6C2 = 15): `B` (`✅` — NAILED + confirmed dividing eliminates duplicates!)
 - `Q1209` (`V.D.1` Bayes 1,000-item box: 80 / (80+90) = 47.1%): `D` (`✅` — NAILED!)
 - `Q1210` (`V.F.2/V.F.5` USL 62, LSL 38, Mean 50, s=3 -> Cpk=12/9=1.33, Z_st=4.0, Z_lt=2.5): Picked `A` vs. Correct `C` (`❌` — arithmetic check 12/9=1.33)
+
+
+## Round 98 (Domain V — Measure Deep-Lock Day 2 Open-Book #2 — `Q1211`–`Q1220` — 2026-12-01 | Score: `9 / 10 = 90.0%`!! | MILESTONE: CROSSED `1,300` LIFETIME CORRECT!! Cumulative: `1,308 / 1,620 = 80.7%`)
+- `Q1211` (`V.C.1` Avg=50.00 vs True 50.00, Spread=1.20 -> High Accuracy, Low Precision): Picked `D` vs. Correct `C` (`❌` — ONLY miss! Taught Average=Accuracy vs Spread=Precision)
+- `Q1212` (`V.D.3` CLT: left-skewed raw data, n=100, s=20 -> Approximately Normal, SE=2.0): `B` (`✅` — CURED!)
+- `Q1213` (`V.F.2/V.F.5` USL 80, LSL 50, Mean 65, s=3 -> Cpk=1.67, Z_lt=3.5): `D` (`✅` — CURED!)
+- `Q1214` (`V.A.1` Little's Law: LT = 600 / 150 = 4.0 days): `A` (`✅`)
+- `Q1215` (`V.B.4` CV = s/mean: Weight 10% > Time 5%): `C` (`✅` — guessed; explained clearly with elephant vs mouse analogy!)
+- `Q1216` (`V.B.4` Box Plot Upper Fence = Q3 + 1.5*IQR = 60 + 30 = 90): `B` (`✅`)
+- `Q1217` (`V.C.3` Attribute MSA 2 raters = Cohen's Kappa >= 0.75): `D` (`✅`)
+- `Q1218` (`V.E.1` Weibull beta=2.8 > 1 = Wear-out increasing failure rate): `A` (`✅`)
+- `Q1219` (`V.F.2` Taguchi Cpm penalizes deviation from Target T): `C` (`✅`)
+- `Q1220` (`V.F.4` RTY = 0.90*0.80*1.00 = 72% exposes Hidden Factory): `B` (`✅`)
