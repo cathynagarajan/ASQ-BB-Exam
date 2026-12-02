@@ -840,3 +840,16 @@
 - `C398` (`VI.A.2` p=0.003 & VIF=1.4 -> significant with little multicollinearity): `A` (`✅` — FIXED from Set 17!)
 - `C399` (`V.F.3` Cp=1.80, Cpk=0.90 -> mean substantially off-center): `C` (`✅` — FIXED from Set 16!)
 - `C400` (`V.E.2` Normal 1-tail above +2 sigma = 2.5%): `C` (`✅`)
+
+
+## Round 97 (Domain V — Measure Deep-Lock Day 2 Open-Book — `Q1201`–`Q1210` — 2026-12-01 | Score: `7 / 10 = 70.0%` | Cumulative: `1,299 / 1,610 = 80.7%`)
+- `Q1201` (`V.A.3` C&E Matrix prioritizes vital few Xs subjectively without proving causation): `D` (`✅` — NAILED immediately after learning!)
+- `Q1202` (`V.B.1` NOIR: Poor/Fair/Good/Excellent = Ordinal; Carrier names = Nominal): `C` (`✅` — CURED!)
+- `Q1203` (`V.C.1` Tight cluster 10.040–10.042 vs true 10.000 = High Precision, Low Accuracy/High Bias): Picked `C` vs. Correct `A` (`❌` — reviewed with bathroom scale analogy)
+- `Q1204` (`V.C.2` %StudyVar=20% -> %Contribution=4%, ndc=6 -> AIAG Marginal): `B` (`✅` — NAILED!)
+- `Q1205` (`V.C.2` Destructive pull-to-break tensile test = Nested Gage R&R): `D` (`✅` — NAILED!)
+- `Q1206` (`V.D.3` CLT: skewed raw data with n=36 -> x-bar is Approximately Normal, SE=12/6=2.0): Picked `D` (got SE=2.0 right, kept right-skewed) vs. Correct `A` (`❌` — taught CLT averaging cancels skew)
+- `Q1207` (`V.E.1` Empirical Rule one-tail below -2 sigma = 2.5%): `C` (`✅` — CURED!)
+- `Q1208` (`V.D.2` Unranked 2 of 6 suppliers = Combination 6C2 = 15): `B` (`✅` — NAILED + confirmed dividing eliminates duplicates!)
+- `Q1209` (`V.D.1` Bayes 1,000-item box: 80 / (80+90) = 47.1%): `D` (`✅` — NAILED!)
+- `Q1210` (`V.F.2/V.F.5` USL 62, LSL 38, Mean 50, s=3 -> Cpk=12/9=1.33, Z_st=4.0, Z_lt=2.5): Picked `A` vs. Correct `C` (`❌` — arithmetic check 12/9=1.33)
