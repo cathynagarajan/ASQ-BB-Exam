@@ -892,3 +892,16 @@
 - `Q1238` (`V.D.2` Ranked 1st/2nd/3rd of 5 = Permutation 5P3 = 60): Picked `A` (10 = 5C3) vs. Correct `D` (60) (`❌` — order matters -> do NOT divide!)
 - `Q1239` (`V.F.2` Cp=1.60, Cpk=1.58, Pp=1.05, Ppk=1.02 -> strong centered short-term with long-term drift): `A` (`✅`)
 - `Q1240` (`V.C.3` Passing bad parts to customer = Miss Rate / False Accept): `C` (`✅` — requested & delivered Attribute MSA Cheat Sheet!)
+
+
+## Round 101 (Domain V — Measure Clean Rematch #5 — `Q1241`–`Q1250` — 2026-12-01 | Score: `8 / 10 = 80.0%` [50 Qs DONE TUESDAY!!] | Cumulative: `1,331 / 1,650 = 80.7%`)
+- `Q1241` (`V.C.1` Same 5 mm pin drifting over 10 weeks = Stability): `C` (`✅` — CURED!)
+- `Q1242` (`V.C.1` Same afternoon 10/50/100 lb range = Linearity): Picked `B` (Stability) vs. Correct `A` (Linearity) (`❌` — Low-to-High sizes same day = Linearity!)
+- `Q1243` (`V.B.4` Left-skewed -> Mean < Median, report Median): `D` (`✅` — CURED!)
+- `Q1244` (`V.D.2` Ranked 2 of 4 trucks = Permutation 4P2 = 12): `B` (`✅` — CURED!)
+- `Q1245` (`V.D.1` Bayes 2-Plant Box: 40 / (10+40) = 80.0%): `C` (`✅` — CURED!)
+- `Q1246` (`V.C.3` Rejecting good bottles = False Alarm / False Reject): `A` (`✅` — NAILED!)
+- `Q1247` (`V.C.1` Spread LOW 0.2 g + Avg 104.0 != 100.0 -> High Precision, Low Accuracy): Picked `C` (Low Precision, Low Accuracy) vs. Correct `D` (`❌` — Spread LOW = HIGH Precision!)
+- `Q1248` (`V.C.2` %StudyVar=30% -> %Contribution=9%): `B` (`✅` — NAILED!)
+- `Q1249` (`V.B.3` 5 shipments from EACH of 4 regions = Stratified Sampling): `A` (`✅` — NAILED!)
+- `Q1250` (`V.F.5` Cpk=2.00 -> Z_st=6.0, Z_lt=4.5): `C` (`✅` — NAILED!)
