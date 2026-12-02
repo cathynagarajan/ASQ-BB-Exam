@@ -3,7 +3,7 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-12-01`
+- **Last Synced**: `2026-12-02`
 
 ---
 
@@ -121,7 +121,7 @@
   46. **Western Digital (NASDAQ: WDC)** — *Supply Chain Transformation Program Manager* (`Ref REF34953P`, San Jose CA ~15 mi, 134.8K–179.7K USD + bonus/RSUs, IC — applied **2026-11-21**, *Submitted*!)
   47. **Cerebras Systems (NASDAQ: CBRS)** — *Logistics Manager* (`ID 3ff4a790-91c0-42a9-b039-8bffab5d3ce5`, Sunnyvale CA Hybrid ~9 mi, 190K–250K USD + bonus/equity, Pure IC — applied **2026-11-21**, *Submitted*!)
   48. **Amgen (NASDAQ: AMGN)** — *Global Category Sr. Manager – Business Intelligence* (`Req R-226938`, 100% US Remote, 134.49K–181.96K USD + bonus/stock, Pure IC Procurement — applied **2026-11-21**, *Application Received*! `Active: 4` at Amgen)
-  49. **Oracle (NYSE: ORCL)** — *Strategic Sourcing Manager – External Manufacturing* (`Job ID 335290`, United States / Santa Clara CA ~11 mi preferred, 102.3K–209.5K USD + bonus/equity, Pure IC — applied **2026-11-21**, *New*!)
+  49. **Oracle (NYSE: ORCL)** — *Strategic Sourcing Manager – External Manufacturing* (`Job ID 335290`, United States / Santa Clara CA ~11 mi preferred, 102.3K–209.5K USD + bonus/equity, Pure IC — applied **2026-11-21** -> **Rejected 2026-12-02**; `12` other Oracle roles still Active incl. `347821` *Under Consideration*!)
   50. **Oracle (NYSE: ORCL)** — *Principal Sourcing Manager, External Manufacturing* (`Job ID 350956`, Santa Clara CA ~11 mi, 102.3K–209.5K USD + bonus/equity, Pure IC — applied **2026-11-21**, *New*!)
   51. **Oracle (NYSE: ORCL)** — *Principal Materials Supply Chain Management* (`Job ID 341956`, Santa Clara CA ~11 mi, 102.3K–209.5K USD + bonus/equity, Pure IC4 — applied **2026-11-21**, *New*! `Active: 3` at Oracle)
 - **Day-9 Weekend Sprint (2026-11-22 — `10 / 10` COMPLETE!! `20 / 20` Weekend Sprint! `82` Total Tracked = `69` Active, `13` Rejected)**:
@@ -147,7 +147,7 @@
   69. **Oracle (NYSE: ORCL)** — *Supplier Sourcing Program Manager 4* (`Job ID 336776`, Santa Clara CA ~11 mi, 102.3K–209.5K USD + bonus/equity, Pure IC4 — applied **2026-11-24**, *New*! `Active: 7` at Oracle, `347821` Under Consideration!)
 - **Day-12 Weekday Cadence (2026-11-25 — `5 / 4` Zero-Stretch Bullseyes COMPLETE!! `95` Total Tracked = `74` Active, `21` Rejected after Samsara `8393540` & Stanford `R2656254` rejected `2026-11-26`)**:
   70. **Amgen (NASDAQ: AMGN)** — *Supply Chain Mgr* (`Req R-262010`, 100% Remote US, 105.01K–142.07K USD + bonus/stock, Pure IC, JUST POSTED `2026-11-23` — applied **2026-11-25**, *Application Received*! `Active: 6` at Amgen!)
-  71. **Zillow Group (NASDAQ: Z)** — *Strategic Sourcing Manager* (`Req P751339`, 100% Remote US, 93.9K–150.1K USD CA + equity, Pure IC, JUST POSTED `2026-11-24` — applied **2026-11-25**, *In Process*! `Active: 2` at Zillow!)
+  71. **Zillow Group (NASDAQ: Z)** — *Strategic Sourcing Manager* (`Req P751339`, 100% Remote US, 93.9K–150.1K USD CA + equity, Pure IC, JUST POSTED `2026-11-24` — applied **2026-11-25** -> **Rejected 2026-12-02**; `P751645` still Active: `Active: 1` at Zillow!)
   72. **Broadcom (NASDAQ: AVGO)** — *Business Development, Purchasing & Vendor Relations Manager* (`Req R027991`, North San Jose CA ~12 mi, 123.1K–197K USD + bonus/RSUs, Pure IC, JUST POSTED `2026-11-23`, tailored `Job74` — applied **2026-11-25** -> **Rejected 2026-11-30**)
   73. **Oracle (NYSE: ORCL)** — *Supply Chain Operations – Principal Supply Demand Planner 4* (`Job ID 343684`, Santa Clara CA ~11 mi, 102.3K–209.5K USD + bonus/equity, Pure IC — applied **2026-11-25**, *New*! `Active: 8` at Oracle, `347821` STILL Under Consideration!)
   74. **Cadence Design Systems (NASDAQ: CDNS)** — *Strategic Sourcing Specialist* (`Req R54068`, North San Jose CA ~13 mi, 144.2K–267.8K USD + bonus/equity, Pure IC, tailored `Job75` — applied **2026-11-25**, *Review*! `Active: 3` at Cadence!)
@@ -211,7 +211,7 @@
   126. **Tenstorrent** — *Sr. Strategic Sourcing Manager, Engineering Infrastructure* (`ID 5227927007`, Santa Clara CA ~11 mi Hybrid or Remote, 100K–500K USD TC, Pure IC, tailored `Job125` — applied **2026-11-30**, *Application Received*! `Active: 2` at Tenstorrent!)
   127. **Logitech (NASDAQ: LOGI)** — *Sr. Demand Planner* (`Req 148004`, San Jose CA ~12 mi Flexible Hybrid, 119K–160K USD + bonus/ESPP, Pure IC, Posted 3d ago, tailored `Job126` — applied **2026-11-30**, *Under Consideration*!)
   128. **Stripe** — *Program Manager, Risk Operations* (`ID 8158082`, 100% Remote in United States, Senior Pure IC, tailored `Job128` — applied **2026-11-30**, *Submitted*! `Active: 5` at Stripe!)
-- **Day-18 Tuesday Core Supply Chain Sprint (2026-12-01 — `11 / 10` EXCEEDED BEFORE 9:20 AM PST across `8` Distinct Companies! [`6`-Day Nov 26–Dec 1 Streak = `66` Tailored Submissions!!] `160` Unique Tracked = `121` Active [`75.6%`], `39` Closed/Rejected after HPE `1217246-1` closed `2026-12-01`! Next Tailored Resume: `Job140`)**:
+- **Day-18 Tuesday Core Supply Chain Sprint (2026-12-01 — `11 / 10` EXCEEDED BEFORE 9:20 AM PST across `8` Distinct Companies! [`6`-Day Nov 26–Dec 1 Streak = `66` Tailored Submissions!!] `160` Unique Tracked = `119` Active [`74.4%`], `41` Closed/Rejected after Zillow `P751339` & Oracle `335290` rejected `2026-12-02`! Next Tailored Resume: `Job140`)**:
   129. **Hewlett Packard Enterprise (NYSE: HPE)** — *Mega Deals Commercial Lead* (`Req 1219661-2`, Sunnyvale CA Hybrid `2d/wk` ~9 mi, 124K–251K USD CA base + incentives, Pure Master IC, Posted Nov 30, tailored `Job129` — applied **2026-12-01**, *In Progress*! `Active: 1` at HPE!)
   130. **Hewlett Packard Enterprise (NYSE: HPE)** — *Networking Supply Chain Project Manager* (`Req 1217246-1`, Sunnyvale CA Hybrid `2d/wk` ~9 mi, 124K–251K USD CA base + incentives, Pure IC, Posted Nov 30, tailored `Job130` — applied **2026-12-01** -> **Closed/Filled 2026-12-01**)
   131. **Western Digital (NASDAQ: WDC)** — *Strategic Sourcing Manager - Contract Manufacturing and NAND* (`ID 744000164376339` / `REF35091F`, San Jose CA, 151.7K–202.2K USD + STI/RSUs, Pure IC P109, Released Nov 30, tailored `Job131` — applied **2026-12-01**, *Submitted*! `Active: 3` at Western Digital!)
