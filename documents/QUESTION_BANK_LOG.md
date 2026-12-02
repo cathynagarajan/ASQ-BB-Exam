@@ -918,3 +918,16 @@
 - `Q1258` (`V.E.1` Weibull beta=0.6 < 1 = Infant mortality): `C` (`✅` — NAILED!)
 - `Q1259` (`V.F.1` 5 points out of control -> stabilize BEFORE Cpk): Picked `C` (Cpm) vs. Correct `B` (Stabilize first) (`❌` — never compute Cp/Cpk/Cpm on an unstable process!)
 - `Q1260` (`VIII.A` Count of defective bags + constant n=200 = np-chart): Picked `B` (c-chart) vs. Correct `C` (np-chart) (`❌` — Defective units Pass/Fail = p/np; Defects per unit = c/u)
+
+
+## Round 103 (Domain V — Measure Rematch & Polish — `Q1261`–`Q1270` — 2026-12-01 | Score: `8 / 10 = 80.0%` [ALL 4 R102 Misses CURED 4/4!! 70 Tuesday Qs Done!] | Cumulative: `1,345 / 1,670 = 80.5%`)
+- `Q1261` (`V.E.1` 1000 +- 3*5 = 985 to 1015 -> +-3 sigma = 99.7%): `C` (`✅` — CURED!)
+- `Q1262` (`V.E.2` Fixed n=15 Pass/Fail from huge 50,000 lot = Binomial): `B` (`✅` — CURED!)
+- `Q1263` (`V.F.1` Verify statistical stability BEFORE Cp/Cpk/Cpm): `A` (`✅` — CURED!)
+- `Q1264` (`VIII.A` Defective boards + constant n=100 = np-chart): `D` (`✅` — CURED!)
+- `Q1265` (`VIII.A` Weaving flaws per constant 10-sq-m roll = c-chart): `B` (`✅` — NAILED!)
+- `Q1266` (`V.A.2` Physical walking/forklift paths = Spaghetti Diagram): `A` (`✅` — NAILED!)
+- `Q1267` (`V.B.3` Pick 4 WHOLE stores, audit EVERY invoice inside = Cluster Sampling): Picked `A` (Stratified) vs. Correct `C` (Cluster) (`❌` — grape cluster analogy)
+- `Q1268` (`V.B.4` Lower Fence = Q1 - 1.5*IQR = 50 - 30 = 20): Picked `A` (30 = 1.5*IQR only) vs. Correct `D` (20) (`❌` — remember to subtract 30 from Q1=50!)
+- `Q1269` (`V.C.2` %StudyVar=10% -> %Contribution = 10^2/100 = 1%): `A` (`✅` — guessed; reinforced "Square it, divide by 100!")
+- `Q1270` (`V.F.2` Cp=1.50, Cpk=1.50 -> perfectly centered and capable): `B` (`✅` — NAILED!)
