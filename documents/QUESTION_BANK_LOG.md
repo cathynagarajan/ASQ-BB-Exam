@@ -905,3 +905,16 @@
 - `Q1248` (`V.C.2` %StudyVar=30% -> %Contribution=9%): `B` (`✅` — NAILED!)
 - `Q1249` (`V.B.3` 5 shipments from EACH of 4 regions = Stratified Sampling): `A` (`✅` — NAILED!)
 - `Q1250` (`V.F.5` Cpk=2.00 -> Z_st=6.0, Z_lt=4.5): `C` (`✅` — NAILED!)
+
+
+## Round 102 (Domain V — Measure Final 2-Habit Lock-In — `Q1251`–`Q1260` — 2026-12-01 | Score: `6 / 10 = 60.0%` [5/5 on Q1251–Q1255; BOTH Target Habits CURED!! 60 Tuesday Qs Complete!] | Cumulative: `1,337 / 1,660 = 80.5%`)
+- `Q1251` (`V.C.1` Torque wrench 20/60/100 ft-lbs same afternoon = Linearity): `B` (`✅` — CURED!)
+- `Q1252` (`V.C.1` Spread LOW 0.02 + Avg 50.25 != 50.00 -> High Precision, Low Accuracy): `A` (`✅` — CURED!)
+- `Q1253` (`V.C.1` Different operators Alice vs Bob/Carlos = Reproducibility): `D` (`✅` — NAILED!)
+- `Q1254` (`V.C.2` AIAG ndc=3 < 5 -> Unacceptable even with %SV=8%): `C` (`✅` — NAILED!)
+- `Q1255` (`V.D.3` Cut SE in half -> quadruple sample size n: 16*4 = 64): `B` (`✅` — NAILED!)
+- `Q1256` (`V.E.1` 500 +- 3*10 = 470 to 530 -> +-3 sigma = 99.7%): Picked `C` (97.5%) vs. Correct `D` (99.7%) (`❌` — tired slip; 3 steps = 99.7%)
+- `Q1257` (`V.E.2` Fixed n=10 Pass/Fail from huge 100,000 lot = Binomial): Picked `B` (Hypergeometric) vs. Correct `A` (Binomial) (`❌` — Huge lot = Binomial; Tiny lot without replacement = Hypergeometric)
+- `Q1258` (`V.E.1` Weibull beta=0.6 < 1 = Infant mortality): `C` (`✅` — NAILED!)
+- `Q1259` (`V.F.1` 5 points out of control -> stabilize BEFORE Cpk): Picked `C` (Cpm) vs. Correct `B` (Stabilize first) (`❌` — never compute Cp/Cpk/Cpm on an unstable process!)
+- `Q1260` (`VIII.A` Count of defective bags + constant n=200 = np-chart): Picked `B` (c-chart) vs. Correct `C` (np-chart) (`❌` — Defective units Pass/Fail = p/np; Defects per unit = c/u)
