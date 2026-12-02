@@ -866,3 +866,16 @@
 - `Q1218` (`V.E.1` Weibull beta=2.8 > 1 = Wear-out increasing failure rate): `A` (`✅`)
 - `Q1219` (`V.F.2` Taguchi Cpm penalizes deviation from Target T): `C` (`✅`)
 - `Q1220` (`V.F.4` RTY = 0.90*0.80*1.00 = 72% exposes Hidden Factory): `B` (`✅`)
+
+
+## Round 99 (Domain V — Measure Deep-Lock Open-Book #3 — `Q1221`–`Q1230` — 2026-12-01 | Score: `9 / 10 = 90.0%` [BACK-TO-BACK 90%!!] | Cumulative: `1,317 / 1,630 = 80.8%` TIED ALL-TIME HIGH!)
+- `Q1221` (`V.C.1` Avg=25.00 vs True 25.00, Spread=0.80 -> High Accuracy, Low Precision): `B` (`✅` — CURED on first try with new Spread/Average table!)
+- `Q1222` (`V.C.4` Spread LOW + High Bias -> Calibrate/re-zero against NIST master): Picked `A` (Retrain operators) vs. Correct `D` (`❌` — ONLY miss! Taught Tare/Zero button analogy: Calibration fixes Bias, Training fixes Reproducibility)
+- `Q1223` (`V.B.4` CV: Loading Time 15% > Fuel Cost 5%): `A` (`✅` — CURED!)
+- `Q1224` (`V.A.4` Inspectors disagree on "scratch" -> Operational Definition first): `C` (`✅`)
+- `Q1225` (`V.C.1` Bias changes from 10 psi -> 50 psi -> 100 psi same day = Linearity): `B` (`✅`)
+- `Q1226` (`V.E.2` Small lot of 15, draw 4 without replacement = Hypergeometric): `D` (`✅`)
+- `Q1227` (`V.F.3` Stable but heavily right-skewed -> Box-Cox/Johnson or Weibull/Lognormal): `A` (`✅`)
+- `Q1228` (`V.F.4` DPMO: 10 / (500*4) * 1,000,000 = 5,000): `C` (`✅`)
+- `Q1229` (`V.B.3` Rational Subgrouping: common cause within, special cause between): `D` (`✅`)
+- `Q1230` (`VIII.A` Defects per unit + varying n -> u-chart): `A` (`✅`)
