@@ -995,3 +995,27 @@
 - `C423` (`V.F.2` Capability Ratio CR = % tolerance consumed = 1/Cp = 1/1.50 = 67%): Picked `D` vs. Correct `B` (`❌` — gave 1-line CR = 1/Cp formula!)
 - `C424` (`VIII.A` Varying n + pass/fail defect rate -> p-chart): `C` (`✅`)
 - `C425` (`V.F.2` Cpk = min(8/6, 16/6) = 1.33): `A` (`✅`)
+
+
+
+## Rounds 107–111 — Wednesday `50`-Q Comeback Sprint (`Q1301`–`Q1350` — 2026-12-02 | Score: `38 / 50 = 76.0%` | FINAL `30` Qs [`R109–R111`]: THREE STRAIGHT `9/10`s = `27 / 30 = 90.0%`!!)
+- **Round 107 (`Q1301–Q1310`, Daily `D & M` Warm-Up — `6 / 10 = 60.0%`, CROSSED `1,401` LIFETIME CORRECT!):**
+  - Nailed (`✅`): `Q1302` (`CR = 1/1.25 = 80%`), `Q1303` (`7` trending points = Out of Control), `Q1304` (`Linearity`), `Q1306` (`%Contribution = 4%` Marginal), `Q1307` (`Bayes 10/18 = 55.6%`), `Q1310` (`RTY = 64.8%`).
+  - Missed (`❌`): `Q1301` (`Cluster` vs `Systematic`), `Q1305` (`High precision, low accuracy`), `Q1308` (`Combination 8C3 = 56`), `Q1309` (`PERT SD sqrt(4+9+36) = 7`).
+- **Round 108 (`Q1311–Q1320`, `D & M` Lock-In — `5 / 10 = 50.0%`):**
+  - Nailed (`✅`): `Q1314` (`Combination 6C2 = 15` — FIXED!), `Q1316` (`Cp 1.60 vs Cpk 0.85` off-center), `Q1317` (`Stability`), `Q1319` (`Little's Law 60/15 = 4`), `Q1320` (`Kappa 0.84` Strong).
+  - Missed (`❌`): `Q1311` (`Stratified`), `Q1312` (`Cluster`), `Q1313` (`High precision, low accuracy`), `Q1315` (`PERT SD sqrt(9+16) = 5`, picked Variance `25`), `Q1318` (`Ratio` vs `Interval`).
+- **Round 109 (`Q1321–Q1330`, Focused Weak-Topics Lock-In — `9 / 10 = 90.0%`!!):**
+  - Nailed (`✅`): `Q1321` (`High precision, low accuracy`), `Q1322` (`High precision, high accuracy`), `Q1324` (`Stratified`), `Q1325` (`Cluster`), `Q1326` (`Systematic` — `3/3` Sampling!), `Q1327` (`PERT SD sqrt(36+64) = 10`), `Q1328` (`PERT variances add` — `2/2` PERT!), `Q1329` (`Ratio`), `Q1330` (`Interval` — `2/2` NOIR!).
+  - Missed (`❌`): `Q1323` (`Low precision, high accuracy` — only miss).
+- **Round 110 (`Q1331–Q1340`, Weak-Topics Repetition — `9 / 10 = 90.0%`!! Back-to-Back `90%`!):**
+  - Nailed (`✅`): `Q1331` (`Low precision, high accuracy` — FIXED!), `Q1332` (`High precision, low accuracy`), `Q1334` (`Cluster`), `Q1335` (`Stratified`), `Q1336` (`Systematic` — `6/6` Sampling!), `Q1337` (`PERT SD sqrt(4+16+16) = 6` — `3/3` PERT!), `Q1338` (`Ratio vs Interval` — `3/3` NOIR!), `Q1339` (`Combination 5C3 = 10`), `Q1340` (`CR = 1/2.00 = 50%`).
+  - Missed (`❌`): `Q1333` (`Low precision, low accuracy` — only slip).
+- **Round 111 (`Q1341–Q1350`, First Analyze `VI.A.1–2` Open-Book Flight + Victory Lap — `9 / 10 = 90.0%`!! THREE STRAIGHT `9/10`s!):**
+  - Nailed (`✅`): `Q1341` (`r = -0.92` strong negative linear), `Q1342` (`Correlation != Causation`), `Q1343` (`r = 0` on U-curve), `Q1345` (`r = -0.70 -> R^2 = 49%`), `Q1346` (`Adjusted R^2` — taught clearly post-round!), `Q1347` (`p = 0.002 < 0.05` significant), `Q1348` (`VIF = 14.2` Multicollinearity), `Q1349` (`U-shaped residual plot` = missing nonlinear term), `Q1350` (`Low precision, low accuracy` — FIXED!).
+  - Missed (`❌`): `Q1344` (`r = +0.80 -> R^2 = 64%`, picked `80%` — nailed `R^2` immediately on `Q1345`!).
+
+## Audited Copilot Set 20 Recorded (`C426`–`C450` — 2026-12-02 | VERIFIED SCORE: `21 / 25 = 84.0%` [`21 / 24` answered = `87.5%`]!! | CAUGHT COPILOT `Q23` MATH BUG & `Q18` OFF-BY-1 SHIFT! | WEDNESDAY TOTAL: `59 / 75 = 78.7%` | LIFETIME MILESTONE: `1,454 / 1,800 = 80.8%`!!)
+- **Forensic Audit Catches:** (1) Cathy skipped typing `Q18` (NOT `Q25`), shifting `Q19–Q25` left by 1 slot — once realigned, she NAILED `Q19` (`DPMO = 5,000`), `Q20` (`RPN = 192`), and `Q25` (`%GRR=6%, ndc=10 = Acceptable`); (2) Copilot's key on `Q23` (`C. 90.3% = 0.95^2`) was WRONG — true answer for 4 independent components is `0.95^4 = 81.5%` (`A`).
+- **Nailed (`21/24`, incl. `10/10` on `Q1–Q10`!):** `C426` (`Cp=1.67`), `C427` (`Cpk=1.67`), `C428` (Centered), `C429` (`I-MR`), `C430` (`Xbar-S`), `C431` (`np`), `C432` (`u`), `C433` (`>120 = 2.5%`), `C434` (`<80 = 2.5%`), `C435` (`ANOVA`), `C437` (`R^2=0.36`), `C438` (`Reject H0`), `C440` (`Crosby`), `C441` (`Shewhart`), `C442` (`Shift in mean`), `C444` (`DPMO=5,000`), `C445` (`RPN=192`), `C446` (`PERT=5`), `C447` (`Z=2`), `C449` (`Process Owner`), `C450` (`%GRR=6%/ndc=10 Acceptable`).
+- **True Misses + Omitted (`4`):** `C436` (`Q11` Regression for transit time vs fuel cost), `C439` (`Q14` Hidden Plant = Feigenbaum), `C443` (`Q18` skipped typing — 6 increasing = Trend), `C448` (`Q23` `0.95^4 = 81.5%`, Copilot key wrong).
