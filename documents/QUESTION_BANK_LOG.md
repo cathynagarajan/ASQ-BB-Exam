@@ -1023,3 +1023,9 @@
 
 ## Round 112 — Thursday Gentle Spaced-Repetition Warm-Up (`Q1351`–`Q1360` — 2026-12-03 | SCORE: `10 / 10 = 100.0%`!! | LAST `40` Qs [`R109–R112`]: `37 / 40 = 92.5%`!! | LIFETIME: `1,464 / 1,810 = 80.9%`!!)
 - **PERFECT `10 / 10 (100.0%)` SWEEP (`✅` ALL 10):** `Q1351` (`Armand Feigenbaum` Hidden Plant/TQC — FIXED!), `Q1352` (`0.90^4 = 65.6%` Series Reliability — FIXED!), `Q1353` (`r = 0.80 -> R^2 = 64%` — FIXED!), `Q1354` (`Adjusted R^2` drops on useless clutter — MASTERED!), `Q1355` (`Low accuracy, high precision` — MASTERED!), `Q1356` (`Stratified sampling` — MASTERED!), `Q1357` (`PERT SD sqrt(9+16) = 5.0 days` — MASTERED!), `Q1358` (`%Contribution = 4%` Marginal — MASTERED!), `Q1359` (`CR = 1/2.00 = 0.50` — MASTERED!), `Q1360` (`Bayes 1,000-Box: 20/60 = 33.3%` — MASTERED!).
+
+
+## Audited Copilot Set 21 Recorded (`C451`–`C460` — 2026-12-03 | VERIFIED SCORE: `7 / 10 = 70.0%` | LIFETIME: `1,471 / 1,820 = 80.8%`!!)
+- **Audit Check:** Copilot grading verified 100% accurate on all 10 items.
+- **Nailed (`7/10` ✅):** `C451` (`Cp = 20/15 = 1.33`), `C452` (`Acceptance Sampling`), `C453` (`Z = (56-50)/2 = 3`), `C455` (`>88 = +2σ upper tail = 2.5%`), `C457` (`Spaghetti Diagram`), `C458` (`P(A U B) = 0.60`), `C460` (`Precise but not Accurate` — LOCKED IN!).
+- **Missed (`3/10` ❌ — quick review given):** `C454` (`Fishbone = Analyze`, picked Define), `C456` (`Cp=2.0 vs Cpk=1.0 = Off-center`, picked Centered), `C459` (`8 consecutive on one side = Shift`, picked Trend).
