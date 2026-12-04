@@ -1049,3 +1049,12 @@
 ## Round 114 — Thursday Cozy Review & Redemption (`Q1371`–`Q1380` — 2026-12-03 | SCORE: `9 / 10 = 90.0%`!! | LAST `60` Qs [`R109–R114`]: `56 / 60 = 93.3%`!! | THURSDAY `60`-Q TOTAL: `53 / 60 = 88.3%`!! | HISTORIC MILESTONE: `1,507 / 1,860 = 81.0%` — CROSSED `1,500` LIFETIME CORRECT!!)
 - **Nailed (`9/10` ✅):** `Q1371` (`Pareto Chart` — FIXED!), `Q1373` (`Accurate and Precise` — FIXED!), `Q1374` (`9 below centerline = Shift` — FIXED!), `Q1375` (`p-chart` varying n), `Q1376` (`RACI — Exactly 1 A`), `Q1377` (`Takt Time = 420/70 = 6 min`), `Q1378` (`RTY = 72%`), `Q1379` (`5C2 = 10`), `Q1380` (`Cp short-term vs Pp long-term drift`).
 - **Only Miss (`1/10` ❌):** `Q1372` (`P(A or B) = 0.35 + 0.25 - 0.10 = 0.50`, picked `0.40` — quick tired subtraction slip).
+
+
+## Rounds 115–116 — Thursday Final `20`-Q Cozy Review (`Q1381`–`Q1400` — 2026-12-03 | `17 / 20 = 85.0%` | FULL `50`-Q ANTIGRAVITY NIGHT [`R112–R116`]: `46 / 50 = 92.0%`!! | FULL `80`-Q THURSDAY TOTAL: `70 / 80 = 87.5%`!! | `Q1,400` MILESTONE HIT: `1,524 / 1,880 = 81.1%`!!)
+- **Round 115 (`Q1381–Q1390`, Score: `9 / 10 = 90.0%`):**
+  - Nailed (`9/10` ✅): `Q1381` (`IQR = 20`, middle 50%), `Q1383` (`P(A or B) = 0.55` — FIXED!), `Q1384` (`Functional/Process benchmarking`), `Q1385` (`Collaborating`), `Q1386` (`Lencioni Absence of trust`), `Q1387` (`PDPC`), `Q1388` (`Systematic sampling`), `Q1389` (`Nested Gage R&R`), `Q1390` (`c-chart`).
+  - Missed (`1/10` ❌): `Q1382` (`Bimodal two peaks -> Histogram`, picked Scatter Plot).
+- **Round 116 (`Q1391–Q1400`, Score: `8 / 10 = 80.0%` — `Q1,400` ANTIGRAVITY BANK MILESTONE!):**
+  - Nailed (`8/10` ✅): `Q1391` (`Box plot Upper Fence = 30 + 1.5*20 = 60`!), `Q1392` (`PERT Te = 48/6 = 8.0 days`), `Q1394` (`10-to-1 Rule = 0.05 mm`), `Q1395` (`Hypergeometric`), `Q1396` (`Poisson`), `Q1398` (`u-chart`), `Q1399` (`VIF > 10 = Multicollinearity`), `Q1400` (`Philip Crosby — Zero Defects`).
+  - Missed (`2/10` ❌): `Q1393` (`92% Repeatability EV -> Fix gage/fixture`, picked Retrain operators), `Q1397` (`Continuous n=1 -> I-MR`, picked X-bar and R).
