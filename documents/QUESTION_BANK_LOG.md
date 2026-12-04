@@ -1039,3 +1039,8 @@
 - **Audit Check:** Copilot grading verified accurate on Q11–Q19; Q20 (`C` — centered and capable) confirmed by Cathy after typing drop -> `7 / 10` (`70.0%`).
 - **Nailed (`7/10` ✅):** `C461` (`Cp = 30/15 = 2.0`), `C462` (`7 increasing = Trend`), `C463` (`Coefficient of Variation` comparing lb vs hr!), `C464` (`Z = (59-50)/3 = 3`), `C468` (`RPN = S*O*D`), `C469` (`>32 = +2σ upper tail = 2.5%`), `C470` (`Cp=Cpk=1.67 = Centered and capable`).
 - **Missed (`3/10` ❌ — quick review given):** `C465` (`Prioritize by frequency/impact = Pareto Chart`, picked Fishbone), `C466` (`0.50 + 0.40 - 0.20 = 0.70`, picked `0.80`), `C467` (`100.01/100.00/99.99 vs 100.00 master = Accurate and Precise`, picked Precise not Accurate).
+
+
+## Audited Copilot Set 21 Part 3 Recorded (`C471`–`C480` — 2026-12-03 | VERIFIED PERFECT `10 / 10 = 100.0%`!! [CAUGHT COPILOT COUNTING BUG: wrote "8/10" despite 10/10 green checkmarks!] | THURSDAY `50`-Q TOTAL: `44 / 50 = 88.0%`!! | LIFETIME: `1,498 / 1,850 = 81.0%`!!)
+- **Forensic Audit Catch:** Copilot gave `10/10` green checkmarks (`21B, 22A, 23B, 24B, 25C, 26C, 27B, 28B, 29B, 30C`) yet misprinted `"8/10"` in the header — **TRUE VERIFIED SCORE = `10 / 10 (100.0%)`!**
+- **PERFECT `10 / 10` SWEEP (`✅` ALL 10):** `C471` (`Cpk = 8/6 = 1.33`), `C472` (`CTQ Tree`), `C473` (`9 above centerline = Shift`), `C474` (`90–110 = +/-2σ = 95%`), `C475` (`Analyze validates root causes`), `C476` (`1 - 0.04 = 0.96`), `C477` (`DOE optimizes factor settings`), `C478` (`Box plot box = Q1 to Q3 / IQR` — gave tiny Word Bible cheat sheet!), `C479` (`Accurate not Precise = Wide spread around true value`), `C480` (`Control Plan = Sustain improvements`).
