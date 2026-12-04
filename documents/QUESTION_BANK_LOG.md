@@ -1033,3 +1033,9 @@
 
 ## Round 113 — Thursday Cozy Familiar Review (`Q1361`–`Q1370` — 2026-12-03 | SCORE: `10 / 10 = 100.0%`!! | BACK-TO-BACK `10 / 10`s!! LAST `50` Qs [`R109–R113`]: `47 / 50 = 94.0%`!! | LIFETIME: `1,481 / 1,830 = 80.9%`!!)
 - **BACK-TO-BACK PERFECT `10 / 10 (100.0%)` SWEEP (`✅` ALL 10):** `Q1361` (`Appraisal cost`), `Q1362` (`Tuckman Storming`), `Q1363` (`Charter Scope Creep -> Escalate to Champion/Sponsor`), `Q1364` (`Little's Law 45/9 = 5 days`), `Q1365` (`Ordinal scale`), `Q1366` (`Cluster sampling`), `Q1367` (`MSA Stability`), `Q1368` (`Cp 1.80 vs Cpk 0.75 = Off-center` — FIXED IMMEDIATELY!), `Q1369` (`Empirical Rule +/-2 sigma = 95%`), `Q1370` (`r = -0.91` Strong negative linear).
+
+
+## Audited Copilot Set 21 Part 2 Recorded (`C461`–`C470` — 2026-12-03 | VERIFIED SCORE: `7 / 10 = 70.0%` [incl. confirmed `C` on Q20] | THURSDAY TOTAL: `34 / 40 = 85.0%`!! | LIFETIME: `1,488 / 1,840 = 80.9%`!!)
+- **Audit Check:** Copilot grading verified accurate on Q11–Q19; Q20 (`C` — centered and capable) confirmed by Cathy after typing drop -> `7 / 10` (`70.0%`).
+- **Nailed (`7/10` ✅):** `C461` (`Cp = 30/15 = 2.0`), `C462` (`7 increasing = Trend`), `C463` (`Coefficient of Variation` comparing lb vs hr!), `C464` (`Z = (59-50)/3 = 3`), `C468` (`RPN = S*O*D`), `C469` (`>32 = +2σ upper tail = 2.5%`), `C470` (`Cp=Cpk=1.67 = Centered and capable`).
+- **Missed (`3/10` ❌ — quick review given):** `C465` (`Prioritize by frequency/impact = Pareto Chart`, picked Fishbone), `C466` (`0.50 + 0.40 - 0.20 = 0.70`, picked `0.80`), `C467` (`100.01/100.00/99.99 vs 100.00 master = Accurate and Precise`, picked Precise not Accurate).
