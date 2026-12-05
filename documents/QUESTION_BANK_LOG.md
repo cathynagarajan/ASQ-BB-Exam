@@ -1086,3 +1086,29 @@
     - `C553` (`Q3`): `Mean + 2*SD = 100 + 10 = 110` (`B` — guided before answering).
     - `C557` (`Q7`): Centered process with very little variation -> **`Cpk` INCREASES (`C`)**, picked `A (Decreases)`.
     - `C559` (`Q9`): `10` boxes, `1` box has `3` labeling errors -> **`1` Defective Unit (`A`)** vs `3` Defects, picked `B (3)`.
+
+## Saturday Audited Copilot Set 24 (`C561–C570` — 2026-12-05 | HONEST SOLO SCORE: `9 / 10 = 90.0%`!! | LIFETIME TOTAL: `1,643 / 2,020 = 81.3%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`A, A, C, B, B, B, C, B, C, A` = **`9 / 10 = 90.0%` honest solo**!).
+  - **Nailed Solo (`9/10` ✅):** `C561` (`p-chart` for % calls), `C563` (`u-chart` when sample size varies and `p` is not an option — eliminated `c` & `np`!), `C564` (`Pareto` vital few), `C565` (`Cp=1.8, Cpk=1.1 -> Off-center` — **FIXED Friday's Q47 miss solo!**), `C566` (`Mean = 12`), `C567` (`8 above centerline -> Special cause / mean shifted`), `C568` (`Scatter Plot` X vs Y), `C569` (`Analyze` verifies root causes), `C570` (`Cp=2.0, Cpk=2.0 -> Centered & capable`).
+  - **Only Slip (`1/10` ❌):** `C562` (`Q2`): `USL=80, LSL=50, Mean=65` ("process average is exactly halfway between the specs") -> **`Centered` (`B`)**, fast-click slip `A (Off-center)`.
+
+## Saturday Antigravity Round 122 (`Q1451–Q1460` — 2026-12-05 | Hard-Topics Warm-Up: `8 / 10 = 80.0%`!! | LIFETIME TOTAL: `1,651 / 2,030 = 81.3%`!!)
+- **Nailed (`8/10` ✅ — Fixed 5 Prior Sticky Spots Solo!):**
+  - `Q1452`: `SD` cut in half -> **`Cpk` increases / doubles (`C`)** (FIXED Copilot Set 23 Q7!)
+  - `Q1453`: `2` bad pallets & `2+3=5` flaws -> **`2` defective units and `5` defects (`B`)** (FIXED Copilot Set 23 Q9!)
+  - `Q1454`: `Cp = (80-50)/(6*5) = 1.00` (`B`) (FIXED Friday Q101!)
+  - `Q1455`: `Upper Fence = 30 + 1.5*20 = 60` (`C`) (FIXED Friday Q108!)
+  - `Q1456`: `1.5` Sigma Shift `Z_LT = 4.5 - 1.5 = 3.0` (`C`)
+  - `Q1458`: `>220` g (`+2 SD` upper tail) = **`2.5%` (`C`)**
+  - `Q1459`: `3` carriers On-Time/Late categorical counts -> **`Chi-Square Test` (`C`)** (FIXED Friday Q92!)
+  - `Q1460`: `1` batch/day (`n=1` continuous) -> **`I-MR` chart (`B`)**
+- **Missed (`2/10` ❌ — Keep on Daily Hard-Topics Rotation!):**
+  - `Q1451`: `Mean = 50, SD = 4`, **2 SD BELOW** = `50 - (2*4) = 42` (`B`), picked `A (46 = only 1 SD below!)`.
+  - `Q1457`: Mechanical **Poka-Yoke guide rail** physically prevents loading carton backward -> lowers **`Occurrence (O)` (`B`)**, picked `D (Both S and D)`.
+
+## Saturday Audited Copilot Set 25 (`C571–C580` — 2026-12-05 | HONEST SOLO SCORE: `8 / 10 = 80.0%`!! | LIFETIME TOTAL: `1,659 / 2,040 = 81.3%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`B, B, B, A, C, C, B, B, B, B` = **`8 / 10 = 80.0%` honest solo**!).
+  - **Nailed Solo (`8/10` ✅):** `C571` (`Scatter Plot`), `C572` (`Cp=1.8, Cpk=1.8 -> Centered` — **FIXED Set 24 Q2 slip solo!**), `C573` (`Median`), `C574` (`5 Whys`), `C576` (`Point beyond UCL = Special cause`), `C577` (`4 warehouses means -> ANOVA`), `C578` (`Z = (54-50)/2 = 2`), `C580` (`Pareto = 80/20 Rule`).
+  - **Missed (`2/10` ❌):**
+    - `C575` (`Q5`): `4 / 100 = 0.04` (`B`), decimal zero-check slip `C (0.40)`.
+    - `C579` (`Q9`): DMAIC phase that **implements and validates solutions** -> **`Improve` (`C`)**, picked `B (Measure)` ("validating" word trap: *Measure* validates measurement system/MSA, *Analyze* validates root causes, *Improve* implements & validates solutions!).
