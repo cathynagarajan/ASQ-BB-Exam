@@ -1058,3 +1058,21 @@
 - **Round 116 (`Q1391–Q1400`, Score: `8 / 10 = 80.0%` — `Q1,400` ANTIGRAVITY BANK MILESTONE!):**
   - Nailed (`8/10` ✅): `Q1391` (`Box plot Upper Fence = 30 + 1.5*20 = 60`!), `Q1392` (`PERT Te = 48/6 = 8.0 days`), `Q1394` (`10-to-1 Rule = 0.05 mm`), `Q1395` (`Hypergeometric`), `Q1396` (`Poisson`), `Q1398` (`u-chart`), `Q1399` (`VIF > 10 = Multicollinearity`), `Q1400` (`Philip Crosby — Zero Defects`).
   - Missed (`2/10` ❌): `Q1393` (`92% Repeatability EV -> Fix gage/fixture`, picked Retrain operators), `Q1397` (`Continuous n=1 -> I-MR`, picked X-bar and R).
+
+
+## Friday `120`-Question Century Marathon (`Rounds 117–121: Q1401–Q1450` + Audited `Copilot Set 22: C481–C550` — 2026-12-04 | HONEST SOLO SCORE: `103 / 120 = 85.8%`!! | HISTORIC `2,000`-QUESTION MILESTONE SHATTERED: `1,627 / 2,000 = 81.4%`!!)
+- **Antigravity `50` Qs (`Rounds 117–121 | Q1401–Q1450` — Score: `44 / 50 = 88.0%`!! | Last `130` Antigravity Qs [`R109–R121`]: `117 / 130 = 90.0%`!!):**
+  - **Round 117 (`Q1401–Q1410` — `9 / 10 = 90.0%`):** Nailed `EV = Fix Gage`, `I-MR (n=1)`, `Histogram (bimodal)`, `Box Plot Median`, `%Contribution = 1.0%`, `R^2 = 81%`, `Interval (Celsius)`, `Series Reliability 0.90^3 = 72.9%`, `Bayes 30/40 = 75.0%`. Only miss: `Q1405` (`PERT SD sqrt(36+64)=10`, picked `14`).
+  - **Round 118 (`Q1411–Q1420` — `8 / 10 = 80.0%`, `1,900` Qs milestone!):** Nailed `PERT SD = 6.0` (FIXED!), `Multi-Vari`, `EWMA/CUSUM`, `Affinity`, `CV`, `DPMO = 5,000`, `np-chart`, `Lower-tail 2.5%`. Missed: `Q1414` (`Linearity` vs Stability), `Q1415` (`Interrelationship Digraph 6 out, 0 in`).
+  - **Round 119 (`Q1421–Q1430` — `9 / 10 = 90.0%`):** Nailed `Linearity` (FIXED!), `ID 5 out, 0 in` (FIXED!), `RPN = 120`, `Kano Basic/Must-Be`, `SIPOC`, `Kappa = 0.85`, `X-bar and s`, `Slack = 5 days`, `External failure`. Only miss: `Q1426` (`Cp = 12/12 = 1.00`, picked `0.67`).
+  - **Round 120 (`Q1431–Q1440` — `8 / 10 = 80.0%`, `120` Rounds Complete!):** Nailed `Juran`, `Prevention`, `CTQ`, `Tree Diagram`, `Calibration Traceability`, `ANOVA Operator*Part`, `U-shaped residual plot`, `Common cause / no tampering`. Missed: `Q1433` (`Performing` vs Norming), `Q1436` (`Ratio` vs Interval).
+  - **Round 121 (`Q1441–Q1450` — PERFECT `10 / 10 = 100.0%`!!):** Nailed ALL 10 (`Performing` [FIXED!], `Ratio` [FIXED!], `Shewhart`, `Internal failure`, `Accommodating`, `Champion`, `VA 3rd rule`, `Attribute/Discrete`, `CLT`, `Control Plan`).
+- **Audited Copilot Set 22 (`C481–C550` — `70` Qs | HONEST SOLO SCORE: `59 / 70 = 84.3%`!! [Subtracted newly learned open-book items `Q58, Q59, Q62, Q64, Q79` per Cathy's integrity rule!]):**
+  - `C481–C490`: `9/10` (only miss: `Q47` `Cp 1.8 vs Cpk 1.2 = Off-center`).
+  - `C491–C500`: `8/10` honest solo (`10/10` raw; learned `Q58` `1.5` Sigma Shift & `Q59` FMEA Occurrence = Poka-Yoke; nailed `Cpk=1.17`, `Nelson Rule 5`, `Z=-2`, `IQR=12` solo!).
+  - `C501–C510`: `8/10` honest solo (`10/10` raw; learned `Q62` 4-of-5 beyond 1σ & `Q64` >+3σ = `0.15%`; nailed `Cpk=1.67`, `Upper Fence=75`, `Multiple Regression`, `Repeatability` solo!).
+  - `C511–C520`: `8/10` honest solo (`9/10` raw; missed `Q72` 8 on one side = Shift, learned `Q79` ±1σ = `68%`; nailed `Cpk=2.00`, `Z=2.0`, `ANOVA`, `Hypothesis Testing` solo!).
+  - `C521–C530`: `9/10` honest solo (only miss: `Q85` `DOE = optimal settings`, picked Control Plan; nailed `p=0.032 -> Reject H0`, `Cpk=1.17`, `RPN=160`, `Lower Fence=0`, `Yield=99%` solo!).
+  - `C531–C540`: `9/10` honest solo (only miss: `Q92` `Chi-Square` for defect rates across categories, picked ANOVA; nailed `Cpk=1.33`, `RPN=180`, `>70 = 2.5%`, `Upper Fence=90` solo!).
+  - `C541–C550`: `8/10` honest solo (crossed **`2,000` TOTAL UNIQUE QUESTIONS**!! Fixed `Shift` & `DOE` solo; 2 tired math slips: `Q101 Cp=2.0`, `Q108 Upper Fence=70`).
+- **Added to Permanent Daily Hard-Topics Rotation (`2026-12-04` Per Cathy):** `Six Sigma 1.5 Shift Rule (Z_LT = Z_ST - 1.5)`, `FMEA/RPN Reduction (S=Redesign ONLY, O=Prevent/Poka-Yoke, D=Inspection)`, `All 8 Nelson/WE Rules = Special Cause`, `Empirical Rule One-Tail Shortcut (1σ=16%, 2σ=2.5%, 3σ=0.15%)`, `Multiple Regression`, `Chi-Square vs ANOVA`, and `DOE = optimal settings`.
