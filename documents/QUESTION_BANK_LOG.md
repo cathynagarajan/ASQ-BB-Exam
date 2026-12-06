@@ -1210,3 +1210,11 @@
 - **Audit Note:** Verified all 10 items line-by-line (`B, C, B, B, C, B, A, C, B, C` = **`9 / 10 = 90.0%` honest solo**!):
   - **Nailed Solo (`9/10` ✅ — Beat paired `Q5 Chi-Square` vs `Q10 ANOVA` `2 / 2`!!):** `C641` (`Cp=1.90, Cpk=0.95 -> Off-center`), `C642` (`Two-sample t-test`), `C644` (`Special cause`), `C645` (**`4 suppliers Defective/Non-defective -> Chi-Square`** — FIXED!), `C646` (`DOE`), `C647` (`Stable but incapable`), `C648` (`Test statistical significance`), `C649` (`8 below = Process shift`), `C650` (**`4 warehouses avg cycle time -> ANOVA`** — `2/2` paired!).
   - **Only Slip (`1/10` ❌):** `C643` (`Q3`): Certified `100 mm` master block reads `100.50, 100.51, 100.49...` -> **`D. Bias problem`**, picked `B (Stability — stability is drift over TIME!)`.
+
+## Sunday Audited Copilot Set 33 — BB Drill #4 (`C651–C660` — 2026-12-06 | HONEST SOLO SCORE: `7 / 10 = 70.0%` | LIFETIME TOTAL: `1,750 / 2,160 = 81.0%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`A, C, C, A, A, A, B, B, C, B` = **`7 / 10 = 70.0%` honest solo**!):
+  - **Nailed Solo (`7/10` ✅ — Huge `Q1 Cp/Pp` & `Q4 p=0.001` wins!):** `C651` (**`Cp/Cpk 1.60/1.58 vs Pp/Ppk 1.10/1.05 -> Short-term better than long-term`**!), `C652` (`Two-sample t-test`), `C653` (`RPN = 9*2*8 = 144`), `C654` (**`p=0.001 -> X is statistically significant`, avoided causation trap!**), `C656` (`Verify statistical significance` — `3/3`!), `C657` (`4 machines tensile strength -> ANOVA`), `C659` (`Different operators -> Reproducibility`).
+  - **Missed (`3/10` ❌):**
+    - `C655` (`Q5`): `Cp=2.0, Cpk=0.75` (huge gap!) -> **`B. Process mean shifted`**, fast slip `A (Excess variation)`.
+    - `C658` (`Q8`): `6 consecutive points increasing` (climbing stairs!) -> **`A. Trend`**, picked `B (Shift — shift is 8 points sitting on one side!)`.
+    - `C660` (`Q10`): `Experience (years)` vs `Picking accuracy (%)` (2 continuous numbers!) -> **`A. Regression`**, picked `B (Chi-Square — only for word categories!)`.

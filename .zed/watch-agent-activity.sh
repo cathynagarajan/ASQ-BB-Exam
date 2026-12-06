@@ -158,8 +158,8 @@ def find_transcript_for_cid(cid):
             return cand
     return os.path.join(brain_dir, cid, ".system_generated", "logs", "transcript.jsonl")
 
-def active_qwen_sessions():
-    qdir = os.path.expanduser("~/.gemini/config/qwen_state")
+def active_local_sessions():
+    qdir = os.path.expanduser("~/.gemini/config/local_llm_state")
     active = []
     if os.path.isdir(qdir):
         for sf in sorted(glob.glob(os.path.join(qdir, "*.json")), key=os.path.getmtime, reverse=True)[:4]:
@@ -280,7 +280,7 @@ if status_only:
         "transcript_count": len(t_files),
         "active_agent": primary_cid,
         "discovered_subagents": sub_items,
-        "active_qwen_sessions": active_qwen_sessions(),
+        "active_local_sessions": active_local_sessions(),
     }, indent=2))
     sys.exit(0)
 
@@ -298,9 +298,9 @@ if subagents_only:
 else:
     print(f"{C_BOLD}{C_CYAN}  ANTIGRAVITY UNIFIED AGENT & SUBAGENT LIVE MONITOR [Session: {mode_name}]{C_RESET}", flush=True)
     print(f"  Badges: {C_BOLD}{C_CYAN}[AGENT]{C_RESET} = Main Agent | {C_BOLD}{C_MAG}[SUBAGENT]{C_RESET} = Delegated Subagent", flush=True)
-q_active = active_qwen_sessions()
+q_active = active_local_sessions()
 if q_active:
-    print(f"  Qwen Bridge: {C_GREEN}{', '.join(q_active)}{C_RESET}", flush=True)
+    print(f"  Local Bridge: {C_GREEN}{', '.join(q_active)}{C_RESET}", flush=True)
 print(rule_line("="), flush=True)
 
 if not t_files:
