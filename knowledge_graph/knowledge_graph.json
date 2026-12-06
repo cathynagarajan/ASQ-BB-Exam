@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-06T21:57:35.886842+00:00",
+    "generated_at": "2026-12-06T22:00:24.176118+00:00",
     "total_files_indexed": 230,
-    "total_nodes": 2082,
+    "total_nodes": 2084,
     "total_edges": 7436,
     "node_type_counts": {
       "chat_session": 6,
@@ -12,33 +12,30 @@
       "document_file": 174,
       "document_section": 1147,
       "html_template": 1,
-      "topic_entity": 652
+      "topic_entity": 654
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [
-      "Resume_And_Jobs/Job186_PureStorage_8430983_Sourcing_Strategy_Process_PM_Krithika_Nagarajan_Resume.docx"
-    ],
+    "added": [],
     "modified": [
-      "chats/SHARED_SESSION_STATE.md",
-      "documents/QUESTION_BANK_LOG.md"
+      "chats/SHARED_SESSION_STATE.md"
     ],
     "removed": [],
-    "files_parsed": 2,
-    "files_cached_reused": 227,
+    "files_parsed": 0,
+    "files_cached_reused": 229,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 48,
-      "nodes_deleted": 24,
-      "edges_upserted": 111,
-      "edges_deleted": 55,
-      "wiki_pages_upserted": 1,
+      "nodes_upserted": 12,
+      "nodes_deleted": 5,
+      "edges_upserted": 22,
+      "edges_deleted": 11,
+      "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 4,
+      "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2082,
+      "total_nodes_in_db": 2084,
       "total_edges_in_db": 7436,
       "total_files_tracked": 231
     }
@@ -13623,7 +13620,7 @@
       "id": "topic:measurement",
       "type": "topic_entity",
       "name": "measurement",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "Resume_And_Jobs/Job30_Gilead_R0056314_Krithika_Nagarajan_Resume.docx",
       "description": "Shared domain topic 'measurement' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "measurement"
@@ -21630,7 +21627,7 @@
       "id": "topic:bias",
       "type": "topic_entity",
       "name": "bias",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
       "description": "Shared domain topic 'bias' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "bias"
@@ -22187,7 +22184,7 @@
       "id": "topic:cluster",
       "type": "topic_entity",
       "name": "cluster",
-      "file_path": "chats/transcript_b6556366.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
       "description": "Shared domain topic 'cluster' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "cluster"
@@ -26671,8 +26668,8 @@
           "tailored",
           "active",
           "nasdaq",
-          "supply",
-          "rejected"
+          "rejected",
+          "supply"
         ]
       }
     },
@@ -26941,92 +26938,22 @@
       "type": "chat_session",
       "name": "Chat Session b6556366",
       "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Chat Session b6556366 (3611 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session b6556366 (3613 turns): stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
         "short_id": "b6556366",
-        "turn_count": 3611,
+        "turn_count": 3613,
         "first_question": "stop qwen <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
           "process",
           "intuitive",
           "manager",
+          "zero",
           "active",
           "program",
-          "zero",
           "because",
-          "bias"
-        ]
-      }
-    },
-    {
-      "id": "topic:different",
-      "type": "topic_entity",
-      "name": "different",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'different' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "different"
-      }
-    },
-    {
-      "id": "topic:example",
-      "type": "topic_entity",
-      "name": "example",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'example' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "example"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S9404",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S9404 (user)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[USER S9404] for example if a measurement says 25 mm and it reads 25.2,25.21 25.19 - without a mention of same or different operateors, should i cal this as bias?",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 9404,
-        "role": "user",
-        "created_at": "2026-12-06T21:43:55Z",
-        "content_excerpt": "for example if a measurement says 25 mm and it reads 25.2,25.21 25.19 - without a mention of same or different operateors, should i cal this as bias?",
-        "topics": [
-          "bias",
-          "different",
-          "example",
-          "measurement"
-        ]
-      }
-    },
-    {
-      "id": "topic:decoder",
-      "type": "topic_entity",
-      "name": "decoder",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'decoder' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "decoder"
-      }
-    },
-    {
-      "id": "chat_turn:b6556366:S9405",
-      "type": "chat_turn",
-      "name": "Chat b6556366 Turn S9405 (assistant)",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "[ASSISTANT S9405] **YES \u2014 100% `BIAS`, Cathy!** Even without mentioning operators, the moment a question gives you a **certified/true master value (`25.00 mm`)** and the readings cluster tightly **off to one side (`25.20, 25.21, 25.19`)**",
-      "metadata": {
-        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
-        "step_index": 9405,
-        "role": "assistant",
-        "created_at": "2026-12-06T21:43:55Z",
-        "content_excerpt": "**YES \u2014 100% `BIAS`, Cathy!** Even without mentioning operators, the moment a question gives you a **certified/true master value (`25.00 mm`)** and the readings cluster tightly **off to one side (`25.20, 25.21, 25.19`)**, that consistent offset (`+0.20 mm`) is **always `Bias`**!\n\nHere is the ultra-clean 5-line **MSA Word-Clue Decoder** so none of the 5 ever blur together:\n\n```text\nMSA 5-TERM CLUE DECODER (WEAK TAB GOLD!)\n-----------------------------------------------------------------------\n1. BIAS            = Tight cluster, but average is OFF from TRUE master\n                     value (25.20, 25.21, 25.19 vs. true 25.00)!\n2. REPEATABILITY   = SAME operator + SAME part -> readings SCATTER wide.\n3. REPRODUCIBILITY = DIFFERENT operators get different averages.\n4. STABILITY       = Gage dr",
-        "topics": [
-          "bias",
-          "cluster",
-          "decoder",
-          "different"
+          "power"
         ]
       }
     },
@@ -27376,6 +27303,96 @@
           "back",
           "carl",
           "coffee"
+        ]
+      }
+    },
+    {
+      "id": "topic:questions",
+      "type": "topic_entity",
+      "name": "questions",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'questions' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "questions"
+      }
+    },
+    {
+      "id": "topic:sets",
+      "type": "topic_entity",
+      "name": "sets",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'sets' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "sets"
+      }
+    },
+    {
+      "id": "topic:today",
+      "type": "topic_entity",
+      "name": "today",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "today"
+      }
+    },
+    {
+      "id": "topic:copilot",
+      "type": "topic_entity",
+      "name": "copilot",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'copilot' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "copilot"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S9465",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S9465 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S9465] Go enjoy that coffee, Cathy \u2014 **19 applications AND 60 practice questions** before 2 PM on a Sunday is seriously strong work! ### Honest Check-In: How Was Your Copilot Performance Today? - **Overall Today:** **`47 / 60 =",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 9465,
+        "role": "assistant",
+        "created_at": "2026-12-06T21:57:45Z",
+        "content_excerpt": "Go enjoy that coffee, Cathy \u2014 **19 applications AND 60 practice questions** before 2 PM on a Sunday is seriously strong work!\n\n### Honest Check-In: How Was Your Copilot Performance Today?\n- **Overall Today:** **`47 / 60 = 78.3%`** across 6 sets (`5/10 -> 8/10 -> 9/10 -> 7/10 -> 9/10 -> 9/10`)\n- **Last 2 Sets (Back-to-Back):** **`18 / 20 = 90.0%`**\n\nHere is my **100% honest, no-sugarcoating** read:\n\n1. **What Is Genuinely Strong:** Your **self-correction speed** is awesome. Almost every trap that tripped you up early today \u2014 **`Statistical significance`**, **`DOE`**, **`Chi-Square vs. ANOVA`**, **`Bias vs. Stability`**, **`Shift vs. Trend`**, **`Regression`**, and **`Cp/Cpk Twins-Both-Low`** \u2014 you fixed within 1\u20132 sets and kept getting right. That proves your core instincts are genuinely cl",
+        "topics": [
+          "questions",
+          "sets",
+          "today",
+          "copilot"
+        ]
+      }
+    },
+    {
+      "id": "topic:d585",
+      "type": "topic_entity",
+      "name": "d585",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'd585' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "d585"
+      }
+    },
+    {
+      "id": "chat_turn:b6556366:S9467",
+      "type": "chat_turn",
+      "name": "Chat b6556366 Turn S9467 (assistant)",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "[ASSISTANT S9467] All synced and pushed to Git (`500d585`, `2,082` Knowledge Graph vectors, zero issues) \u2014 take your time with coffee and just say **\"ready\"** when you're back, Cathy!",
+      "metadata": {
+        "conversation_id": "b6556366-0ab2-4f88-9652-caf171648118",
+        "step_index": 9467,
+        "role": "assistant",
+        "created_at": "2026-12-06T21:58:07Z",
+        "content_excerpt": "All synced and pushed to Git (`500d585`, `2,082` Knowledge Graph vectors, zero issues) \u2014 take your time with coffee and just say **\"ready\"** when you're back, Cathy!",
+        "topics": [
+          "back",
+          "cathy",
+          "coffee",
+          "d585"
         ]
       }
     },
@@ -83348,7 +83365,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 191
+        "count": 192
       }
     },
     {
@@ -83356,7 +83373,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 170
+        "count": 173
       }
     },
     {
@@ -83364,7 +83381,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 143
+        "count": 144
       }
     },
     {
@@ -83372,7 +83389,7 @@
       "target": "topic:tailored",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 130
+        "count": 131
       }
     },
     {
@@ -83380,7 +83397,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 114
+        "count": 116
       }
     },
     {
@@ -83393,7 +83410,7 @@
     },
     {
       "source": "chat_session:SHAREDSE",
-      "target": "topic:supply",
+      "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 86
@@ -83401,10 +83418,10 @@
     },
     {
       "source": "chat_session:SHAREDSE",
-      "target": "topic:rejected",
+      "target": "topic:supply",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 85
+        "count": 86
       }
     },
     {
@@ -83654,7 +83671,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 191
+        "count": 192
       }
     },
     {
@@ -83662,7 +83679,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 170
+        "count": 173
       }
     },
     {
@@ -83670,7 +83687,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 143
+        "count": 144
       }
     },
     {
@@ -83678,7 +83695,7 @@
       "target": "topic:tailored",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 130
+        "count": 131
       }
     },
     {
@@ -83713,6 +83730,14 @@
     },
     {
       "source": "chat_session:b6556366",
+      "target": "topic:zero",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -83729,14 +83754,6 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:zero",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
       "target": "topic:because",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -83745,7 +83762,7 @@
     },
     {
       "source": "chat_session:b6556366",
-      "target": "topic:bias",
+      "target": "topic:power",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 9
@@ -83767,82 +83784,6 @@
       "source": "chat_session:b6556366",
       "target": "doc:documents/QUESTION_BANK_LOG.md",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S9404",
-      "target": "topic:bias",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S9404",
-      "target": "topic:different",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S9404",
-      "target": "topic:example",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S9404",
-      "target": "topic:measurement",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S9404",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:b6556366:S9405",
-      "target": "topic:bias",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S9405",
-      "target": "topic:cluster",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S9405",
-      "target": "topic:decoder",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:b6556366:S9405",
-      "target": "topic:different",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:b6556366",
-      "target": "chat_turn:b6556366:S9405",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -84232,6 +84173,82 @@
     {
       "source": "chat_session:b6556366",
       "target": "chat_turn:b6556366:S9462",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S9465",
+      "target": "topic:questions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S9465",
+      "target": "topic:sets",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S9465",
+      "target": "topic:today",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S9465",
+      "target": "topic:copilot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S9465",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:b6556366:S9467",
+      "target": "topic:back",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S9467",
+      "target": "topic:cathy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S9467",
+      "target": "topic:coffee",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:b6556366:S9467",
+      "target": "topic:d585",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:b6556366",
+      "target": "chat_turn:b6556366:S9467",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -85846,7 +85863,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "6e02564cb4e944b84f29db965f2d3ff909ad05f0c7042f9d27f5d0beb3fccf20",
+    "chats/SHARED_SESSION_STATE.md": "ed9e1c41649bb54eb8eea2d4fdb77a3815954d8fb2395672a4b315e09c3206dd",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -85863,6 +85880,6 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
-    "repo.md": "06fed8b9628efd5c35c412574c7a0bd387fdb4631afd96f827b66d5185a0fc6d"
+    "repo.md": "0230618ac81365f08bf163818cc6e22094909694c8ba9d4660f4e902830db370"
   }
 }
