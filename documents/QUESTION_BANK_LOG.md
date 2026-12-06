@@ -1218,3 +1218,8 @@
     - `C655` (`Q5`): `Cp=2.0, Cpk=0.75` (huge gap!) -> **`B. Process mean shifted`**, fast slip `A (Excess variation)`.
     - `C658` (`Q8`): `6 consecutive points increasing` (climbing stairs!) -> **`A. Trend`**, picked `B (Shift — shift is 8 points sitting on one side!)`.
     - `C660` (`Q10`): `Experience (years)` vs `Picking accuracy (%)` (2 continuous numbers!) -> **`A. Regression`**, picked `B (Chi-Square — only for word categories!)`.
+
+## Sunday Audited Copilot Set 34 — BB Drill #5 (`C661–C670` — 2026-12-06 | HONEST SOLO SCORE: `9 / 10 = 90.0%`!! [`50` Sunday Qs Complete!] | LIFETIME TOTAL: `1,759 / 2,170 = 81.1%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`B, C, A, C, B, D, B, A, A, B` = **`9 / 10 = 90.0%` honest solo**!):
+  - **Nailed Solo (`9/10` ✅ — Instantly fixed `Shift`, `Bias`, & `Regression`!):** `C661` (`38% GRR -> Improve MSA first`), `C662` (`3 lines -> ANOVA`), `C664` (`Pareto`), `C665` (**`8 above centerline -> Shift`** — FIXED!), `C666` (`Two-sample t-test`), `C667` (**`50.30 vs 50.00 -> Bias`** — FIXED!), `C668` (**`Fuel vs Transport cost -> Regression`** — FIXED!), `C669` (`Cp=1.70, Cpk=1.68 -> Capable & centered`), `C670` (`Statistical significance` — `4/4`!).
+  - **Only Slip (`1/10` ❌ — Repeat trap from Drill #2 Q1; added to `Round 127`!):** `C663` (`Q3`): `Cp = 0.68, Cpk = 0.66` (almost equal twins `< 1.0`!) -> **`B. Process has excessive variation`**, picked `A (off-center)`.
