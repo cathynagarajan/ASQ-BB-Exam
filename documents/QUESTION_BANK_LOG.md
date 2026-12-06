@@ -1188,3 +1188,25 @@
   - **Missed / Hint-Guided (`2/10` ❌ — Added to Weak Tab!):**
     - `C614` (`Q4`): `On-time delivery (Yes/No)` across `Carrier A/B/C` (Categorical vs Categorical) -> **`Chi-Square` (`C`)**, picked `B (ANOVA — requires continuous numbers like transit hours!)`.
     - `C615` (`Q5`): `Cpk = 1.33` -> **`Z_short = 3 * 1.33 = 4 sigma` (`D`)**, picked `C (3 sigma)` with hint (Copilot misgraded `C` as `4 sigma`!).
+
+## Sunday Audited Copilot Set 30 — BB Drill #1 (`C621–C630` — 2026-12-06 | HONEST SOLO SCORE: `5 / 10 = 50.0%` [Distracted speed-clicks on mastered basics + 1 new nugget `Q3`!] | LIFETIME TOTAL: `1,726 / 2,130 = 81.0%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`B, B, B, B, D, C, B, A, A, B` = **`5 / 10 = 50.0%` honest solo**):
+  - **Nailed Solo (`5/10` ✅):** `C622` (`SIPOC`), `C624` (`Bias problem` — FIXED!), `C628` (`Cp=2.0, Cpk=2.0 -> Centered & highly capable`), `C629` (`Correlation does not prove causation`), `C630` (`Prerequisite for capability = Process is statistically stable`).
+  - **Missed (`5/10` ❌ — 4 distracted speed-clicks on mastered basics + `Q3` statistical significance rule!):**
+    - `C621` (`Q1`): `Cp=1.50, Cpk=0.68` (stable 3 mos) -> **`C. Mean not centered`**, autopilot click `B`.
+    - `C623` (`Q3`): `"Defects dropped 5% to 3% — what NEXT?"` -> **`C. Determine whether the reduction is statistically significant`** (NEW keeper!), picked `B (Cp/Cpk)`.
+    - `C625` (`Q5`): `8 consecutive points on one side` -> **`A. Process has likely shifted`**, picked `D`.
+    - `C626` (`Q6`): `Temp, Pressure, Speed jointly affect seal strength` -> **`B. DOE`**, picked `C (Box Plot)`.
+    - `C627` (`Q7`): `3 shifts average loading times` -> **`C. ANOVA`**, picked `B (Chi-square)`.
+
+## Sunday Audited Copilot Set 31 — BB Drill #2 (`C631–C640` — 2026-12-06 | HONEST SOLO SCORE: `8 / 10 = 80.0%`!! [Instant rebound from `5/10`!] | LIFETIME TOTAL: `1,734 / 2,140 = 81.0%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`A, C, B, A, B, B, A, B, B, C` = **`8 / 10 = 80.0%` honest solo**!):
+  - **Nailed Solo (`8/10` ✅ — Fixed `Statistical significance`, `DOE`, & `Special Cause` immediately!):** `C632` (`Two-sample t-test` [note: pick `Paired t-test` if same-worker Before/After is offered on exam!]), `C633` (`Reproducibility`), `C634` (**`Verify statistical significance`** — FIXED!), `C635` (`Cp=1.8, Cpk=1.75 -> Capable & well-centered`), `C637` (**`DOE`** — FIXED!), `C638` (**`7 increasing = Trend/special cause`** — FIXED!), `C639` (`Remove special causes first`), `C640` (`Association, not causation`).
+  - **Missed (`2/10` ❌ — Keep on Weak Tab!):**
+    - `C631` (`Q1`): `Cp = 0.72, Cpk = 0.70` (nearly equal -> centered, BOTH `< 1.0`) -> **`B. Excess variation relative to specs`**, picked `A (off-center)`.
+    - `C636` (`Q6`): `Warehouse A, B, C` + **`Defective / Non-defective`** (categorical counts!) -> **`C. Chi-Square`**, picked `B (ANOVA)`.
+
+## Sunday Audited Copilot Set 32 — BB Drill #3 (`C641–C650` — 2026-12-06 | HONEST SOLO SCORE: `9 / 10 = 90.0%`!! [Climbed `5/10 -> 8/10 -> 9/10`!] | LIFETIME TOTAL: `1,743 / 2,150 = 81.1%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`B, C, B, B, C, B, A, C, B, C` = **`9 / 10 = 90.0%` honest solo**!):
+  - **Nailed Solo (`9/10` ✅ — Beat paired `Q5 Chi-Square` vs `Q10 ANOVA` `2 / 2`!!):** `C641` (`Cp=1.90, Cpk=0.95 -> Off-center`), `C642` (`Two-sample t-test`), `C644` (`Special cause`), `C645` (**`4 suppliers Defective/Non-defective -> Chi-Square`** — FIXED!), `C646` (`DOE`), `C647` (`Stable but incapable`), `C648` (`Test statistical significance`), `C649` (`8 below = Process shift`), `C650` (**`4 warehouses avg cycle time -> ANOVA`** — `2/2` paired!).
+  - **Only Slip (`1/10` ❌):** `C643` (`Q3`): Certified `100 mm` master block reads `100.50, 100.51, 100.49...` -> **`D. Bias problem`**, picked `B (Stability — stability is drift over TIME!)`.
