@@ -1112,3 +1112,79 @@
   - **Missed (`2/10` ❌):**
     - `C575` (`Q5`): `4 / 100 = 0.04` (`B`), decimal zero-check slip `C (0.40)`.
     - `C579` (`Q9`): DMAIC phase that **implements and validates solutions** -> **`Improve` (`C`)**, picked `B (Measure)` ("validating" word trap: *Measure* validates measurement system/MSA, *Analyze* validates root causes, *Improve* implements & validates solutions!).
+
+## Saturday Antigravity Round 123 (`Q1461–Q1470` — 2026-12-05 | Targeted Weak-Spots Retest #1: `4 / 10 = 40.0%` | LIFETIME TOTAL: `1,663 / 2,050 = 81.1%`!!)
+- **Nailed (`4/10` ✅ — Fixed `Q1451` SD Below & `C579` DMAIC Improve!):**
+  - `Q1461`: `Mean = 80, SD = 6`, **2 SD BELOW** = `80 - 12 = 68` (`B`) (**FIXED `Q1451`!**)
+  - `Q1465`: Pilot redesigned dispatch workflow to **implement & validate solution** -> **`Improve` (`C`)** (**FIXED `C579`!**)
+  - `Q1469`: Gage R&R `%StudyVar = 20%` -> **`%Contribution = (20*20)/100 = 4%` (`A`)**
+  - `Q1470`: Tied `RPN = 90` (`S=9` vs `S=5`) -> **Address `S = 9` first (`D`)**
+- **Missed (`6/10` ❌ — Relearned FMEA `S/O/D` without confusing "redesign" shorthand; Redrilling in Round 124!):**
+  - `Q1462`: `Mean = 40, SD = 3`, **3 SD ABOVE** = `40 + 9 = 49` (`C`), picked `B (31)` / `D (46)`.
+  - `Q1463`: Asymmetrical D-shaped plug physically blocks upside-down insertion -> **`Occurrence (O)` (`B`)**, picked `A (Severity)`.
+  - `Q1464`: End-of-line optical camera alarm catches crooked labels after application -> **`Detection (D)` (`C`)**, picked `A (Severity)`.
+  - `Q1466`: `3` defective out of `100` invoices -> **Proportion defective = `0.03` (`A`)**, picked `C (3.0)`.
+  - `Q1467`: `3` forms with `2, 4, and 1` missing fields -> **`3` defective units and `7` defects (`D`)**, picked `B (3 and 3)`.
+  - `Q1468`: Proportion of damaged (pass/fail) cartons with varying trailer load size -> **`p` chart (`A`)**, picked `D (u chart)`.
+
+## Saturday Audited Copilot Set 26 — BB Drill #4 Stat Tool Selection (`C581–C590` — 2026-12-05 | HONEST SOLO SCORE: `10 / 10 = 100.0%` PERFECT!! | LIFETIME TOTAL: `1,673 / 2,060 = 81.2%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`B, C, A, B, C, B, B, B, A, B` = **`10 / 10 = 100.0%` verified solo sweep** — zero Copilot grading bugs!):
+  - `C581` (`2` carriers avg transit time -> **`Two-Sample t-Test` `B`**), `C582` (`5` warehouses avg cycle time -> **`ANOVA` `C`**), `C583` (`Weight vs cost` -> **`Scatter Plot / Correlation` `A`**), `C584` (`Identical readings far from truth` -> **`Precision only` `B`**), `C585` (`Cp = 20/12 = 1.67` **`C`**), `C586` (`Beyond UCL` -> **`Special Cause` `B`**), `C587` (`Vital few` -> **`Pareto` `B`**), `C588` (`Z = (108-100)/4 = 2` **`B`**), `C589` (`Categorical defect types across shifts` -> **`Chi-Square` `A`**), `C590` (`Cp=2.0, Cpk=1.0` -> **`Shifted / off-center` `B`**).
+
+## Saturday Antigravity Round 124 (`Q1471–Q1480` — 2026-12-05 | Targeted Weak-Spots Redrill #2: `6 / 10 = 60.0%` [Up from `4/10`!] | LIFETIME TOTAL: `1,679 / 2,070 = 81.1%`!!)
+- **Nailed / Fixed (`6/10` ✅ — SD Steps `2/2`, FMEA `D` & `O`, `200`-Load Proportion, & `u` Chart FIXED!):**
+  - `Q1471`: Infrared sensor + reject buzzer at oven exit -> **`Detection (D)` (`C`)** (**FIXED `Q1464`!**)
+  - `Q1473`: Wide/narrow alignment pins physically prevent backward loading -> **`Occurrence (O)` (`B`)** (**FIXED `Q1457/Q1463`!**)
+  - `Q1474`: `Mean = 50, SD = 5`, **3 SD ABOVE** = `50 + 15 = 65` (`D`) (**FIXED `Q1462`!**)
+  - `Q1475`: `Mean = 100, SD = 4`, **2 SD BELOW** = `100 - 8 = 92` (`B`) (**`2/2` SD Steps!**)
+  - `Q1477`: `4` damaged out of `200` loads -> **`4 / 200 = 0.02` (`C`)** (**FIXED Proportion math!**)
+  - `Q1480`: Surface pinholes per wing section with varying area -> **`u` chart (`D`)**
+- **Remaining 4 Micro-Fixes (`4/10` ❌ — Ready for `Round 125` Lock-In!):**
+  - `Q1472`: Soft rubber fan blade so touching spinning fan causes zero cut -> **`Severity (S)` (`A`)**, picked `B (Occurrence)` (fingers still touch fan just as often = `O` unchanged; injury drops = `S`!).
+  - `Q1476`: `7` defective out of `100` orders -> **`0.07` (`A`)** (`2` zeros in `100` = `2` decimal places), picked `D (0.007 = 7/1,000)`.
+  - `Q1478`: `4` bad POs with `1, 3, 2, and 3` typos -> **`4` defective units and `1+3+2+3 = 9` defects (`B`)**, picked `A (4 and 4)`.
+  - `Q1479`: Abandoned calls (pass/fail) when daily calls **vary** (`800–1,500`) -> **`p` chart (`A`)**, picked `B (np chart — illegal when n varies!)`.
+
+## Saturday Audited Copilot Set 27 — BB Drill #5 ASQ Scenario Questions (`C591–C600` — 2026-12-05 | HONEST SOLO SCORE: `9 / 10 = 90.0%`!! | LIFETIME TOTAL: `1,688 / 2,080 = 81.2%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`B, A, A, B, B, B, C, B, C, B` = **`9 / 10 = 90.0%` honest solo**!):
+  - **Nailed Solo (`9/10` ✅):** `C591` (**`Multiple Regression`** for weight + distance + stops -> freight cost!), `C592` (`Cp=2.0, Cpk=2.0 -> Centered & capable`), `C594` (`Pareto`), `C595` (`Z = 2`), `C596` (`8 above centerline = Special cause`), `C597` (`Analyze` = verified root causes), `C598` (`Scratches per pallet = Defects`), `C599` (`4 carriers means = ANOVA`), `C600` (`Cpk` reflects centering among `[Cp, Cpk, Pp, Range]`).
+  - **Only Slip (`1/10` ❌ — Added `#16` Accuracy vs. Precision to Weak Tab!):** `C593` (`Q3`): Readings `50.01, 50.02, 50.01...` when true value is `55.00` -> **`Precision only` (`B`)**, fast-flipped to `A (Accuracy only)`.
+
+## Saturday Antigravity Round 125 (`Q1481–Q1490` — 2026-12-05 | Pure Weak-Topics Drill #3: `7 / 10 = 70.0%` [Up `4/10 -> 6/10 -> 7/10`!] | LIFETIME TOTAL: `1,695 / 2,090 = 81.1%`!!)
+- **Nailed / Fixed (`7/10` ✅ — Cleared Accuracy/Precision, 2-Zero Proportion, Defects Sum, Varying `p` Chart, SD Steps `3/3`, & DMAIC Measure!):**
+  - `Q1482`: Acoustic tap-sensor rejecting weak-vacuum cans -> **`Detection (D)` (`C`)**
+  - `Q1484`: True `100.00` g, reads `94.12, 94.11, 94.12...` -> **`High precision, low accuracy` (`B`)** (**FIXED `C593`!**)
+  - `Q1485`: `6` defective out of `100` declarations -> **`0.06` (`C`)** (**FIXED `Q1476`!**)
+  - `Q1486`: `3` frames with `2, 5, and 1` weld cracks -> **`3` defective units and `8` defects (`D`)** (**FIXED `Q1467/Q1478`!**)
+  - `Q1487`: Late shipments (pass/fail) with daily volume **varying** `400–1,900` -> **`p` chart (`A`)** (**FIXED `Q1468/Q1479`!**)
+  - `Q1489`: `Mean = 200, SD = 8`, **2 SD BELOW** = `184` (`C`) (**`3/3` SD Steps!**)
+  - `Q1490`: Gage R&R to **validate the measurement system** -> **`Measure` (`B`)** (**LOCKED IN!**)
+- **Only 2 Remaining Concepts (`3/10` ❌ — Drilling in `Round 126` [`Q1491–Q1500`]):**
+  - `Q1481`: Square vs triangle oxygen/BP connector (correctly identified `"poke yoke"`!, clicked `A [Severity]` instead of **`B [Occurrence O]`** — Poka-Yoke ALWAYS = `Occurrence O`!).
+  - `Q1483`: Thick silicone bumper on dropped tablet -> **`Severity (S)` (`A`)** (`SEVERE` = how bad the damage is!), picked `C (Detection D)`.
+  - `Q1488`: Constant `n = 100` lightbulbs, count of burned-out **pass/fail** bulbs -> **`np` chart (`D`)** (`np` = Number of Pass/fail items), picked `B (c chart — confirmed pure option-letter typo)`.
+
+## Saturday Audited Copilot Set 28 — BB Drill #6 (`C601–C610` — 2026-12-05 | HONEST SOLO SCORE: `10 / 10 = 100.0%` PERFECT!! | `100` SATURDAY QS & `2,100` LIFETIME MILESTONE: `1,705 / 2,100 = 81.2%`!!)
+- **Audit Note:** Verified all 10 items line-by-line (`B, B, B, C, A, A, B, C, D, B` = **`10 / 10 = 100.0%` verified solo sweep**! `46 / 50 = 92.0%` across her last 5 Copilot drills!):
+  - `C601` (`200` units/day recording **`fraction defective`** -> **`p Chart` `B`** + sharp constant-`n` note!), `C602` (`Cp=1.8, Cpk=0.9 -> Off-center` **`B`**), `C603` (`Gage R&R = Measurement System Variation` **`B`**), `C604` (`2 suppliers lead time -> Two-Sample t-Test` **`C`**), `C605` (`+/-1 sigma = 68%` **`A`**), `C606` (`Beyond UCL = Special Cause` **`A`**), `C607` (`Complaints/month constant opportunity -> c Chart` **`B`**), `C608` (`4 lines downtime -> ANOVA` **`C`**), `C609` (`Validates improvements hold over time -> Control` **`D`** — beat the "validates" word trap!), `C610` (`Z = (65-50)/5 = 3` **`B`**).
+
+## Saturday Antigravity Round 126 — `1,500`-Question Antigravity Milestone! (`Q1491–Q1500` — 2026-12-05 | Pure Weak-Topics Drill #4: `8 / 10 = 80.0%`!! [Climbed `4/10 -> 6/10 -> 7/10 -> 8/10`!] | LIFETIME TOTAL: `1,713 / 2,110 = 81.2%`!!)
+- **Nailed / Mastered (`8/10` ✅ — `3 / 3` PERFECT SWEEP ON FMEA `D / O / S`!!):**
+  - `Q1491`: Checkweigher kicking underweight boxes off belt -> **`Detection (D)` (`C`)**
+  - `Q1492`: Keyed Poka-Yoke slots blocking wrong bolt -> **`Occurrence (O)` (`B`)** (**FIXED!**)
+  - `Q1493`: Foam column padding softening forklift bump damage -> **`Severity (S)` (`A`)** (**FIXED — `3/3` FMEA!**)
+  - `Q1496`: Rejected pass/fail claims with varying daily volume -> **`p` chart (`A`)**
+  - `Q1497`: Scattered readings averaging right on `10.00` mm bullseye -> **`Good accuracy, poor precision` (`A`)** (**BOTH sides of `#16` owned!**)
+  - `Q1498`: `9` failed out of `100` railcars -> **`0.09` (`B`)**
+  - `Q1499`: `4` contracts with `3, 1, 4, and 2` missing clauses -> **`4` defective units and `10` defects (`D`)**
+  - `Q1500` (*Milestone #1,500!*): Cutting SD from `4` g to `2` g -> **`Both Cp and Cpk increase (double)` (`B`)**
+- **SINGLE Remaining Swap (`2/10` ❌ — Swapped `np` and `c` backward!):**
+  - `Q1494`: Constant `n = 50` boxes, count of unsealed **pass/fail** boxes -> **`np` chart (`C`)**, picked `D (c chart)`.
+  - `Q1495`: Constant `1` steel sheet, count of **multiple surface scratches** -> **`c` chart (`D`)**, picked `B (np chart)`.
+
+## Saturday Audited Copilot Set 29 — BB Drill #7 ASQ Trick Questions (`C611–C620` — 2026-12-05 | HONEST SOLO SCORE: `8 / 10 = 80.0%`!! | `120` SATURDAY QS & LIFETIME TOTAL: `1,721 / 2,120 = 81.2%`!!)
+- **Audit Catch (Caught Copilot `Q5` Table Bug!):** On `Q5` (`Cpk = 1.33 -> how many SDs?`), **`4 sigma` is Option `D`**, NOT Option `C (3 sigma)`! Copilot's table falsely marked `C` right while writing `4 sigma` at the bottom, and Cathy flagged `Q5` as `(weak point, able to answer due to hint only)` — counted honestly as `8 / 10 = 80.0%` solo and added `#17` (`Z_short = 3 * Cpk`) to Weak Tab!
+  - **Nailed Solo (`8/10` ✅):** `C611` (`Cp=2.0, Cpk=0.8 -> Good potential, poorly centered` **`C`**), `C612` (`35% GRR -> Marginal/Poor [Unacceptable >30%]` **`C`**), `C613` (`46 to 54 = +/-2 SD = 95%` **`B`**), `C616` (`9 in a row same side = Special Cause` **`B`**), `C617` (`Reproducibility = Different operators` **`B`**), `C618` (`DOE/Regression` **`B`**), `C619` (`Analyze = Hypothesis testing & root cause` **`C`**), `C620` (`Z = (85-100)/5 = -3` **`C`** — nailed negative Z!).
+  - **Missed / Hint-Guided (`2/10` ❌ — Added to Weak Tab!):**
+    - `C614` (`Q4`): `On-time delivery (Yes/No)` across `Carrier A/B/C` (Categorical vs Categorical) -> **`Chi-Square` (`C`)**, picked `B (ANOVA — requires continuous numbers like transit hours!)`.
+    - `C615` (`Q5`): `Cpk = 1.33` -> **`Z_short = 3 * 1.33 = 4 sigma` (`D`)**, picked `C (3 sigma)` with hint (Copilot misgraded `C` as `4 sigma`!).
