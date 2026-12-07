@@ -449,8 +449,13 @@ def format_step(conv_id, obj):
                 prefix = make_prefix(conv_id, idx, C_GREEN, lbl_w, lbl_c)
                 print_wrapped(prefix, f"{role_prefix}{first_c}")
                 if not is_sub:
-                    idle_pfx = make_prefix(conv_id, idx, f"{C_BOLD}{C_CYAN}", "⏸️  STATE           ", "⏸️  STATE   ")
-                    print_wrapped(idle_pfx, "IDLE — Waiting for user input")
+                    bg_running = _active_bg_tasks_for_conv(conv_id)
+                    if bg_running:
+                        run_pfx = make_prefix(conv_id, idx, f"{C_BOLD}{C_YELLOW}", "⏳ STATE           ", "⏳ STATE   ")
+                        print_wrapped(run_pfx, f"RUNNING [BG {', '.join(bg_running)}] — streaming live (or run 'watch-bg')")
+                    else:
+                        idle_pfx = make_prefix(conv_id, idx, f"{C_BOLD}{C_CYAN}", "⏸️  STATE           ", "⏸️  STATE   ")
+                        print_wrapped(idle_pfx, "IDLE — Waiting for user input")
                 print(rule_line("-"), flush=True)
 
     elif "TOOL" in stype or source == "TOOL" or stype == "GENERIC":
@@ -459,6 +464,44 @@ def format_step(conv_id, obj):
             if not subagents_only or is_sub:
                 prefix = make_prefix(conv_id, idx, C_YELLOW, "⏳ BG TASK STARTED ", "⏳ BG START")
                 print_wrapped(prefix, "Streaming live log lines below...")
+
+def _active_bg_tasks_for_conv(cid):
+    """PRJ-1232: Return sorted list of active task-XXXX IDs for conversation `cid` so STATE never reports false IDLE."""
+    tp = find_transcript_for_cid(cid)
+    conv_dir = os.path.dirname(os.path.dirname(os.path.dirname(tp)))
+    tasks_dir = os.path.join(conv_dir, ".system_generated", "tasks")
+    if not os.path.isdir(tasks_dir):
+        return []
+    started = set()
+    finished = set()
+    if os.path.isfile(tp):
+        try:
+            st = os.stat(tp)
+            read_sz = min(st.st_size, 512 * 1024)
+            with open(tp, "rb") as tf:
+                if st.st_size > read_sz:
+                    tf.seek(st.st_size - read_sz)
+                chunk = tf.read().decode("utf-8", errors="replace")
+            for m in re.finditer(r'task id:\s*[0-9a-f-]+/(task-\d+)', chunk, re.IGNORECASE):
+                started.add(m.group(1))
+            for m in re.finditer(r'Task id\s+\\?"[0-9a-f-]+/(task-\d+)\\?"\s+finished', chunk, re.IGNORECASE):
+                finished.add(m.group(1))
+        except OSError:
+            pass
+    now_t = time.time()
+    active = []
+    for tl in sorted(glob.glob(os.path.join(tasks_dir, "task-*.log"))):
+        tid = os.path.splitext(os.path.basename(tl))[0]
+        if tid in finished:
+            continue
+        try:
+            age = max(0.0, now_t - os.stat(tl).st_mtime)
+        except OSError:
+            continue
+        if (tid in started and age <= 300.0) or age <= 15.0:
+            active.append(tid)
+    return active
+
 
 def _line_has_subagent_event(cid, raw_line):
     if conv_meta.get(cid, {}).get("is_subagent"):
