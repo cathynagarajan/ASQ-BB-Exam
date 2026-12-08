@@ -1271,3 +1271,12 @@
 
 ## Round 134 — Unit 6 Analyze: `VI.B.2` Confidence Intervals & Monday Misses Lock-In (`Q1571–Q1580` — 2026-12-07 | HONEST SOLO: `10 / 10 = 100.0%` PERFECT SWEEP!! [ALL 6 Monday Misses 100% FIXED! `90` Monday Qs = `78 / 90 = 86.7%`!] | LIFETIME TOTAL: `1,893 / 2,330 = 81.2%`!!)
 - **ALL 10 NAILED SOLO (`10/10` ✅ — `VI.B.2` Confidence Intervals MASTERED!):** `Q1571` (**`-6.4 to -2.1` non-zero -> Significant — FIXED!**), `Q1572` (**95% CI estimates TRUE POPULATION MEAN, not individual boxes — FIXED!**), `Q1573` (`-0.8 to +1.9` crosses zero -> Not significant), `Q1574` (`99% -> 90%` -> Narrower), `Q1575` (`n: 100 -> 25` -> Wider), `Q1576` (`Midpoint of 8.2 to 9.8 = 9.0`), `Q1577` (**4 carriers on-time/late rates -> `Chi-Square`**), `Q1578` (**4 carriers avg unloading mins -> `One-Way ANOVA`**), `Q1579` (**`Risk Management` before rollout — FIXED!**), `Q1580` (**`Control Plan` = Sustain gains — FIXED!**).
+
+## Round 135 — Unit 6 Analyze Mix: Sample Size `n`, `r` vs `R-squared`, & Test Picker (`Q1581–Q1590` — 2026-12-07 | HONEST SOLO: `5 / 10 = 50.0%` [4 brand-new formula/rule nuggets caught! **`100` MONDAY QS COMPLETE: `83 / 100 = 83.0%`!!**] | LIFETIME TOTAL: `1,898 / 2,340 = 81.1%`!!)
+- **Nailed Solo (`5/10` ✅):** `Q1583` (`Paired t-Test` same 20 routes before/after), `Q1584` (`Two-Sample t-Test` Day vs Night shift), `Q1587` (`Funnel residuals -> Unequal variance`), `Q1588` (`Releasing defective batch -> Type II error / Beta`), `Q1589` (`Beta=0.15 -> Power=85%`).
+- **Missed (`5/10` ❌ — Added to Tuesday Warm-Up!):**
+  - `Q1581`: Cut margin of error in half -> need **`B. 4 times larger`** sample size `n` (square-root rule: `2 x 2 = 4`), picked `A (2x)`.
+  - `Q1582`: Larger SD (more variation) -> **`A. Larger sample size required`**, picked `B`.
+  - `Q1585`: Strongest correlation -> **`C. r = -0.89`** (ignore the +/- sign; `0.89` beats `0.72`!), picked `A (+0.72)`.
+  - `Q1586`: `r = 0.80` -> `R-squared` = `0.80 x 0.80 = 0.64` = **`D. 64%`**, picked `A (80%)`.
+  - `Q1590`: Individual **scratches** across fixed 100 glass panels (multiple flaws per panel) -> **`D. c-chart`** (Red-Pen Circles!), picked `B (np-chart)`.
