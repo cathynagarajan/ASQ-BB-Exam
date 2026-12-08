@@ -3,7 +3,7 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-12-06`
+- **Last Synced**: `2026-12-08`
 
 ---
 
@@ -159,7 +159,7 @@
   76. **Gilead Sciences (NASDAQ: GILD)** — *Manager, End-to-End Commercial Supply Planner* (`Req R0055993`, Foster City ~14 mi, 136.34K–176.44K USD + bonus/stock, Pure IC, Posted 3d ago, tailored `Job77` — applied **2026-11-26**, *Under Review*!)
   77. **Gilead Sciences (NASDAQ: GILD)** — *Associate Director, Strategy, Process & Systems - Supply Chain* (`Req R0056133`, Foster City ~14 mi, 182.07K–235.62K USD + bonus/stock, Pure IC, tailored `Job78` — applied **2026-11-26**, *Under Review*!)
   78. **Robinhood Markets (NASDAQ: HOOD)** — *Sourcing Manager* (`ID 8375545`, Menlo Park ~2 mi Hybrid 3d/wk, 110.5K–130K USD + bonus/equity, Pure IC, tailored `Job79` — applied **2026-11-26**, *Submitted*! `Active: 2` at Robinhood!)
-  79. **Northrop Grumman (NYSE: NOC)** — *MRP Principal Production Planner and Scheduler* (`Req R10257925`, Sunnyvale ~9 mi, 85.6K–128.4K USD + bonus, Clearance: None, Travel: No, APICS Preferred, Pure IC, tailored `Job81` — applied **2026-11-26**, *Application Processing*!)
+  79. **Northrop Grumman (NYSE: NOC)** — *MRP Principal Production Planner and Scheduler* (`Req R10257925`, Sunnyvale ~9 mi, 85.6K–128.4K USD + bonus, Clearance: None, Travel: No, APICS Preferred, Pure IC, tailored `Job81` — applied **2026-11-26** -> **Rejected 2026-12-08** [Ref JA10]; `4` other Northrop Grumman roles still Active!)
   80. **KLA Corporation (NASDAQ: KLAC)** — *NPI Sourcing Manager* (`Req 2642014`, Milpitas ~12 mi, 106.7K–181.4K USD + incentive, Pure IC, tailored `Job83` — applied **2026-11-26**, *Under Review*!)
   81. **Lumentum (NASDAQ: LITE)** — *Senior Analyst, Supply Chain Planning* (`Req 20261643`, North San Jose Ridder Park ~12 mi, 134.75K–192.5K USD + bonus/equity, Pure IC, tailored `Job84` — applied **2026-11-26**, *In Progress*!)
   82. **GDIT (NYSE: GD)** — *Contracts Administrator Principal* (`Req RQ232232`, 100% Remote USA, 93.66K–125K USD, Clearance: None, Posted 3d ago, Pure IC, tailored `Job85` — applied **2026-11-26**, *New Candidate*!)
@@ -181,7 +181,7 @@
   97. **Stripe** — *Program Manager, Commercial Solutions* (`ID 8224617`, Remote in United States / South San Francisco HQ, Pure IC, tailored `Job94` — applied **2026-11-27**, *Submitted*! `Active: 2` at Stripe!)
 - **Day-15 Saturday Holiday Sprint (2026-11-28 — `10` Submissions Completed [`9` Brand-New Unique `#98–#106` + `1` Fresh Re-Application on Samsara `8328373`]!! `127` Unique Tracked = `103` Active, `24` Closed/Rejected after Lockheed `16519` Closed/Filled `2026-11-28`! Next Tailored Resume: `Job107`)**:
   98. **Affirm (NASDAQ: AFRM)** — *Contract Management Specialist II* (`ID 8037635003`, 100% Remote US, 100K–150K USD + equity, Pure IC, tailored `Job95` — applied **2026-11-28**, *Submitted*!)
-  99. **Stripe** — *Program Manager, Commercial Solutions (Product Integration)* (`ID 8279867`, 100% Remote US, Pure IC, tailored `Job94` — applied **2026-11-28**, *Submitted*!)
+  99. **Stripe** — *Program Manager, Commercial Solutions (Product Integration)* (`ID 8279867`, 100% Remote US, Pure IC, tailored `Job94` — applied **2026-11-28** -> **Rejected 2026-12-08**; `3` other Stripe roles still Active!)
   100. **Stripe** — *Program Manager, Risk Ops Enablement* (`ID 7214197`, 100% Remote US, 127.6K–191.4K USD + equity, Pure IC, tailored `Job96` — applied **2026-11-28**, *Submitted*! `Active: 4` at Stripe!)
   101. **Palantir Technologies (NASDAQ: PLTR)** — *Commercial Contracts Specialist* (`ID 9675791e-59c3-4677-ac62-0c80c38da2eb`, Palo Alto CA Hybrid 0 mi, 90K–165K USD + RSUs + sign-on, Pure IC, tailored `Job97` — applied **2026-11-28** -> **Rejected 2026-12-01**)
   102. **Zoox (Amazon)** — *Senior Strategic Sourcing Manager, CapEx* (`ID c3877eb0-56d7-44a9-9a6d-88f87c1fc309`, Foster City CA Hybrid ~14 mi, 182K–251K USD, Pure IC, tailored `Job98` — applied **2026-11-28**, *Application Received*! `Active: 3` at Zoox!)
@@ -295,7 +295,7 @@
   201. **Lockheed Martin (NYSE: LMT)** — *Project Management & Planning Operations Rep Senior Staff - Level 5* (`Job ID 7989` / `996476592147`, Employee will Telework Full Time [100% Remote], 129K–239.6K USD, Clearance to Start: None [Final: Secret], Pure Senior Staff IC Level 5 OCM/Training, tailored `Job185` [11pt + both permanent bullets!] — applied **2026-12-06**, *Application Received*! `Active: 22` at Lockheed Martin!)
   202. **Apple (NASDAQ: AAPL)** — *Program Manager, BPR: Supply Chain, Product Operations* (`Role 200678746-3956`, Sunnyvale CA ~9 mi, Pure IC, reused `Job182` [11pt + both permanent bullets!] — applied **2026-12-06**, *Submitted*! `Active: 15` at Apple!)
   203. **Intuitive Surgical (NASDAQ: ISRG)** — *Program Manager, NPI Sourcing* (`Req JOB213878` / `744000125908510`, Sunnyvale CA ~9 mi, Pure IC, reused `Job177` [11pt + both permanent bullets!] — applied **2026-12-06**, *Application Submitted*! `Active: 8` at Intuitive Surgical!)
-  204. **Everpure / Pure Storage (NYSE: PSTG / P)** — *Sourcing Strategy & Process Program Manager* (`Req 8430983`, Santa Clara CA ~11 mi, Posted Dec 4, Pure IC explicitly zero direct reports, tailored `Job186` [11pt + both permanent bullets!] — applied **2026-12-06**, *Submitted*! `Active: 2` at Pure Storage — **SUNDAY `20 / 20` COMPLETE / `35` THIS WEEKEND!! `225` Tracked = `178` Active [`79.1%`], `47` Closed/Rejected!**)
+  204. **Everpure / Pure Storage (NYSE: PSTG / P)** — *Sourcing Strategy & Process Program Manager* (`Req 8430983`, Santa Clara CA ~11 mi, Posted Dec 4, Pure IC explicitly zero direct reports, tailored `Job186` [11pt + both permanent bullets!] — applied **2026-12-06**, *Submitted*! `Active: 2` at Pure Storage/Everpure — **SUNDAY `20 / 20` COMPLETE / `35` THIS WEEKEND!! Updated `2026-12-08`: `226` Tracked = `176` Active [`77.9%`], `50` Closed/Rejected!**)
   - **SAVED FOR SUNDAY `2026-12-06` BIOTECH + DEFENSE SPRINT (`10–15` Roles at Cathy's Energy & Pace — Lead with `#1` Gilead!):**
     - **`#1` Locked Starter:** **Gilead Sciences (`Req R0055557`)** — *Manager, Supply Chain (Global Trade Compliance) - USA & Canada* (`Foster City CA ~10 mi`, Posted Dec 2, `136,340 – 176,440 USD`, customs clearance, ZERO duplicates — `https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Manager--Supply-Chain--Global-Trade-Compliance---USA---Canada_R0055557-1`)
     - **Sunday Focus Lanes:** **Biotech / Pharma / MedTech** (`Gilead`, `Amgen`, `Genentech / Roche`, `Twist Bioscience SSF 8434611`, `Intuitive Surgical`, `Abbott`, `BioMarin`, `Illumina`, `Stryker`, `BridgeBio`, `Exelixis`, `Jazz Pharma`, `Natera`) + **Defense & Aerospace Primes** (`Northrop`, `BAE`, `RTX`, `General Dynamics`, `Leidos`, `GE Aerospace`, `L3Harris`)!
@@ -321,6 +321,7 @@
   - **Lockheed Martin Space** — *Subcontract Management Sr - E3* (`Req 13013`, Sunnyvale CA, IC Level E3, 125K–135K USD base) — **Stage-2 Portal Updated (`✓`) & Recruiter Questionnaire SENT to Christian Sieg (2026-11-16 — Ready for Hiring Manager advancement!)**!
   - **Lockheed Eightfold AI Profile Portal**: `https://lockheedmartin.eightfold.ai/careers/profile?utm_source=indeed&domain=lockheedmartin.com&Codes=IND` *(sourced via Indeed `Codes=IND` — auto-matches Cathy's profile to upcoming Lockheed openings)*.
 - **Closed / Rejected Applications**:
+  - **Stripe (`ID 8279867` Program Manager, Commercial Solutions - Product Integration)**, **Northrop Grumman (`Req R10257925` MRP Principal Production Planner and Scheduler, Ref JA10)**, & **Everpure / Pure Storage (*Sr. Demand Planning Manager*)** — **Rejected (2026-12-08)** *(`3` Stripe roles [`8209633`, `8224617`, `7214197`], `4` Northrop Grumman roles, and `2` Everpure/Pure Storage roles [`8027649`, `8430983`] still Active!)*
   - **Cadence Design Systems (*Forecast & Demand Planning Specialist*) & Lockheed Martin (`9581` Subcontract Management Sr - E3, Arlington TX)** — **Rejected (2026-12-04)** *(`13` Lockheed roles incl. Stage-2 `23028` & `13013` still Active!)*.
   - **CoreWeave (`4732148006` Global Supply Manager)** — **Rejected (2026-12-03)** *(`3` other CoreWeave applications still Active / Under Review: `4731381006`, `4732151006`, `4713581006`)*.
   - **Northrop Grumman (`R10257650` Sr. Principal / Principal Supply Chain Planning Specialist)** — **Rejected (2026-11-20)** *(skip NGC going forward — internal-wired federal compliance postings)*.
