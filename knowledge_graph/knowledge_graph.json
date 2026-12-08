@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-08T04:11:19.519572+00:00",
+    "generated_at": "2026-12-08T04:14:16.358129+00:00",
     "total_files_indexed": 230,
-    "total_nodes": 2131,
-    "total_edges": 7510,
+    "total_nodes": 2128,
+    "total_edges": 7512,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 62,
@@ -12,35 +12,31 @@
       "document_file": 174,
       "document_section": 1147,
       "html_template": 1,
-      "topic_entity": 684
+      "topic_entity": 681
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [
-      "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx"
-    ],
+    "added": [],
     "modified": [
       "chats/SHARED_SESSION_STATE.md"
     ],
-    "removed": [
-      "documents/Unit1_Quality_And_Change_Leaders_Table.docx"
-    ],
-    "files_parsed": 1,
-    "files_cached_reused": 228,
+    "removed": [],
+    "files_parsed": 0,
+    "files_cached_reused": 229,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 128,
-      "nodes_deleted": 40,
-      "edges_upserted": 196,
-      "edges_deleted": 104,
+      "nodes_upserted": 11,
+      "nodes_deleted": 11,
+      "edges_upserted": 36,
+      "edges_deleted": 22,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 3,
-      "files_deleted": 1,
-      "total_nodes_in_db": 2131,
-      "total_edges_in_db": 7510,
+      "files_upserted": 2,
+      "files_deleted": 0,
+      "total_nodes_in_db": 2128,
+      "total_edges_in_db": 7512,
       "total_files_tracked": 231
     }
   },
@@ -4647,7 +4643,7 @@
       "id": "topic:against",
       "type": "topic_entity",
       "name": "against",
-      "file_path": "chats/transcript_14d1131a.jsonl",
+      "file_path": "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx",
       "description": "Shared domain topic 'against' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "against"
@@ -23629,7 +23625,7 @@
       "id": "topic:roles",
       "type": "topic_entity",
       "name": "roles",
-      "file_path": "chats/transcript_14d1131a.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx",
       "description": "Shared domain topic 'roles' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "roles"
@@ -26918,6 +26914,26 @@
       }
     },
     {
+      "id": "topic:everpure",
+      "type": "topic_entity",
+      "name": "everpure",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'everpure' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "everpure"
+      }
+    },
+    {
+      "id": "topic:storage",
+      "type": "topic_entity",
+      "name": "storage",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'storage' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "storage"
+      }
+    },
+    {
       "id": "topic:redacted_email",
       "type": "topic_entity",
       "name": "redacted_email",
@@ -26928,33 +26944,13 @@
       }
     },
     {
-      "id": "topic:application",
+      "id": "topic:thanks",
       "type": "topic_entity",
-      "name": "application",
+      "name": "thanks",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'application' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'thanks' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "application"
-      }
-    },
-    {
-      "id": "topic:database",
-      "type": "topic_entity",
-      "name": "database",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'database' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "database"
-      }
-    },
-    {
-      "id": "topic:everpure",
-      "type": "topic_entity",
-      "name": "everpure",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'everpure' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "everpure"
+        "keyword": "thanks"
       }
     },
     {
@@ -26968,13 +26964,13 @@
       }
     },
     {
-      "id": "topic:like",
+      "id": "topic:home",
       "type": "topic_entity",
-      "name": "like",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'like' connecting multi-modal documents and workspace chats",
+      "name": "home",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "like"
+        "keyword": "home"
       }
     },
     {
@@ -26982,170 +26978,22 @@
       "type": "chat_session",
       "name": "Chat Session 14d1131a",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Chat Session 14d1131a (15 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
+      "description": "Chat Session 14d1131a (19 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
       "metadata": {
         "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
         "short_id": "14d1131a",
-        "turn_count": 15,
+        "turn_count": 19,
         "first_question": "hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
         "source": "antigravity_transcript",
         "topics": [
-          "redacted_email",
-          "application",
-          "database",
           "everpure",
+          "krithika",
+          "pure",
+          "storage",
+          "redacted_email",
+          "thanks",
           "formerly",
-          "like",
-          "manager",
-          "pure"
-        ]
-      }
-    },
-    {
-      "id": "topic:hello",
-      "type": "topic_entity",
-      "name": "hello",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'hello' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "hello"
-      }
-    },
-    {
-      "id": "topic:help",
-      "type": "topic_entity",
-      "name": "help",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'help' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "help"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S4",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S4 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S4] Hello again! What can I help you with?",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 4,
-        "role": "assistant",
-        "created_at": "2026-12-08T04:06:14Z",
-        "content_excerpt": "Hello again! What can I help you with?",
-        "topics": [
-          "hello",
-          "help"
-        ]
-      }
-    },
-    {
-      "id": "topic:stripe",
-      "type": "topic_entity",
-      "name": "stripe",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'stripe' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "stripe"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S5",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S5 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S5] Your application for our Program Manager, Commercial Solutions (Product Integration) role at Stripe [REDACTED_EMAIL] You Hi Krithika, Thank you so much for your application and interest in Stripe. We received application",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 5,
-        "role": "user",
-        "created_at": "2026-12-08T04:06:22Z",
-        "content_excerpt": "Your application for our Program Manager, Commercial Solutions (Product Integration) role at Stripe\n[REDACTED_EMAIL]\nYou\nHi Krithika,\nThank you so much for your application and interest in Stripe. \n\nWe received applications from many qualified candidates and unfortunately are going in a direction that better fits our needs at this time. That said, things are constantly evolving at Stripe, and there could be a fit for you down the road. We encourage you to keep an eye on our jobs page for future opportunities.\n\nThanks again and we wish you the best in your search!\nKindly, \n\nStripe Recruiting",
-        "topics": [
-          "stripe",
-          "application",
-          "applications",
-          "best"
-        ]
-      }
-    },
-    {
-      "id": "topic:similar",
-      "type": "topic_entity",
-      "name": "similar",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'similar' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "similar"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S6",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S6 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S6] I'm sorry to hear that \u2014 rejections like this are frustrating, especially when it's a generic no-reply without any feedback. How would you like to use this? I can help you: - **Log/update** this status in an application ",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 6,
-        "role": "assistant",
-        "created_at": "2026-12-08T04:06:24Z",
-        "content_excerpt": "I'm sorry to hear that \u2014 rejections like this are frustrating, especially when it's a generic no-reply without any feedback.\n\nHow would you like to use this? I can help you:\n- **Log/update** this status in an application tracker\n- **Review your resume or positioning** against similar Program Manager / Product Integration roles\n- **Brainstorm next steps** or target similar companies and roles\n\nLet me know what would be most helpful right now.",
-        "topics": [
-          "like",
-          "roles",
-          "similar",
-          "against"
-        ]
-      }
-    },
-    {
-      "id": "topic:career",
-      "type": "topic_entity",
-      "name": "career",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'career' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "career"
-      }
-    },
-    {
-      "id": "topic:grumman",
-      "type": "topic_entity",
-      "name": "grumman",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'grumman' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "grumman"
-      }
-    },
-    {
-      "id": "topic:northrop",
-      "type": "topic_entity",
-      "name": "northrop",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'northrop' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "northrop"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S7",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S7 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S7] Status Update - R10257925 MRP Principal Production Planner and Scheduler [REDACTED_EMAIL] You Dear Cathy, Thank you for your interest in a career with Northrop Grumman. After careful review, we have determined your appli",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 7,
-        "role": "user",
-        "created_at": "2026-12-08T04:06:31Z",
-        "content_excerpt": "Status Update - R10257925 MRP Principal Production Planner and Scheduler\n[REDACTED_EMAIL]\nYou\n\nDear Cathy,\n\nThank you for your interest in a career with Northrop Grumman. After careful review, we have determined your application for the position of MRP Principal Production Planner and Scheduler does not meet the basic qualifications outlined in the job description. For this reason, we are unable to move your application forward to the next phase of our process.\n\nNew positions are posted daily on our careers website. We encourage you to apply for relevant openings that align with your experience and career goals.\n\nWe recognize the effort it takes to explore new possibilities and appreciate the time you invested in applying to this position.\n\nKind Regards,\n\nNorthrop Grumman Talent Acquisitio",
-        "topics": [
-          "application",
-          "career",
-          "grumman",
-          "northrop"
+          "home"
         ]
       }
     },
@@ -27157,6 +27005,16 @@
       "description": "Shared domain topic 'emails' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "emails"
+      }
+    },
+    {
+      "id": "topic:like",
+      "type": "topic_entity",
+      "name": "like",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'like' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "like"
       }
     },
     {
@@ -27177,16 +27035,6 @@
           "redacted_email",
           "rejected"
         ]
-      }
-    },
-    {
-      "id": "topic:storage",
-      "type": "topic_entity",
-      "name": "storage",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'storage' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "storage"
       }
     },
     {
@@ -27247,6 +27095,16 @@
       "description": "Shared domain topic 'commiting' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "commiting"
+      }
+    },
+    {
+      "id": "topic:database",
+      "type": "topic_entity",
+      "name": "database",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'database' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "database"
       }
     },
     {
@@ -27442,6 +27300,136 @@
           "commit",
           "context",
           "keep"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S47",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S47 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S47] Got it, Cathy \u2014 I see why I sounded off! This chat was opened in the empty `/home/krithika/workspace/ASQ` folder instead of `/home/krithika/workspace/ASQ-BB-Exam`, so I didn't have your full history loaded at first. I ju",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 47,
+        "role": "assistant",
+        "created_at": "2026-12-08T04:11:32Z",
+        "content_excerpt": "Got it, Cathy \u2014 I see why I sounded off! This chat was opened in the empty `/home/krithika/workspace/ASQ` folder instead of `/home/krithika/workspace/ASQ-BB-Exam`, so I didn't have your full history loaded at first.\n\nI just pulled in your full context from [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md), [rules.md](file:///home/krithika/workspace/ASQ-BB-Exam/rules.md), and your prior session, and updated all 3 rejections for **2026-12-08**:\n\n1. **Stripe** \u2014 *Program Manager, Commercial Solutions (Product Integration)* (`#99`, `ID 8279867`) -> **Rejected 2026-12-08** (`3` Stripe roles still Active: `8209633`, `8224617`, `7214197`)\n2. **Northrop Grumman** \u2014 *MRP Principal Production Planner and Scheduler* (`#79`, `Req R10257925`, Ref `JA10",
+        "topics": [
+          "active",
+          "home",
+          "krithika",
+          "rejected"
+        ]
+      }
+    },
+    {
+      "id": "topic:everything",
+      "type": "topic_entity",
+      "name": "everything",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'everything' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "everything"
+      }
+    },
+    {
+      "id": "topic:apply",
+      "type": "topic_entity",
+      "name": "apply",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "apply"
+      }
+    },
+    {
+      "id": "topic:gitbuv",
+      "type": "topic_entity",
+      "name": "gitbuv",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'gitbuv' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "gitbuv"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S48",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S48 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S48] you lost everything? add rules.md, then apply everything, commit to gitbuv",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 48,
+        "role": "user",
+        "created_at": "2026-12-08T04:11:43Z",
+        "content_excerpt": "you lost everything? add rules.md, then apply everything, commit to gitbuv",
+        "topics": [
+          "everything",
+          "apply",
+          "commit",
+          "gitbuv"
+        ]
+      }
+    },
+    {
+      "id": "topic:asq-bb-exam",
+      "type": "topic_entity",
+      "name": "asq-bb-exam",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "asq-bb-exam"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S52",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S52 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S52] **Nothing was lost, Cathy \u2014 100% of your files, resumes, Word Bibles, `rules.md`, and all 226 tracked applications are completely safe in `/home/krithika/workspace/ASQ-BB-Exam`!** This chat just opened in the empty `/hom",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 52,
+        "role": "assistant",
+        "created_at": "2026-12-08T04:11:56Z",
+        "content_excerpt": "**Nothing was lost, Cathy \u2014 100% of your files, resumes, Word Bibles, `rules.md`, and all 226 tracked applications are completely safe in `/home/krithika/workspace/ASQ-BB-Exam`!**\n\nThis chat just opened in the empty `/home/krithika/workspace/ASQ` folder instead of `ASQ-BB-Exam`, which is why I didn't see your files on the first message.\n\nEverything is now loaded, applied, and pushed to GitHub:\n- **Rules & Context Loaded:** [rules.md](file:///home/krithika/workspace/ASQ-BB-Exam/rules.md) and [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md) are active in this session.\n- **Job Tracker Updated (`2026-12-08`):** Logged rejections for **Stripe** (`#99`, `8279867`), **Northrop Grumman** (`#79`, `R10257925` / Ref `JA10`), and **Everpure / Pure St",
+        "topics": [
+          "asq-bb-exam",
+          "home",
+          "krithika",
+          "rules"
+        ]
+      }
+    },
+    {
+      "id": "topic:interest",
+      "type": "topic_entity",
+      "name": "interest",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'interest' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "interest"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S53",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S53 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S53] since this am something happened so i went alone and applied for jobs: Thank you for applying to Lockheed Martin LM Talent Acquisition Team Krithika Nagarajan Dear Krithika, Thank you for your interest in Lockheed Martin",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 53,
+        "role": "user",
+        "created_at": "2026-12-08T04:13:39Z",
+        "content_excerpt": "since this am something happened so i went alone and applied for jobs: Thank you for applying to Lockheed Martin\nLM Talent Acquisition Team\nKrithika Nagarajan\nDear Krithika,\n\nThank you for your interest in Lockheed Martin. We have received your application to Operations Engineer - E2 (12718). We are currently reviewing your experience and qualifications. If your application matches our requirements, you will proceed to the next step in the selection process.\n\nThank You,\n\nLockheed Martin Global Talent Acquisition\n\nImportant: Please do not reply, this email box is not monitored.Krithika, we have received your application\n[REDACTED_EMAIL]\n[REDACTED_EMAIL]\nHello Krithika,\n\nWe have received your application for Subcontract Program Management Sr Stf - E5. We are currently reviewing it and will r",
+        "topics": [
+          "everpure",
+          "thanks",
+          "interest",
+          "krithika"
         ]
       }
     },
@@ -28082,6 +28070,16 @@
       }
     },
     {
+      "id": "topic:hello",
+      "type": "topic_entity",
+      "name": "hello",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'hello' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "hello"
+      }
+    },
+    {
       "id": "chat_turn:b6556366:S9674",
       "type": "chat_turn",
       "name": "Chat b6556366 Turn S9674 (user)",
@@ -28099,16 +28097,6 @@
       }
     },
     {
-      "id": "topic:home",
-      "type": "topic_entity",
-      "name": "home",
-      "file_path": "chats/transcript_89d702a1.jsonl",
-      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "home"
-      }
-    },
-    {
       "id": "topic:workspace",
       "type": "topic_entity",
       "name": "workspace",
@@ -28116,16 +28104,6 @@
       "description": "Shared domain topic 'workspace' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "workspace"
-      }
-    },
-    {
-      "id": "topic:asq-bb-exam",
-      "type": "topic_entity",
-      "name": "asq-bb-exam",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "asq-bb-exam"
       }
     },
     {
@@ -28584,16 +28562,6 @@
           "days",
           "december"
         ]
-      }
-    },
-    {
-      "id": "topic:everything",
-      "type": "topic_entity",
-      "name": "everything",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'everything' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "everything"
       }
     },
     {
@@ -84007,7 +83975,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 192
+        "count": 199
       }
     },
     {
@@ -84015,7 +83983,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 175
+        "count": 181
       }
     },
     {
@@ -84031,7 +83999,7 @@
       "target": "topic:tailored",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 131
+        "count": 132
       }
     },
     {
@@ -84039,7 +84007,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 119
+        "count": 122
       }
     },
     {
@@ -84047,7 +84015,7 @@
       "target": "topic:nasdaq",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 91
+        "count": 92
       }
     },
     {
@@ -84313,7 +84281,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 192
+        "count": 199
       }
     },
     {
@@ -84321,7 +84289,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 175
+        "count": 181
       }
     },
     {
@@ -84337,7 +84305,7 @@
       "target": "topic:tailored",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 131
+        "count": 132
       }
     },
     {
@@ -84348,58 +84316,18 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:redacted_email",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 8
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:application",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:database",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
       "target": "topic:everpure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 21
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:formerly",
+      "target": "topic:krithika",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:like",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:manager",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
+        "count": 20
       }
     },
     {
@@ -84407,144 +84335,48 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S4",
-      "target": "topic:hello",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S4",
-      "target": "topic:help",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
+        "count": 17
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S4",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S5",
-      "target": "topic:stripe",
+      "target": "topic:storage",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S5",
-      "target": "topic:application",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S5",
-      "target": "topic:applications",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S5",
-      "target": "topic:best",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
+        "count": 17
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S5",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S6",
-      "target": "topic:like",
+      "target": "topic:redacted_email",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S6",
-      "target": "topic:roles",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S6",
-      "target": "topic:similar",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S6",
-      "target": "topic:against",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
+        "count": 12
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S6",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S7",
-      "target": "topic:application",
+      "target": "topic:thanks",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S7",
-      "target": "topic:career",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S7",
-      "target": "topic:grumman",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S7",
-      "target": "topic:northrop",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
+        "count": 12
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S7",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
+      "target": "topic:formerly",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
     },
     {
       "source": "chat_turn:14d1131a:S10",
@@ -84815,6 +84647,158 @@
     {
       "source": "chat_session:14d1131a",
       "target": "chat_turn:14d1131a:S17",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S47",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S47",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S47",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S47",
+      "target": "topic:rejected",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S47",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S48",
+      "target": "topic:everything",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S48",
+      "target": "topic:apply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S48",
+      "target": "topic:commit",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S48",
+      "target": "topic:gitbuv",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S48",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S52",
+      "target": "topic:asq-bb-exam",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S52",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S52",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S52",
+      "target": "topic:rules",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S52",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S53",
+      "target": "topic:everpure",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S53",
+      "target": "topic:thanks",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S53",
+      "target": "topic:interest",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S53",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S53",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -87081,7 +87065,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "969c1017bd7da74ddc43d7e69aff8b96a44f63fba96a26826650d621f2e762d9",
+    "chats/SHARED_SESSION_STATE.md": "f0df849e58ff4efbe9bd0432e741f2fe1191895836b7908dfa49cb21fd62dba5",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -87098,6 +87082,6 @@
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "caf53e082db129d3065be968a08cf4bb177971920f799b4bcd0ccfa089257fb3"
+    "repo.md": "78f3a26cefd0c847793e0fbaed5000e8fbe80dee4e952822b732371f400b88d8"
   }
 }
