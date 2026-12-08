@@ -1268,3 +1268,6 @@
 - **Missed (`2/10` ❌ — Added to `VI.B.2` Lock-In):**
   - `Q1566`: 95% CI for difference `+4.1 to +7.8` (does NOT include 0!) -> **`A. Statistically significant difference`**, picked `B`.
   - `Q1567`: 95% CI for **mean** pallet weight (`498 to 502 lbs`) estimates the **true population mean** (`C`), NOT 95% of individual pallets (`A` = that's a tolerance/prediction interval!).
+
+## Round 134 — Unit 6 Analyze: `VI.B.2` Confidence Intervals & Monday Misses Lock-In (`Q1571–Q1580` — 2026-12-07 | HONEST SOLO: `10 / 10 = 100.0%` PERFECT SWEEP!! [ALL 6 Monday Misses 100% FIXED! `90` Monday Qs = `78 / 90 = 86.7%`!] | LIFETIME TOTAL: `1,893 / 2,330 = 81.2%`!!)
+- **ALL 10 NAILED SOLO (`10/10` ✅ — `VI.B.2` Confidence Intervals MASTERED!):** `Q1571` (**`-6.4 to -2.1` non-zero -> Significant — FIXED!**), `Q1572` (**95% CI estimates TRUE POPULATION MEAN, not individual boxes — FIXED!**), `Q1573` (`-0.8 to +1.9` crosses zero -> Not significant), `Q1574` (`99% -> 90%` -> Narrower), `Q1575` (`n: 100 -> 25` -> Wider), `Q1576` (`Midpoint of 8.2 to 9.8 = 9.0`), `Q1577` (**4 carriers on-time/late rates -> `Chi-Square`**), `Q1578` (**4 carriers avg unloading mins -> `One-Way ANOVA`**), `Q1579` (**`Risk Management` before rollout — FIXED!**), `Q1580` (**`Control Plan` = Sustain gains — FIXED!**).
