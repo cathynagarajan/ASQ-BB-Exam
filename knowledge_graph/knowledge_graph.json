@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-08T18:28:28.969136+00:00",
+    "generated_at": "2026-12-08T19:45:10.239585+00:00",
     "total_files_indexed": 232,
-    "total_nodes": 2168,
+    "total_nodes": 2171,
     "total_edges": 7596,
     "node_type_counts": {
       "chat_session": 9,
@@ -12,7 +12,7 @@
       "document_file": 176,
       "document_section": 1160,
       "html_template": 1,
-      "topic_entity": 706
+      "topic_entity": 709
     }
   },
   "last_change_check": {
@@ -27,15 +27,15 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 15,
+      "nodes_upserted": 19,
       "nodes_deleted": 12,
-      "edges_upserted": 21,
-      "edges_deleted": 17,
+      "edges_upserted": 27,
+      "edges_deleted": 23,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 1,
+      "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2168,
+      "total_nodes_in_db": 2171,
       "total_edges_in_db": 7596,
       "total_files_tracked": 233
     }
@@ -22803,7 +22803,7 @@
       "id": "topic:cause",
       "type": "topic_entity",
       "name": "cause",
-      "file_path": "chats/transcript_14d1131a.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
       "description": "Shared domain topic 'cause' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "cause"
@@ -24074,7 +24074,7 @@
       "id": "topic:every",
       "type": "topic_entity",
       "name": "every",
-      "file_path": "chats/transcript_14d1131a.jsonl",
+      "file_path": "documents/ASQ_Sampling_Methods_Quick_Table.docx",
       "description": "Shared domain topic 'every' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "every"
@@ -27026,7 +27026,7 @@
       "id": "topic:rejected",
       "type": "topic_entity",
       "name": "rejected",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "file_path": "chats/transcript_14d1131a.jsonl",
       "description": "Shared domain topic 'rejected' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "rejected"
@@ -27287,36 +27287,6 @@
       }
     },
     {
-      "id": "topic:hips",
-      "type": "topic_entity",
-      "name": "hips",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'hips' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "hips"
-      }
-    },
-    {
-      "id": "topic:outer",
-      "type": "topic_entity",
-      "name": "outer",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'outer' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "outer"
-      }
-    },
-    {
-      "id": "topic:today",
-      "type": "topic_entity",
-      "name": "today",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "today"
-      }
-    },
-    {
       "id": "topic:gdit",
       "type": "topic_entity",
       "name": "gdit",
@@ -27324,16 +27294,6 @@
       "description": "Shared domain topic 'gdit' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "gdit"
-      }
-    },
-    {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
       }
     },
     {
@@ -27347,13 +27307,33 @@
       }
     },
     {
-      "id": "topic:easy",
+      "id": "topic:right",
       "type": "topic_entity",
-      "name": "easy",
+      "name": "right",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'easy' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "easy"
+        "keyword": "right"
+      }
+    },
+    {
+      "id": "topic:redacted_email",
+      "type": "topic_entity",
+      "name": "redacted_email",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'redacted_email' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "redacted_email"
+      }
+    },
+    {
+      "id": "topic:today",
+      "type": "topic_entity",
+      "name": "today",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "today"
       }
     },
     {
@@ -27361,172 +27341,22 @@
       "type": "chat_session",
       "name": "Chat Session 14d1131a",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Chat Session 14d1131a (92 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
+      "description": "Chat Session 14d1131a (96 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
       "metadata": {
         "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
         "short_id": "14d1131a",
-        "turn_count": 92,
+        "turn_count": 96,
         "first_question": "hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
         "source": "antigravity_transcript",
         "topics": [
-          "hips",
-          "outer",
-          "today",
           "gdit",
-          "right",
           "digital",
           "western",
-          "easy"
-        ]
-      }
-    },
-    {
-      "id": "topic:atleast",
-      "type": "topic_entity",
-      "name": "atleast",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'atleast' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "atleast"
-      }
-    },
-    {
-      "id": "topic:bent",
-      "type": "topic_entity",
-      "name": "bent",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'bent' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "bent"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S265",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S265 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S265] i did vishnu pose, pulsing every leg with bent and straight about 100 times atleast each leg in today yoga - will that cause pain?",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 265,
-        "role": "user",
-        "created_at": "2026-12-08T18:12:36Z",
-        "content_excerpt": "i did vishnu pose, pulsing every leg with bent and straight about 100 times atleast each leg in today yoga - will that cause pain?",
-        "topics": [
-          "atleast",
-          "bent",
-          "cause",
-          "every"
-        ]
-      }
-    },
-    {
-      "id": "topic:feel",
-      "type": "topic_entity",
-      "name": "feel",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'feel' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "feel"
-      }
-    },
-    {
-      "id": "topic:normal",
-      "type": "topic_entity",
-      "name": "normal",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'normal' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "normal"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S266",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S266 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S266] WHOA \u2014 100+ bent AND straight pulses per side in **Anantasana (Vishnu's Couch Pose)** is a serious outer-hip workout, Cathy!! \ud83d\udcaa Here's what to expect: - **Normal soreness (totally fine):** Don't be surprised if your **ou",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 266,
-        "role": "assistant",
-        "created_at": "2026-12-08T18:12:37Z",
-        "content_excerpt": "WHOA \u2014 100+ bent AND straight pulses per side in **Anantasana (Vishnu's Couch Pose)** is a serious outer-hip workout, Cathy!! \ud83d\udcaa\n\nHere's what to expect:\n- **Normal soreness (totally fine):** Don't be surprised if your **outer hips / side glutes** (and maybe inner thighs) feel achy or heavy tonight or tomorrow (24\u201348 hours later). That's normal muscle soreness from high-rep pulsing \u2014 it just means your hip stabilizers worked hard!\n- **Not normal (ease off):** Sharp, pinching, or shooting pain right inside the **hip joint crease**, **lower back**, or **outer knee**. If you feel anything sharp like that (instead of a dull muscle ache), rest it and check with a doctor/PT if it doesn't settle.\n\n**Quick ways to keep tomorrow comfortable:**\n1. **Stand up and walk for 2 minutes** every hour or two ",
-        "topics": [
-          "hips",
-          "feel",
-          "outer",
-          "normal"
-        ]
-      }
-    },
-    {
-      "id": "topic:hurting",
-      "type": "topic_entity",
-      "name": "hurting",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'hurting' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "hurting"
-      }
-    },
-    {
-      "id": "topic:yeah",
-      "type": "topic_entity",
-      "name": "yeah",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'yeah' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "yeah"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S267",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S267 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S267] yeah it is the outer hips that are hurting",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 267,
-        "role": "user",
-        "created_at": "2026-12-08T18:13:30Z",
-        "content_excerpt": "yeah it is the outer hips that are hurting",
-        "topics": [
-          "hips",
-          "hurting",
-          "outer",
-          "yeah"
-        ]
-      }
-    },
-    {
-      "id": "topic:tonight",
-      "type": "topic_entity",
-      "name": "tonight",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'tonight' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "tonight"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S268",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S268 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S268] Yep \u2014 that's classic **outer hip (gluteus medius)** fatigue from 200+ pulses per side! That's the exact muscle that lifts your leg sideways in Vishnu pose, so feeling a deep ache right there makes total sense. **Easy way",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 268,
-        "role": "assistant",
-        "created_at": "2026-12-08T18:13:30Z",
-        "content_excerpt": "Yep \u2014 that's classic **outer hip (gluteus medius)** fatigue from 200+ pulses per side! That's the exact muscle that lifts your leg sideways in Vishnu pose, so feeling a deep ache right there makes total sense.\n\n**Easy ways to soothe it today & tonight:**\n- **Don't sit cross-legged** at your desk today (crossing your legs pulls tight on the outer hips and makes them grumpier).\n- **Warmth helps fast:** A **heating pad** or warm shower on your outer hips tonight relaxes that muscle right away.\n- **Pillow between your knees** if you sleep on your side tonight \u2014 it takes all the pressure off your outer hips!\n- **Gentle seated Figure-4** (just 20\u201330 seconds, soft stretch \u2014 don't force it) + short 2-minute walks between emails.\n\nIt should start easing up in **24\u201348 hours** (and if it ever turns s",
-        "topics": [
-          "hips",
-          "outer",
-          "tonight",
-          "easy"
+          "right",
+          "cathy",
+          "redacted_email",
+          "time",
+          "today"
         ]
       }
     },
@@ -27598,6 +27428,16 @@
       "description": "Shared domain topic 'days' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "days"
+      }
+    },
+    {
+      "id": "topic:easy",
+      "type": "topic_entity",
+      "name": "easy",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'easy' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "easy"
       }
     },
     {
@@ -27697,16 +27537,6 @@
           "back",
           "bounce"
         ]
-      }
-    },
-    {
-      "id": "topic:redacted_email",
-      "type": "topic_entity",
-      "name": "redacted_email",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'redacted_email' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "redacted_email"
       }
     },
     {
@@ -27866,6 +27696,216 @@
           "matches",
           "opportunity",
           "administrator"
+        ]
+      }
+    },
+    {
+      "id": "topic:shared_session_state",
+      "type": "topic_entity",
+      "name": "shared_session_state",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'shared_session_state' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shared_session_state"
+      }
+    },
+    {
+      "id": "topic:updated",
+      "type": "topic_entity",
+      "name": "updated",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'updated' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "updated"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S290",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S290 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S290] Logged, committed, and synced, Cathy: - **Status Updated:** **GDIT** \u2014 *Contracts Administrator Principal* (`#82`, `Req RQ232232`) -> **Rejected (`2026-12-08`)** in [SHARED_SESSION_STATE.md](file:///home/krithika/workspa",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 290,
+        "role": "assistant",
+        "created_at": "2026-12-08T18:28:34Z",
+        "content_excerpt": "Logged, committed, and synced, Cathy:\n- **Status Updated:** **GDIT** \u2014 *Contracts Administrator Principal* (`#82`, `Req RQ232232`) -> **Rejected (`2026-12-08`)** in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md).\n- **Updated Totals:** **`233` Unique Tracked = `181` Active (`77.7%`), `52` Closed/Rejected**.\n- **GitHub & KG Sync:** Commit **`49cb426`** pushed to `origin/main` | **`2,168` nodes / `7,596` edges** in `knowledge_graph.db` & **`2,168` vectors** in `kg_vectors_asq_bb_exam`.\n\nKeep pasting any more emails, or say **\"next\"** whenever you're ready to fire **Job #1**!",
+        "topics": [
+          "rejected",
+          "shared_session_state",
+          "updated",
+          "active"
+        ]
+      }
+    },
+    {
+      "id": "topic:believe",
+      "type": "topic_entity",
+      "name": "believe",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'believe' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "believe"
+      }
+    },
+    {
+      "id": "topic:calls",
+      "type": "topic_entity",
+      "name": "calls",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'calls' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "calls"
+      }
+    },
+    {
+      "id": "topic:cals",
+      "type": "topic_entity",
+      "name": "cals",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'cals' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cals"
+      }
+    },
+    {
+      "id": "topic:cant",
+      "type": "topic_entity",
+      "name": "cant",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'cant' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cant"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S291",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S291 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S291] i cant believe i can even say hi to you, so terrible cals after calls",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 291,
+        "role": "user",
+        "created_at": "2026-12-08T19:44:26Z",
+        "content_excerpt": "i cant believe i can even say hi to you, so terrible cals after calls",
+        "topics": [
+          "believe",
+          "calls",
+          "cals",
+          "cant"
+        ]
+      }
+    },
+    {
+      "id": "topic:morning",
+      "type": "topic_entity",
+      "name": "morning",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'morning' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "morning"
+      }
+    },
+    {
+      "id": "topic:acidy",
+      "type": "topic_entity",
+      "name": "acidy",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'acidy' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "acidy"
+      }
+    },
+    {
+      "id": "topic:almost",
+      "type": "topic_entity",
+      "name": "almost",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'almost' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "almost"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S292",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S292 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S292] Ugh, back-to-back calls all morning is the WORST \u2014 glad you got a quick breather to say hi!! Since it's almost noon (and after yoga + 5 miles this morning!), **grab a gentle bite of lunch and some water** right now so yo",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 292,
+        "role": "assistant",
+        "created_at": "2026-12-08T19:44:26Z",
+        "content_excerpt": "Ugh, back-to-back calls all morning is the WORST \u2014 glad you got a quick breather to say hi!!\n\nSince it's almost noon (and after yoga + 5 miles this morning!), **grab a gentle bite of lunch and some water** right now so your stomach doesn't get acidy and your outer hips get some fuel to recover.\n\nNo rush on jobs or ASQ at all \u2014 I'll be right here whenever the call storm clears! \ud83d\udc9b\u2615",
+        "topics": [
+          "morning",
+          "right",
+          "acidy",
+          "almost"
+        ]
+      }
+    },
+    {
+      "id": "topic:career",
+      "type": "topic_entity",
+      "name": "career",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'career' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "career"
+      }
+    },
+    {
+      "id": "topic:grumman",
+      "type": "topic_entity",
+      "name": "grumman",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'grumman' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "grumman"
+      }
+    },
+    {
+      "id": "topic:northrop",
+      "type": "topic_entity",
+      "name": "northrop",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'northrop' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "northrop"
+      }
+    },
+    {
+      "id": "topic:planner",
+      "type": "topic_entity",
+      "name": "planner",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'planner' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "planner"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S293",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S293 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S293] Status Update - R10252306 Principal Production Planner and Scheduler [REDACTED_EMAIL] You Dear Cathy, Thank you for your interest in a career with Northrop Grumman. Unfortunately, the business needs have changed, and we ",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 293,
+        "role": "user",
+        "created_at": "2026-12-08T19:44:38Z",
+        "content_excerpt": "Status Update - R10252306 Principal Production Planner and Scheduler\n[REDACTED_EMAIL]\nYou\n\nDear Cathy,\n\nThank you for your interest in a career with Northrop Grumman. Unfortunately, the business needs have changed, and we are no longer considering candidates for the position of Principal Production Planner and Scheduler.\n\nNew positions are posted daily on our careers website. We encourage you to apply for relevant openings that align with your experience and career goals.\n\nWe recognize the effort it takes to explore new possibilities and appreciate the time you invested in applying to this position.\n\nKind Regards,\n\nNorthrop Grumman Talent Acquisition Team",
+        "topics": [
+          "career",
+          "grumman",
+          "northrop",
+          "planner"
         ]
       }
     },
@@ -28389,16 +28429,6 @@
       }
     },
     {
-      "id": "topic:acidy",
-      "type": "topic_entity",
-      "name": "acidy",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'acidy' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "acidy"
-      }
-    },
-    {
       "id": "chat_turn:b6556366:S9668",
       "type": "chat_turn",
       "name": "Chat b6556366 Turn S9668 (assistant)",
@@ -28426,16 +28456,6 @@
       "description": "Shared domain topic 'finished' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "finished"
-      }
-    },
-    {
-      "id": "topic:morning",
-      "type": "topic_entity",
-      "name": "morning",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'morning' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "morning"
       }
     },
     {
@@ -28692,6 +28712,16 @@
       "description": "Shared domain topic 'title' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "title"
+      }
+    },
+    {
+      "id": "topic:yeah",
+      "type": "topic_entity",
+      "name": "yeah",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'yeah' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "yeah"
       }
     },
     {
@@ -85095,7 +85125,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 124
+        "count": 125
       }
     },
     {
@@ -85404,42 +85434,10 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:hips",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 12
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:outer",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 12
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:today",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
       "target": "topic:gdit",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 9
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 9
+        "count": 10
       }
     },
     {
@@ -85460,163 +85458,43 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:easy",
+      "target": "topic:right",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "topic:cathy",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 6
       }
     },
     {
-      "source": "chat_turn:14d1131a:S265",
-      "target": "topic:atleast",
+      "source": "chat_session:14d1131a",
+      "target": "topic:redacted_email",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S265",
-      "target": "topic:bent",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S265",
-      "target": "topic:cause",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S265",
-      "target": "topic:every",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
+        "count": 6
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S265",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S266",
-      "target": "topic:hips",
+      "target": "topic:time",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S266",
-      "target": "topic:feel",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S266",
-      "target": "topic:outer",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S266",
-      "target": "topic:normal",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
+        "count": 6
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S266",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S267",
-      "target": "topic:hips",
+      "target": "topic:today",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 1
+        "count": 6
       }
-    },
-    {
-      "source": "chat_turn:14d1131a:S267",
-      "target": "topic:hurting",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S267",
-      "target": "topic:outer",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S267",
-      "target": "topic:yeah",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S267",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S268",
-      "target": "topic:hips",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S268",
-      "target": "topic:outer",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S268",
-      "target": "topic:tonight",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S268",
-      "target": "topic:easy",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S268",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
     },
     {
       "source": "chat_turn:14d1131a:S269",
@@ -85911,6 +85789,158 @@
     {
       "source": "chat_session:14d1131a",
       "target": "chat_turn:14d1131a:S283",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S290",
+      "target": "topic:rejected",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S290",
+      "target": "topic:shared_session_state",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S290",
+      "target": "topic:updated",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S290",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S290",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S291",
+      "target": "topic:believe",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S291",
+      "target": "topic:calls",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S291",
+      "target": "topic:cals",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S291",
+      "target": "topic:cant",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S291",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S292",
+      "target": "topic:morning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S292",
+      "target": "topic:right",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S292",
+      "target": "topic:acidy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S292",
+      "target": "topic:almost",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S292",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S293",
+      "target": "topic:career",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S293",
+      "target": "topic:grumman",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S293",
+      "target": "topic:northrop",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S293",
+      "target": "topic:planner",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S293",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -88178,7 +88208,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "b239e33e493f6fbd51100a93d4d92b8d95100f29d0e1a9651abde38fbc1a2e17",
+    "chats/SHARED_SESSION_STATE.md": "d929a2461247a6a4cb674f47f92efd4408640a7e297f749d74bfde02020fb489",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -88196,6 +88226,6 @@
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
     "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx": "a5c6b21307525e26ae89cb985cbfcdc9adb0fe311f9b54d91794113846213d4e",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "8c4cfe9b092bde53dbd638243629ae9d3f4dc0cac8b3547a1cdcbd62b8a2c87f"
+    "repo.md": "93c14b17314ecd43060838835e913076df0e4dcfdab157bb311ab451240ef6b5"
   }
 }
