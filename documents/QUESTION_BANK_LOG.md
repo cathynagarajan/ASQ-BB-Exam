@@ -1280,3 +1280,9 @@
   - `Q1585`: Strongest correlation -> **`C. r = -0.89`** (ignore the +/- sign; `0.89` beats `0.72`!), picked `A (+0.72)`.
   - `Q1586`: `r = 0.80` -> `R-squared` = `0.80 x 0.80 = 0.64` = **`D. 64%`**, picked `A (80%)`.
   - `Q1590`: Individual **scratches** across fixed 100 glass panels (multiple flaws per panel) -> **`D. c-chart`** (Red-Pen Circles!), picked `B (np-chart)`.
+
+## Round 136 — Tuesday Weak-Topic Warm-Up: All-5 `SD` Scenarios, `CI`, `r / R-squared`, & `c-chart` (`Q1591–Q1600` — 2026-12-08 | HONEST SOLO: `8 / 10 = 80.0%`!! [**`5/5` PERFECT ON ALL 5 SCARY `SD` QUESTIONS** + `2/2` FIXED `r=-0.92` & `R-squared=49%`! `Q1,600` MILESTONE!!] | LIFETIME TOTAL: `1,906 / 2,350 = 81.1%`!!)
+- **Nailed Solo (`8/10` ✅):** `Q1591` (**Larger SD -> Larger `n` — FIXED!**), `Q1592` (**Smaller SD -> Narrower CI!**), `Q1593` (**Larger SD -> Lower `Cp/Cpk`!**), `Q1594` (**Larger SD -> Wider Control Limits!**), `Q1595` (**Smaller SD -> Higher Power! `5/5` SD PERFECT!**), `Q1597` (`90% -> 99% -> Wider CI`), `Q1598` (**`r = -0.92` strongest — FIXED!**), `Q1599` (**`R-squared = 0.70 x 0.70 = 49%` — FIXED!**).
+- **Missed (`2/10` ❌ — Keep in `Round 137`!):**
+  - `Q1596`: Cut margin of error in half -> multiply `n` by **`A. 4`** (`2 x 2 = 4`), picked `B (2)`.
+  - `Q1600`: Total paint bubbles/drips/scratches across fixed 50 doors (several blemishes per door) -> **`C. c-chart`** (Red-Pen Circles!), picked `A (np-chart)`.
