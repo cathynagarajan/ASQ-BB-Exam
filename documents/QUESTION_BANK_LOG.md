@@ -1262,3 +1262,9 @@
     2. `Q73` (`VIII.C` / Control): *PRIMARY purpose of a Control Plan* -> **`B. Sustain the gains`** (picked `A. Analyze root causes`).
     3. `Q75` (`V.C.2` / MSA — Recurring): *Accurate across the entire operating range* -> **`C. Linearity`** (picked `B. Stability` = over TIME).
     4. `Q79` (`VII.A` / DOE): *Fractional Factorial (16 runs) vs. Full Factorial (32 runs) tradeoff* -> **`A. Less information (aliasing/confounding) in exchange for fewer runs`** (picked `C. Better measurement precision`).
+
+## Round 133 — Unit 6 Analyze: `VI.B.2` Point Estimates & Confidence Intervals (`Q1561–Q1570` — 2026-12-07 | HONEST SOLO: `8 / 10 = 80.0%`!! [First try at `VI.B.2` + `2/2` FIXED on `Linearity` & `Fractional Factorial DOE`!!] | LIFETIME TOTAL: `1,883 / 2,320 = 81.2%`!!)
+- **Nailed Solo (`8/10` ✅):** `Q1561` (`Point estimate`), `Q1562` (`Bigger n -> Narrower CI`), `Q1563` (`95% -> 99% -> Wider CI`), `Q1564` (`Larger SD -> Wider CI`), `Q1565` (`CI -1.5 to +2.3 includes 0 -> Not significant`), `Q1568` (`16.0 +/- 0.4 -> 15.6 to 16.4`), `Q1569` (**`Linearity` across 10/50/200 lbs range — FIXED!**), `Q1570` (**`Fractional Factorial DOE` fewer runs / less info — FIXED!**).
+- **Missed (`2/10` ❌ — Added to `VI.B.2` Lock-In):**
+  - `Q1566`: 95% CI for difference `+4.1 to +7.8` (does NOT include 0!) -> **`A. Statistically significant difference`**, picked `B`.
+  - `Q1567`: 95% CI for **mean** pallet weight (`498 to 502 lbs`) estimates the **true population mean** (`C`), NOT 95% of individual pallets (`A` = that's a tolerance/prediction interval!).
