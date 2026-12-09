@@ -1369,3 +1369,5 @@
 ## Copilot Slow-Teaching Block (`C801–C880` — 2026-12-09 | 80 QUESTIONS ATTEMPTED, SCORE PENDING — Cathy reported `"struggling"`; finished with Copilot step-by-step Type I vs Type II re-teach [`Q71`/`Q72` Copilot numbering] and explained it correctly in her own words: *"H0 no improvement, H1 improvement, reality H0 false, fail to reject H0 = Type II"*) 
 - **Status:** Correct-count NOT yet audited (Cathy has not pasted Copilot's score/misses). Lifetime ATTEMPTED = `2,555` (`2,475` + `80`); lifetime CORRECT confirmed = `2,010` (Copilot's 80 pending audit — do NOT inflate).
 - **Weak spot to review:** `Type I` (reject a TRUE H0) vs `Type II` (fail to reject a FALSE H0). Spaced repetition: tomorrow 2 Qs, +3 days 2 new scenarios, +1 week mixed, +2 weeks surprise.
+
+## Round 145 — Wednesday Evening Type I vs Type II Review (`Q1676–Q1677` — 2026-12-09 | HONEST SOLO: `2 / 2 = 100.0%` PERFECT!! [Type I: reject a TRUE H0 -> `Q1676` new supplier "no real difference" -> B; Type II: fail to reject a FALSE H0 -> `Q1677` training "truly improves" -> C] | LIFETIME: `2,557` attempted / `2,012` confirmed correct [`80` Copilot Qs pending audit])
