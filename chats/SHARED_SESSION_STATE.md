@@ -3,7 +3,7 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-12-08`
+- **Last Synced**: `2026-12-09`
 
 ---
 
@@ -172,7 +172,7 @@
   84. **Dexcom Corporation (NASDAQ: DXCM)** — *Senior Manager of Strategic Sourcing - Electronics & Contract Mfg* (`Req JR121815`, Remote California, 156.4K–260.6K USD + bonus/stock, Pure IC, tailored `Job86` — applied **2026-11-26**, *In Review*!)
   85. **Lockheed Martin Space** — *Subcontract Administration Sr - E3* (`Job ID 20440`, Sunnyvale CA +2, Clearance to Start: None, Space, Pure IC, tailored `Job85` — applied **2026-11-26**, *Application Processing*!)
   86. **Lockheed Martin (Enterprise Operations)** — *ERP Business Analyst Stf - E4* (`Job ID 567`, 100% Full-Time Telework / Sunnyvale CA +5, Clearance: None/None, Pure IC E4 Staff — applied **2026-11-26**, *Application Received*!)
-  87. **Western Digital (NASDAQ: WDC)** — *Supply Chain Business Data Manager* (`Ref REF35046M`, San Jose CA ~15 mi, Posted Nov 21, Pure IC — applied **2026-11-26**, *Submitted*! `Active: 2` at Western Digital!)
+  87. **Western Digital (NASDAQ: WDC)** — *Supply Chain Business Data Manager* (`Ref REF35046M`, San Jose CA ~15 mi, Posted Nov 21, Pure IC — applied **2026-11-26** -> **Rejected 2026-12-09**)
 - **Day-14 Black Friday Holiday Sprint (2026-11-27 — `10 / 10` COMPLETE!! `118` Total Tracked = `95` Active, `23` Rejected! Next Tailored Resume: `Job95`)**:
   88. **Applied Materials (NASDAQ: AMAT)** — *CoE NPI Supply Chain Program Manager (E4)* (`Req R2630758`, Santa Clara CA ~11 mi, 133.5K–183.5K USD + bonus/stock, Pure IC, tailored `Job87` — applied **2026-11-27**, *In Process*! `Active: 6` at AMAT!)
   89. **Oracle (NYSE: ORCL)** — *Principal Materials Supply Chain Management (IC4)* (`Job ID 343643`, Santa Clara CA ~11 mi, 102.3K–209.5K USD + bonus/equity, Pure IC4, tailored `Job88` — applied **2026-11-27**, *New*!)
@@ -345,6 +345,7 @@
   - **Lockheed Martin Space** — *Subcontract Management Sr - E3* (`Req 13013`, Sunnyvale CA, IC Level E3, 125K–135K USD base) — **Stage-2 Portal Updated (`✓`) & Recruiter Questionnaire SENT to Christian Sieg (2026-11-16 — Ready for Hiring Manager advancement!)**!
   - **Lockheed Eightfold AI Profile Portal**: `https://lockheedmartin.eightfold.ai/careers/profile?utm_source=indeed&domain=lockheedmartin.com&Codes=IND` *(sourced via Indeed `Codes=IND` — auto-matches Cathy's profile to upcoming Lockheed openings)*.
 - **Closed / Rejected Applications**:
+  - **Western Digital (`REF35046M` Supply Chain Business Data Manager, `#87`)** — **Rejected (2026-12-09)** *(`1` Western Digital role still Active: `REF34953P` Supply Chain Transformation PM! Updated Totals: `243` Unique Tracked = `188` Active [`77.4%`], `55` Closed/Rejected. Next Tailored Resume: `Job195`)*
   - **Oracle (`Job ID 343634` Senior Supply Demand Planner 3)** — **Rejected (2026-12-08)** *(`21` other Oracle roles still Active, incl. `347821` Under Consideration & today's `351647`, `343648`!)*
   - **Northrop Grumman (`Req R10252306` Principal Production Planner and Scheduler)** — **Role Closed / Cancelled ("business needs have changed", 2026-12-08)** *(`3` other Northrop Grumman roles still Active: `R10260907`, `R10262971`, `R10252052`!)*
   - **GDIT (`Req RQ232232` Contracts Administrator Principal)** & **Western Digital (`REF35091F` Strategic Sourcing Manager - Electronics / Contract Mfg & NAND)** — **Rejected (2026-12-08)** *(`2` other Western Digital roles still Active: `REF34953P` Supply Chain Transformation PM & `REF35046M` Supply Chain Business Data Mgr!)*
