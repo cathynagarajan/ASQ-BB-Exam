@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-09T23:41:24.018862+00:00",
+    "generated_at": "2026-12-09T23:42:05.186855+00:00",
     "total_files_indexed": 244,
-    "total_nodes": 2311,
+    "total_nodes": 2308,
     "total_edges": 8086,
     "node_type_counts": {
       "chat_session": 9,
@@ -12,7 +12,7 @@
       "document_file": 188,
       "document_section": 1240,
       "html_template": 1,
-      "topic_entity": 757
+      "topic_entity": 754
     }
   },
   "last_change_check": {
@@ -27,15 +27,15 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 11,
-      "nodes_deleted": 6,
-      "edges_upserted": 28,
-      "edges_deleted": 13,
+      "nodes_upserted": 6,
+      "nodes_deleted": 7,
+      "edges_upserted": 19,
+      "edges_deleted": 12,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
       "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2311,
+      "total_nodes_in_db": 2308,
       "total_edges_in_db": 8086,
       "total_files_tracked": 245
     }
@@ -28972,8 +28972,8 @@
           "applied",
           "pure",
           "manager",
-          "tailored",
           "active",
+          "tailored",
           "rejected",
           "supply",
           "nasdaq"
@@ -29231,16 +29231,6 @@
       }
     },
     {
-      "id": "topic:please",
-      "type": "topic_entity",
-      "name": "please",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'please' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "please"
-      }
-    },
-    {
       "id": "topic:application",
       "type": "topic_entity",
       "name": "application",
@@ -29248,6 +29238,16 @@
       "description": "Shared domain topic 'application' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "application"
+      }
+    },
+    {
+      "id": "topic:coreweave",
+      "type": "topic_entity",
+      "name": "coreweave",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'coreweave' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "coreweave"
       }
     },
     {
@@ -29261,106 +29261,26 @@
       }
     },
     {
-      "id": "topic:search",
-      "type": "topic_entity",
-      "name": "search",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'search' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "search"
-      }
-    },
-    {
       "id": "chat_session:14d1131a",
       "type": "chat_session",
       "name": "Chat Session 14d1131a",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Chat Session 14d1131a (310 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
+      "description": "Chat Session 14d1131a (312 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
       "metadata": {
         "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
         "short_id": "14d1131a",
-        "turn_count": 310,
+        "turn_count": 312,
         "first_question": "hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
         "source": "antigravity_transcript",
         "topics": [
           "lockheed",
           "jobs",
-          "please",
           "application",
           "check",
+          "coreweave",
           "numbers",
-          "search",
-          "subcontract"
-        ]
-      }
-    },
-    {
-      "id": "topic:position",
-      "type": "topic_entity",
-      "name": "position",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'position' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "position"
-      }
-    },
-    {
-      "id": "topic:apply",
-      "type": "topic_entity",
-      "name": "apply",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "apply"
-      }
-    },
-    {
-      "id": "topic:email",
-      "type": "topic_entity",
-      "name": "email",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'email' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "email"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S819",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S819 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S819] Update from a KLA on your application KLA HR<[REDACTED_EMAIL]> You Cathy, Thank you for applying to our Spares Demand Planner position, 2638659. We have decided to move forward with other candidates whose experience more",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 819,
-        "role": "user",
-        "created_at": "2026-12-09T20:02:10Z",
-        "content_excerpt": "Update from a KLA on your application\nKLA HR<[REDACTED_EMAIL]>\nYou\nCathy,\n\nThank you for applying to our Spares Demand Planner position, 2638659. We have decided to move forward with other candidates whose experience more closely aligns with our requirements. Please note this communication is only specific to the single position referenced. This does not reflect any other position(s) for which you may have applied and are being considered.\n\nWe encourage you to apply to other positions that align with your background and interests. To do so, please visit our Career Site using the link provided below, log into your Workday home account, search for appropriate roles, and apply.\n\nhttps://kla.wd1.myworkdayjobs.com/Search\n\nThank you again for your interest in KLA.\n\nTalent Acquisition Team\n[KLA]\n",
-        "topics": [
-          "please",
-          "position",
-          "apply",
-          "email"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S822",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S822 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S822] Update from a KLA on your application KLA HR<[REDACTED_EMAIL]> You Cathy, Thank you for applying to our Spares Demand Planner position, 2638659. We have decided to move forward with other candidates whose experience more",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 822,
-        "role": "user",
-        "created_at": "2026-12-09T20:02:33Z",
-        "content_excerpt": "Update from a KLA on your application\nKLA HR<[REDACTED_EMAIL]>\nYou\nCathy,\n\nThank you for applying to our Spares Demand Planner position, 2638659. We have decided to move forward with other candidates whose experience more closely aligns with our requirements. Please note this communication is only specific to the single position referenced. This does not reflect any other position(s) for which you may have applied and are being considered.\n\nWe encourage you to apply to other positions that align with your background and interests. To do so, please visit our Career Site using the link provided below, log into your Workday home account, search for appropriate roles, and apply.\n\nhttps://kla.wd1.myworkdayjobs.com/Search\n\nThank you again for your interest in KLA.\n\nTalent Acquisition Team\n[KLA]\n",
-        "topics": [
-          "please",
-          "position",
-          "apply",
-          "email"
+          "subcontract",
+          "applications"
         ]
       }
     },
@@ -29648,16 +29568,6 @@
       }
     },
     {
-      "id": "topic:coreweave",
-      "type": "topic_entity",
-      "name": "coreweave",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'coreweave' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "coreweave"
-      }
-    },
-    {
       "id": "topic:careers",
       "type": "topic_entity",
       "name": "careers",
@@ -29684,6 +29594,66 @@
           "application",
           "careers",
           "time"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S858",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S858 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S858] I logged the CoreWeave rejection. **CoreWeave `4729467006`, *Senior Supply Chain Compliance Lead*** (job `#218`) is now marked **Rejected (Dec 9)**. Saved and pushed to GitHub (commit `69d86bd`). - **Still active at Core",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 858,
+        "role": "assistant",
+        "created_at": "2026-12-09T23:41:34Z",
+        "content_excerpt": "I logged the CoreWeave rejection. **CoreWeave `4729467006`, *Senior Supply Chain Compliance Lead*** (job `#218`) is now marked **Rejected (Dec 9)**. Saved and pushed to GitHub (commit `69d86bd`).\n\n- **Still active at CoreWeave:** 3 other applications (`4731381006`, `4732151006`, `4713581006`).\n- **Updated totals:** `247` jobs tracked: **`188` active** and `59` closed or rejected.\n\nThat one came back only a day after you applied, so it was almost certainly a quick automatic screen. It's not a reflection on your background.\n\nYou've had a lot of rejection emails today (Western Digital \u00d72, RTX, KLA, CoreWeave), and that stings. They also close out old applications, so they say nothing new about you. **188 are still open**, and 2 Lockheed jobs are in Stage 2.\n\nDo you want to switch to **ASQ Top",
+        "topics": [
+          "coreweave",
+          "active",
+          "applications",
+          "jobs"
+        ]
+      }
+    },
+    {
+      "id": "topic:l3harris",
+      "type": "topic_entity",
+      "name": "l3harris",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'l3harris' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "l3harris"
+      }
+    },
+    {
+      "id": "topic:technologies",
+      "type": "topic_entity",
+      "name": "technologies",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'technologies' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "technologies"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S859",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S859 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S859] Application Update - L3Harris Technologies L3Harris SuccessFactors<[REDACTED_EMAIL]> You Hello, Thank you for your recent application to L3Harris Technologies. At this time you are not being considered further for the fo",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 859,
+        "role": "user",
+        "created_at": "2026-12-09T23:41:41Z",
+        "content_excerpt": "Application Update - L3Harris Technologies\nL3Harris SuccessFactors<[REDACTED_EMAIL]>\nYou\nHello,\n\nThank you for your recent application to L3Harris Technologies. At this time you are not being considered further for the following role:\nLead, Subcontracts Manager - Enterprise Contracts (46253)\n\nDue to the large number of applications we receive, our hiring teams are not always able to provide individualized feedback or updates, however please do not be discouraged. Our careers site is frequently updated with new job postings \u2013 be sure to visit https://careers.l3harris.com regularly and apply to open roles which fit your skills and interests.\n\nThank you and best of luck in your career search,\nL3Harris Talent Acquisition Team",
+        "topics": [
+          "l3harris",
+          "application",
+          "careers",
+          "technologies"
         ]
       }
     },
@@ -90695,7 +90665,15 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 153
+        "count": 154
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 143
       }
     },
     {
@@ -90708,18 +90686,10 @@
     },
     {
       "source": "chat_session:SHAREDSE",
-      "target": "topic:active",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 141
-      }
-    },
-    {
-      "source": "chat_session:SHAREDSE",
       "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 111
+        "count": 114
       }
     },
     {
@@ -90727,7 +90697,7 @@
       "target": "topic:supply",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 99
+        "count": 100
       }
     },
     {
@@ -91001,7 +90971,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 153
+        "count": 154
       }
     },
     {
@@ -91023,7 +90993,7 @@
       "target": "topic:lockheed",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 18
+        "count": 19
       }
     },
     {
@@ -91031,15 +91001,7 @@
       "target": "topic:jobs",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:please",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
+        "count": 12
       }
     },
     {
@@ -91060,7 +91022,7 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:numbers",
+      "target": "topic:coreweave",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 8
@@ -91068,7 +91030,7 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:search",
+      "target": "topic:numbers",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 8
@@ -91083,80 +91045,12 @@
       }
     },
     {
-      "source": "chat_turn:14d1131a:S819",
-      "target": "topic:please",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S819",
-      "target": "topic:position",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S819",
-      "target": "topic:apply",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S819",
-      "target": "topic:email",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
       "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S819",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S822",
-      "target": "topic:please",
+      "target": "topic:applications",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 4
+        "count": 7
       }
-    },
-    {
-      "source": "chat_turn:14d1131a:S822",
-      "target": "topic:position",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S822",
-      "target": "topic:apply",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S822",
-      "target": "topic:email",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S822",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
     },
     {
       "source": "chat_turn:14d1131a:S835",
@@ -91479,6 +91373,82 @@
     {
       "source": "chat_session:14d1131a",
       "target": "chat_turn:14d1131a:S854",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S858",
+      "target": "topic:coreweave",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S858",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S858",
+      "target": "topic:applications",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S858",
+      "target": "topic:jobs",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S858",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S859",
+      "target": "topic:l3harris",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S859",
+      "target": "topic:application",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S859",
+      "target": "topic:careers",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S859",
+      "target": "topic:technologies",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S859",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -93754,7 +93724,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "e78836c789873dc8e36d52e21ab708e3f96e16f6b4bd96a999b1f574ec913e03",
+    "chats/SHARED_SESSION_STATE.md": "542588e78aef4f163d24017ce565da548c1bc41bb0315d8df3d410fa83dd1004",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -93776,6 +93746,6 @@
     "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx": "a5c6b21307525e26ae89cb985cbfcdc9adb0fe311f9b54d91794113846213d4e",
     "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx": "382793b7be5cb06baac9caaeeb4c0d3acd30b32794c8b1c9795ce43bc46aa71f",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "a5148849e991433a5feea4e89b963faed6ed795c6bfb87a38f5e345c50a4b43b"
+    "repo.md": "12e7569fe6ba1096b425619d94f9b502e816560523bcac83641046a049bb8323"
   }
 }
