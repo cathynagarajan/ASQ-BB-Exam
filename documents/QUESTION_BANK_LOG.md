@@ -1344,3 +1344,12 @@
 - **Only 2 Slips (`2/10` ❌ — Both Unit 7 DOE Preview, Added to Rotation):**
   - `C772` (`VII.A` DOE Screening, `Tab 8`): **10 factors** + **fewest practical runs** to find top 3 -> **`B. Plackett-Burman`**, picked `A. Central Composite` (`CCD` is only for 2–4 factors + curvature like `C776`!).
   - `C773` (`VII.A` DOE Resolution III, `Tab 8`): `I = ABC` (**3 letters -> `3 = 1 + 2`**) -> **`A. Main effects (1) are aliased with two-factor interactions (2)`**, picked `C. Two-factor interactions completely unaliased`.
+
+
+## Copilot Drill #14 — Tuesday M365 Copilot Premium Round 4 (`C781–C790` — 2026-12-08 | HONEST SOLO: `7 / 10 = 70.0%`!! [Caught Copilot miscounting 7 ✅'s as `8/10`! **FIXED `Plackett-Burman` 11-factor screening (`C781`), NAILED `I=ABCD` Resolution IV (`C782`), `Cp=1.80/Cpk=0.75` centering (`C784`), `CCD` curvature (`C785`), `Paired t` (`C786`), `Cp/Ppk` LT (`C788`), & `Sponsor business case` (`C790`)!** **`120` TUESDAY QUESTIONS: `99 / 120 = 82.5%`!!**] | LIFETIME TOTAL: `1,997 / 2,460 = 81.2%`!! [3 away from `2,000` Correct Answers!])
+- **ASQ 2022 BoK Audit:** **`10 / 10` Answer Keys Verified Accurate** *(Note: Copilot's grading table marked 3 ❌'s [`Q33, Q37, Q39`] = `7/10`, though its header text accidentally said `8/10`; logged true `7/10 = 70.0%` per Honest Solo Rule!)*.
+- **Nailed Solo (`7/10` ✅):** `C781` (**`Plackett-Burman` 11 factors limited resources — FIXED IMMEDIATELY!**), `C782` (`I = ABCD` -> 2-factor aliased with 2-factor), `C784` (`Cp=1.80, Cpk=0.75` -> investigate centering), `C785` (`3 factors + curvature + quadratic RSM` -> `Central Composite Design`), `C786` (`Paired t-test` same 30 lanes), `C788` (`Cp=1.60/Cpk=1.55` vs `Pp=0.85/Ppk=0.80` -> ST strong, LT worse), `C790` (`$500K -> $120K` savings -> reassess business case with sponsor).
+- **3 Misses (`3/10` ❌ — Built `VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx` & Added to Wednesday Warm-Up!):**
+  - `C783` (`Q33` — `VI.B.3` Levene's `p = 0.003 < 0.05`, `Tab 6`): `H0` of Levene's is *"Variances are equal"* -> `p = 0.003 < 0.05` rejects `H0` = **Unequal variances!** -> **`B. Welch's ANOVA`**, guessed `A. Standard one-way ANOVA`.
+  - `C787` (`Q37` — `VII.A` Resolution III Aliasing, `Tab 8`): `I = ABC` -> cover `A` with thumb -> **`A. A = BC`**, picked `C. AB = CD` (there is no `D` in `I = ABC`!).
+  - `C789` (`Q39` — `VI.A` Residual Plot, `Tab 6`): *"Increasing spread as fitted values increase"* (= funnel / megaphone described in words without saying megaphone!) -> **`C. Heteroscedasticity`**, guessed `A. Multicollinearity`.
