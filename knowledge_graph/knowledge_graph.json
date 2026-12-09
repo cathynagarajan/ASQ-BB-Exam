@@ -1,44 +1,43 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-09T02:35:43.202533+00:00",
-    "total_files_indexed": 240,
-    "total_nodes": 2253,
-    "total_edges": 7921,
+    "generated_at": "2026-12-09T02:36:51.127407+00:00",
+    "total_files_indexed": 241,
+    "total_nodes": 2273,
+    "total_edges": 7959,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 62,
       "document": 54,
-      "document_file": 184,
-      "document_section": 1213,
+      "document_file": 185,
+      "document_section": 1219,
       "html_template": 1,
-      "topic_entity": 730
+      "topic_entity": 743
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [],
-    "modified": [
-      "chats/SHARED_SESSION_STATE.md",
-      "documents/QUESTION_BANK_LOG.md"
+    "added": [
+      "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx"
     ],
+    "modified": [],
     "removed": [],
     "files_parsed": 1,
-    "files_cached_reused": 238,
+    "files_cached_reused": 239,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 14,
-      "nodes_deleted": 13,
-      "edges_upserted": 27,
-      "edges_deleted": 24,
-      "wiki_pages_upserted": 1,
+      "nodes_upserted": 22,
+      "nodes_deleted": 0,
+      "edges_upserted": 38,
+      "edges_deleted": 0,
+      "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 3,
+      "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2253,
-      "total_edges_in_db": 7921,
-      "total_files_tracked": 241
+      "total_nodes_in_db": 2273,
+      "total_edges_in_db": 7959,
+      "total_files_tracked": 242
     }
   },
   "nodes": [
@@ -3891,7 +3890,7 @@
       "id": "topic:clean",
       "type": "topic_entity",
       "name": "clean",
-      "file_path": "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
       "description": "Shared domain topic 'clean' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "clean"
@@ -24239,7 +24238,7 @@
       "id": "topic:blocks",
       "type": "topic_entity",
       "name": "blocks",
-      "file_path": "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
       "description": "Shared domain topic 'blocks' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "blocks"
@@ -27344,6 +27343,276 @@
       }
     },
     {
+      "id": "topic:interactions",
+      "type": "topic_entity",
+      "name": "interactions",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'interactions' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "interactions"
+      }
+    },
+    {
+      "id": "topic:main",
+      "type": "topic_entity",
+      "name": "main",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'main' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "main"
+      }
+    },
+    {
+      "id": "topic:effects",
+      "type": "topic_entity",
+      "name": "effects",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'effects' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "effects"
+      }
+    },
+    {
+      "id": "topic:factors",
+      "type": "topic_entity",
+      "name": "factors",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'factors' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "factors"
+      }
+    },
+    {
+      "id": "topic:aliasing",
+      "type": "topic_entity",
+      "name": "aliasing",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'aliasing' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "aliasing"
+      }
+    },
+    {
+      "id": "topic:factor",
+      "type": "topic_entity",
+      "name": "factor",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'factor' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "factor"
+      }
+    },
+    {
+      "id": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "type": "document_file",
+      "name": "VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Document VII_A_DOE_Quick_Preview_Cheat_Sheet.docx (6 section(s)): ASQ CSSBB Unit 7 Preview \u2014 DOE Resolution, Aliasing, & Design Picker (Tab 8) 100% Official 2022 ASQ Body of Knowledge | Plain-English Cheat Sheet (10.5-11 pt Calibri) 1. DOE Resolu",
+      "metadata": {
+        "format": "docx",
+        "section_count": 6,
+        "size_bytes": 2920,
+        "topics": [
+          "interactions",
+          "main",
+          "effects",
+          "factors",
+          "resolution",
+          "aliasing",
+          "clean",
+          "factor"
+        ]
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:1",
+      "type": "document_section",
+      "name": "VII_A_DOE_Quick_Preview_Cheat_Sheet.docx [Section 1]",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Section 1 of VII_A_DOE_Quick_Preview_Cheat_Sheet.docx: ASQ CSSBB Unit 7 Preview \u2014 DOE Resolution, Aliasing, & Design Picker (Tab 8) 100% Official 2022 ASQ Body of Knowledge | Plain-English Cheat Sheet (10.5-11 pt Calibri) 1. DOE Resolution & Aliasing \u2014 The \"Split the Number\"",
+      "metadata": {
+        "section_index": 1,
+        "section_type": "section",
+        "text_excerpt": "ASQ CSSBB Unit 7 Preview \u2014 DOE Resolution, Aliasing, & Design Picker (Tab 8)\n100% Official 2022 ASQ Body of Knowledge | Plain-English Cheat Sheet (10.5-11 pt Calibri)\n1. DOE Resolution & Aliasing \u2014 The \"Split the Number\" Trick\nDOE Resolution\nDefining Word\nSplit-the-Number Trick\nWhat Is Aliased (Tangled) vs. Clean?\nWhen to Use on ASQ Exam",
+        "char_count": 339
+      }
+    },
+    {
+      "id": "topic:trick",
+      "type": "topic_entity",
+      "name": "trick",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'trick' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "trick"
+      }
+    },
+    {
+      "id": "topic:aliased",
+      "type": "topic_entity",
+      "name": "aliased",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'aliased' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "aliased"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:2",
+      "type": "document_section",
+      "name": "VII_A_DOE_Quick_Preview_Cheat_Sheet.docx [Section 2]",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Section 2 of VII_A_DOE_Quick_Preview_Cheat_Sheet.docx: Resolution III 3 letters (I = ABC) 3 = 1 + 2 1-factor Main Effects are aliased with 2-factor Interactions (A = BC). Main effects are clean from each other. Fast early screening ONLY (e.g. Plackett-Burman) when interactio",
+      "metadata": {
+        "section_index": 2,
+        "section_type": "section",
+        "text_excerpt": "Resolution III\n3 letters (I = ABC)\n3 = 1 + 2\n1-factor Main Effects are aliased with 2-factor Interactions (A = BC). Main effects are clean from each other.\nFast early screening ONLY (e.g. Plackett-Burman) when interactions are assumed tiny.\nResolution IV\n4 letters (I = ABCD)\n4 = 2 + 2 (and 1 + 3)",
+        "char_count": 297
+      }
+    },
+    {
+      "id": "topic:letters",
+      "type": "topic_entity",
+      "name": "letters",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'letters' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "letters"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:3",
+      "type": "document_section",
+      "name": "VII_A_DOE_Quick_Preview_Cheat_Sheet.docx [Section 3]",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Section 3 of VII_A_DOE_Quick_Preview_Cheat_Sheet.docx: Main Effects are CLEAN of 2-factor interactions! Two-factor interactions are aliased with OTHER two-factor interactions (AB = CD). Safe to estimate Main Effects; cannot separate 2-way interactions without foldover. Resol",
+      "metadata": {
+        "section_index": 3,
+        "section_type": "section",
+        "text_excerpt": "Main Effects are CLEAN of 2-factor interactions! Two-factor interactions are aliased with OTHER two-factor interactions (AB = CD).\nSafe to estimate Main Effects; cannot separate 2-way interactions without foldover.\nResolution V\n5 letters (I = ABCDE)\n5 = 2 + 3\nBOTH Main Effects AND 2-factor interactions are 100% CLEAN of each other (2-ways only aliased with rare 3-ways).\nGold-standard fractional factorial: safe for Main Effects + 2-way Interactions!\n2. DOE Design Picker \u2014 Instant Trigger Words",
+        "char_count": 497
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:4",
+      "type": "document_section",
+      "name": "VII_A_DOE_Quick_Preview_Cheat_Sheet.docx [Section 4]",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Section 4 of VII_A_DOE_Quick_Preview_Cheat_Sheet.docx: DOE Design Type ASQ Trigger Words (Instant Giveaway!) Factors / Levels What It Measures & Limitation Plackett-Burman \"Screen MANY factors quickly\" (e.g. 8-15 factors), \"limited runs\", \"main effects only\" Many factors (2 ",
+      "metadata": {
+        "section_index": 4,
+        "section_type": "section",
+        "text_excerpt": "DOE Design Type\nASQ Trigger Words (Instant Giveaway!)\nFactors / Levels\nWhat It Measures & Limitation\nPlackett-Burman\n\"Screen MANY factors quickly\" (e.g. 8-15 factors), \"limited runs\", \"main effects only\"\nMany factors (2 levels: Low / High)\nResolution III screening ONLY. Cannot separate 2-way interactions or curvature.",
+        "char_count": 319
+      }
+    },
+    {
+      "id": "topic:levels",
+      "type": "topic_entity",
+      "name": "levels",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'levels' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "levels"
+      }
+    },
+    {
+      "id": "topic:many",
+      "type": "topic_entity",
+      "name": "many",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'many' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "many"
+      }
+    },
+    {
+      "id": "topic:cannot",
+      "type": "topic_entity",
+      "name": "cannot",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'cannot' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cannot"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:5",
+      "type": "document_section",
+      "name": "VII_A_DOE_Quick_Preview_Cheat_Sheet.docx [Section 5]",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Section 5 of VII_A_DOE_Quick_Preview_Cheat_Sheet.docx: 2-Level Fractional Factorial \"Subset / fraction of runs\" (e.g. 16 instead of 32), \"defining relation I = ABCD\" 4-7 factors (2 levels: Low / High) Fewer runs at the cost of aliasing (confounding). Straight lines only (no ",
+      "metadata": {
+        "section_index": 5,
+        "section_type": "section",
+        "text_excerpt": "2-Level Fractional Factorial\n\"Subset / fraction of runs\" (e.g. 16 instead of 32), \"defining relation I = ABCD\"\n4-7 factors (2 levels: Low / High)\nFewer runs at the cost of aliasing (confounding). Straight lines only (no curvature unless center points added).\n2-Level Full Factorial\n\"All combinations\", \"estimate ALL main effects and ALL interactions with zero aliasing\"\n2-4 factors (2 levels: Low / High)\nZero aliasing! Every main effect and interaction is clean, but runs grow fast (2x2x2...).",
+        "char_count": 494
+      }
+    },
+    {
+      "id": "topic:runs",
+      "type": "topic_entity",
+      "name": "runs",
+      "file_path": "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'runs' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "runs"
+      }
+    },
+    {
+      "id": "topic:factorial",
+      "type": "topic_entity",
+      "name": "factorial",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'factorial' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "factorial"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:6",
+      "type": "document_section",
+      "name": "VII_A_DOE_Quick_Preview_Cheat_Sheet.docx [Section 6]",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Section 6 of VII_A_DOE_Quick_Preview_Cheat_Sheet.docx: Central Composite Design (CCD / RSM) \"CURVATURE\" + \"OPTIMAL settings\" + \"Response Surface (RSM)\" + \"axial / star points\" 2-4 key factors (after screening) Models curved peaks/valleys (quadratic) to find exact optimal set",
+      "metadata": {
+        "section_index": 6,
+        "section_type": "section",
+        "text_excerpt": "Central Composite Design (CCD / RSM)\n\"CURVATURE\" + \"OPTIMAL settings\" + \"Response Surface (RSM)\" + \"axial / star points\"\n2-4 key factors (after screening)\nModels curved peaks/valleys (quadratic) to find exact optimal settings!\nLatin Square / Randomized Block\n\"1 primary factor + 2 nuisance/blocking sources\" (e.g. 4 cars & 4 wheel positions)\nEqual rows x columns x treatments\nBlocks out 2 known nuisance variables; assumes NO interactions with blocks.",
+        "char_count": 451
+      }
+    },
+    {
+      "id": "topic:nuisance",
+      "type": "topic_entity",
+      "name": "nuisance",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'nuisance' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "nuisance"
+      }
+    },
+    {
+      "id": "topic:optimal",
+      "type": "topic_entity",
+      "name": "optimal",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'optimal' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "optimal"
+      }
+    },
+    {
+      "id": "topic:settings",
+      "type": "topic_entity",
+      "name": "settings",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'settings' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "settings"
+      }
+    },
+    {
       "id": "topic:model",
       "type": "topic_entity",
       "name": "model",
@@ -27933,16 +28202,6 @@
         "section_type": "section",
         "text_excerpt": "Bias = vs. master standardLinearity = across ENTIRE OPERATING RANGEStability = over TIME\nBias = off by +2 lbs right now.Linearity = accurate at 10 lbs, 50 lbs, AND 200 lbs.Stability = stays accurate Monday through Friday.\nFractional vs. Full Factorial DOE(Tab 7 \u2014 Improve / DOE)\n32 runs cut down to 16 runs \u2014 what is the PRIMARY tradeoff?\nFewer runs = LESS INFORMATION (some effects get blended/aliased together).\nControl Plan Purpose(Tab 8 \u2014 Control)\nPRIMARY purpose of a Control Plan\nSustain the gains (keep the fixed process from drifting back to old habits).",
         "char_count": 562
-      }
-    },
-    {
-      "id": "topic:runs",
-      "type": "topic_entity",
-      "name": "runs",
-      "file_path": "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'runs' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "runs"
       }
     },
     {
@@ -28553,16 +28812,6 @@
       }
     },
     {
-      "id": "topic:interactions",
-      "type": "topic_entity",
-      "name": "interactions",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'interactions' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "interactions"
-      }
-    },
-    {
       "id": "chat_session:14d1131a",
       "type": "chat_session",
       "name": "Chat Session 14d1131a",
@@ -28907,26 +29156,6 @@
           "remind",
           "resolution"
         ]
-      }
-    },
-    {
-      "id": "topic:effects",
-      "type": "topic_entity",
-      "name": "effects",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'effects' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "effects"
-      }
-    },
-    {
-      "id": "topic:letters",
-      "type": "topic_entity",
-      "name": "letters",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'letters' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "letters"
       }
     },
     {
@@ -87619,6 +87848,298 @@
       }
     },
     {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:interactions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:main",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:effects",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:factors",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:resolution",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:aliasing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:clean",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:1",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:1",
+      "target": "topic:resolution",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:1",
+      "target": "topic:aliasing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:1",
+      "target": "topic:trick",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:1",
+      "target": "topic:aliased",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:2",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:2",
+      "target": "topic:effects",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:2",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:2",
+      "target": "topic:interactions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:2",
+      "target": "topic:letters",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:3",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:3",
+      "target": "topic:interactions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:3",
+      "target": "topic:effects",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:3",
+      "target": "topic:main",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:3",
+      "target": "topic:aliased",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:4",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:4",
+      "target": "topic:factors",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:4",
+      "target": "topic:levels",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:4",
+      "target": "topic:many",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:4",
+      "target": "topic:cannot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:5",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:5",
+      "target": "topic:aliasing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:5",
+      "target": "topic:runs",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:5",
+      "target": "topic:factorial",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:5",
+      "target": "topic:factors",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:6",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:6",
+      "target": "topic:blocks",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:6",
+      "target": "topic:nuisance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:6",
+      "target": "topic:optimal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx:6",
+      "target": "topic:settings",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
       "source": "doc_file:documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
       "target": "topic:model",
       "relation": "MENTIONS_TOPIC",
@@ -91791,9 +92312,10 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
+    "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx": "4b9223d49b82f91b7e2f24b1741b3905d2d66390eba3c4ffc72d0abdefc64bc7",
     "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx": "aba59668fd2175bba19235072c9f92192ace087b5fcf4fb3af344db919413aa3",
     "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx": "a5c6b21307525e26ae89cb985cbfcdc9adb0fe311f9b54d91794113846213d4e",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "a3662488d56a26cd3f371b0bc683611127eff803aca6636405501665281a193f"
+    "repo.md": "b111a8afe022c4ed15047a73f412e2a50cccc6ced37e4a5f8fd1e43a40edb944"
   }
 }

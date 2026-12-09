@@ -4,8 +4,8 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 - **Repository Root**: `/home/krithika/workspace/ASQ-BB-Exam`
 - **Top-Level Parent Folders Processed**: `4` (plus repository root `.` files)
-- **Total Indexed Files**: `240`
-- **Total Knowledge Graph Nodes**: `2253`
+- **Total Indexed Files**: `241`
+- **Total Knowledge Graph Nodes**: `2273`
 
 ---
 
@@ -15,7 +15,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
 | 1 | [`Resume_And_Jobs/`](Resume_And_Jobs) | `/home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/` | `216` | `1542` | — | Top-level repository folder `Resume_And_Jobs/` indexed by Knowledge Graph |
 | 2 | [`chats/`](chats) | `/home/krithika/workspace/ASQ-BB-Exam/chats/` | `1` | `222` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
-| 3 | [`documents/`](documents) | `/home/krithika/workspace/ASQ-BB-Exam/documents/` | `18` | `451` | — | Multi-modal documents, PDFs, Office files (`.docx`, `.pptx`, `.xlsx`), CSV/TSV datasets, OCR images, and audio recordings indexed into the Knowledge Graph |
+| 3 | [`documents/`](documents) | `/home/krithika/workspace/ASQ-BB-Exam/documents/` | `19` | `471` | — | Multi-modal documents, PDFs, Office files (`.docx`, `.pptx`, `.xlsx`), CSV/TSV datasets, OCR images, and audio recordings indexed into the Knowledge Graph |
 | 4 | [`server/`](server) | `/home/krithika/workspace/ASQ-BB-Exam/server/` | `1` | `34` | `utils/` | K3s control plane setup (`k3s-images.sh`, `k3s-server.sh`), Lima VM config, Kaniko builders, PostgreSQL/pgvector, pgAdmin, Registry, and Unifi manifests |
 
 ### Repository Root (`.` Top-Level Files)
@@ -32,7 +32,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 | :--- | :--- |
 | `Resume_And_Jobs/` | `document`: 45, `document_file`: 171, `document_section`: 1075, `topic_entity`: 251 |
 | `chats/` | `chat_session`: 9, `chat_turn`: 62, `topic_entity`: 151 |
-| `documents/` | `document`: 5, `document_file`: 12, `document_section`: 131, `html_template`: 1, `topic_entity`: 302 |
+| `documents/` | `document`: 5, `document_file`: 13, `document_section`: 137, `html_template`: 1, `topic_entity`: 315 |
 | `server/` | `document_file`: 1, `document_section`: 7, `topic_entity`: 26 |
 | `.` (Root Files) | `document`: 4 |
 
