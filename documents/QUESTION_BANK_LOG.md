@@ -1361,3 +1361,7 @@
 - **Only 2 Slips (`2/10` ❌ — Added to Wednesday Morning Warm-Up!):**
   - `C793` (`Q43` — `VI.A` Residual Spread, `Tab 6`): *"Residual spread increases as predicted values increase"* -> **`B. Heteroscedasticity`** (`VIF` = Multicollinearity [`Q47`]; `Spread increases` = Heteroscedasticity!), picked `A. Multicollinearity`.
   - `C794` (`Q44` — `VI.B.3` Both `p >= 0.05`, `Tab 6`): `Shapiro-Wilk p = 0.32` (`>= 0.05` = Normal!) AND `Levene p = 0.41` (`>= 0.05` = Equal variances!) -> **`C. Standard one-way ANOVA`**, guessed `B. Welch's ANOVA` (only use Welch's when Levene `p < 0.05`!).
+
+## Round 144 — Wednesday Topic #1 Only: Shapiro + Levene + ANOVA Easy Warm-Up (`Q1671–Q1675` — 2026-12-09 | HONEST SOLO: `5 / 5 = 100.0%` PERFECT!! [Airport Metal Detectors: `p >= 0.05` = quiet / `p < 0.05` = BEEP — ALL 5 EASY QS NAILED, FIRST TRY!] | LIFETIME TOTAL: `2,010 / 2,475 = 81.2%`!!)
+- **ALL 5 NAILED SOLO (`5/5` ✅):** `Q1671` (`Shapiro p = 0.40` -> looks normal), `Q1672` (`Levene p = 0.01` -> variances NOT equal), `Q1673` (`Shapiro 0.30` + `Levene 0.50` -> Standard One-Way ANOVA), `Q1674` (`Shapiro 0.30` + `Levene 0.02` -> Welch's ANOVA), `Q1675` (`Shapiro 0.01` skewed -> Kruskal-Wallis).
+- **Next (ONE-TOPIC RULE):** Topic #1 Medium round (`Q1676+`, 2-sentence scenarios, same topic ONLY) when Cathy says `"ready"`.
