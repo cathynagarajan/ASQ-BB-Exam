@@ -1286,3 +1286,10 @@
 - **Missed (`2/10` ❌ — Keep in `Round 137`!):**
   - `Q1596`: Cut margin of error in half -> multiply `n` by **`A. 4`** (`2 x 2 = 4`), picked `B (2)`.
   - `Q1600`: Total paint bubbles/drips/scratches across fixed 50 doors (several blemishes per door) -> **`C. c-chart`** (Red-Pen Circles!), picked `A (np-chart)`.
+
+## Round 137 — Unit 6 Analyze: `VI.A.2` Multiple Regression (`Adjusted R-sq`, `VIF`, `Extrapolation`) + `4x` & `np/c` Lock-In (`Q1601–Q1610` — 2026-12-08 | HONEST SOLO: `7 / 10 = 70.0%`!! [**`6/7` on brand-new Multiple Regression + `4x` Sample Size FIXED!!** Only misses: `Q1602` & swapped `np/c` pair!] | LIFETIME TOTAL: `1,913 / 2,360 = 81.1%`!!)
+- **Nailed Solo (`7/10` ✅):** `Q1601` (`Plain R-sq increases/stays flat`), `Q1603` (`Adjusted R-sq drops -> remove 4th X`), `Q1604` (`lbs + kg -> Multicollinearity`), `Q1605` (`VIF detects multicollinearity`), `Q1606` (`High VIF -> drop one redundant X`), `Q1607` (`650 F -> Extrapolation`), `Q1608` (**`Multiply n by 4` — FIXED!**).
+- **Missed (`3/10` ❌ — Added to `Round 138`!):**
+  - `Q1602`: Compare 2-predictor vs 6-predictor model fairly -> **`A. Adjusted R-squared`**, picked `B (Plain R-squared)`.
+  - `Q1609`: Fixed 100 loaves, count total loaves failed (Pass/Fail whole pieces) -> **`B. np-chart`** (`P` = whole **P**ieces), picked `A (c-chart)`.
+  - `Q1610`: Fixed 100 bags, count total smudges/tears/misalignments (several flaws per bag) -> **`C. c-chart`** (`C` = **C**ircles/**C**ount of flaws), picked `A (np-chart)`.
