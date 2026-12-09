@@ -1293,3 +1293,7 @@
   - `Q1602`: Compare 2-predictor vs 6-predictor model fairly -> **`A. Adjusted R-squared`**, picked `B (Plain R-squared)`.
   - `Q1609`: Fixed 100 loaves, count total loaves failed (Pass/Fail whole pieces) -> **`B. np-chart`** (`P` = whole **P**ieces), picked `A (c-chart)`.
   - `Q1610`: Fixed 100 bags, count total smudges/tears/misalignments (several flaws per bag) -> **`C. c-chart`** (`C` = **C**ircles/**C**ount of flaws), picked `A (np-chart)`.
+
+## Round 138 — Complete Correlation & Regression Master Check + `np` vs `c` Lock-In (`Q1611–Q1620` — 2026-12-08 | HONEST SOLO: `9 / 10 = 90.0%`!! [**`2/2` PERFECT ON `np` (Pieces) vs `c` (Circles) FIXED!!** + **`Adjusted R-squared` FIXED!!** + `Logistic Regression`, `Slope/Intercept 500`, `Drop p=0.54`, `High R-sq + Curved`, `VIF 18.5`, `Correlation != Causation` ALL NAILED!] | LIFETIME TOTAL: `1,922 / 2,370 = 81.1%`!!)
+- **Nailed Solo (`9/10` ✅):** `Q1611` (**`Adjusted R-squared` — FIXED!**), `Q1612` (`Logistic Regression`), `Q1613` (`100 + 2x200 = 500`), `Q1614` (`Remove C p=0.54`), `Q1615` (`High R-sq + U-shape violates linearity`), `Q1617` (`VIF 18.5 -> Multicollinearity`), `Q1618` (`Correlation != Causation`), `Q1619` (**`np-chart` 80 glass bottles Pass/Fail — FIXED!**), `Q1620` (**`c-chart` air bubbles/scratches/chips — FIXED! `2/2` PERFECT!**).
+- **Only Slip (`1/10` ❌):** `Q1616` (`Funnel / megaphone residual plot` -> **`A. Constant variance (unequal variance)`**, picked `B. Multicollinearity` — Multicollinearity is `VIF`, NOT residual shape!).
