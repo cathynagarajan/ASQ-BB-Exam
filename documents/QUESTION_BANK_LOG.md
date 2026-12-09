@@ -1371,3 +1371,11 @@
 - **Weak spot to review:** `Type I` (reject a TRUE H0) vs `Type II` (fail to reject a FALSE H0). Spaced repetition: tomorrow 2 Qs, +3 days 2 new scenarios, +1 week mixed, +2 weeks surprise.
 
 ## Round 145 — Wednesday Evening Type I vs Type II Review (`Q1676–Q1677` — 2026-12-09 | HONEST SOLO: `2 / 2 = 100.0%` PERFECT!! [Type I: reject a TRUE H0 -> `Q1676` new supplier "no real difference" -> B; Type II: fail to reject a FALSE H0 -> `Q1677` training "truly improves" -> C] | LIFETIME: `2,557` attempted / `2,012` confirmed correct [`80` Copilot Qs pending audit])
+
+## Round 146 — Wednesday Evening Type I / Type II / Alpha / Beta / Power Slow Set (`Q1678–Q1687` — 2026-12-09 | HONEST SOLO: `7 / 10 = 70.0%` [Cathy's list `c,b,a,b,c,d,b,a,d,d`; felt "failed" — reassured: 70% on a topic learned 3 hours ago; `Type I` & `Type II` definitions + `Power` NAILED] | LIFETIME: `2,567` attempted / `2,019` confirmed correct [`80` Copilot Qs pending audit])
+- **Nailed Solo (`7/10` ✅):** `Q1678` (hospital cleaning, no real difference but test says works -> Type I), `Q1679` (machine setting truly lowers defects, test misses it -> Type II), `Q1681` (reject true H0 = Type I), `Q1682` (fail to reject false H0 = Type II), `Q1684` (Beta = probability of Type II), `Q1685` (Power = catching a real change), `Q1687` (coating no improvement but test says detected -> Type I).
+- **Missed (`3/10` ❌ — Added to Type I/II spaced revision):**
+  - `Q1680` (new route truly NOT faster, test says "not enough evidence it's faster" -> **`D. Correct decision`**, picked `A. Type I` — Type I requires REJECTING a true H0; here the test did NOT reject).
+  - `Q1683` (probability of a Type I error -> **`C. Alpha`**, picked `D. p-value` — alpha is the false-alarm risk you set BEFORE the test; p-value is calculated from the data AFTER).
+  - `Q1686` (new bank process truly shortens approval time and test says it does -> **`C. Correct decision`**, picked `D. Alpha` — alpha is a probability, not a scenario outcome).
+- **Pattern:** Concept understood; misses = (1) forgetting a "no error / correct decision" outcome exists, (2) alpha vs p-value vocabulary.
