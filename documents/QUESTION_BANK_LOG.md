@@ -1318,3 +1318,6 @@
   - `Q1656`: COQ **Appraisal** -> **`C. Incoming receiving inspection & gage calibration`**, picked `D. Training` (= Prevention!).
   - `Q1659`: **6M categories** -> **`B. Fishbone / Cause-and-Effect Diagram`**, speed-clicked `A. Pareto`.
   - `Q1660`: Square yardage **VARIES** (`120, 185, 95 sq yds`) + flaws -> **`C. u-chart`** (`"VARIES"` kills `c-chart`!), picked `A. c-chart`.
+
+## Round 143 — Tuesday Zero-Regrets Redemption Sweep (`Q1661–Q1670` — 2026-12-08 | HONEST SOLO: `10 / 10 = 100.0%` PERFECT REDEMPTION SWEEP!! [EVERY SINGLE MISS FROM TODAY 100% WIPED OFF THE BOARD!! **`80`-Q TUESDAY BLOCK: `67 / 80 = 83.8%`!!**] | LIFETIME TOTAL: `1,965 / 2,420 = 81.2%`!!)
+- **ALL 10 NAILED SOLO (`10/10` ✅ — ZERO UNFINISHED BUSINESS!):** `Q1661` (**`COQ Appraisal` incoming testing & gage calibration — FIXED!**), `Q1662` (**`6M = Fishbone` — FIXED!**), `Q1663` (**`u-chart` varying sq ft + pinholes — FIXED!**), `Q1664` (**`c-chart` fixed 25 + scratches — FIXED!**), `Q1665` (**`np-chart` fixed 25 + whole bad chargers — FIXED! `3/3` `u/c/np` PERFECT!**), `Q1666` (**`4x` Sample Size — FIXED!**), `Q1667` (**`Adjusted R-squared` — FIXED!**), `Q1668` (**`Heteroscedasticity` megaphone — FIXED!**), `Q1669` (**`X-ray scanner = Detection D` — FIXED!**), `Q1670` (**`FTA AND 0.02x0.05 = 0.001` — FIXED!**).
