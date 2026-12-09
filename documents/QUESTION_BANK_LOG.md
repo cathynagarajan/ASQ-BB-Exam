@@ -1365,3 +1365,7 @@
 ## Round 144 — Wednesday Topic #1 Only: Shapiro + Levene + ANOVA Easy Warm-Up (`Q1671–Q1675` — 2026-12-09 | HONEST SOLO: `5 / 5 = 100.0%` PERFECT!! [Airport Metal Detectors: `p >= 0.05` = quiet / `p < 0.05` = BEEP — ALL 5 EASY QS NAILED, FIRST TRY!] | LIFETIME TOTAL: `2,010 / 2,475 = 81.2%`!!)
 - **ALL 5 NAILED SOLO (`5/5` ✅):** `Q1671` (`Shapiro p = 0.40` -> looks normal), `Q1672` (`Levene p = 0.01` -> variances NOT equal), `Q1673` (`Shapiro 0.30` + `Levene 0.50` -> Standard One-Way ANOVA), `Q1674` (`Shapiro 0.30` + `Levene 0.02` -> Welch's ANOVA), `Q1675` (`Shapiro 0.01` skewed -> Kruskal-Wallis).
 - **Next (ONE-TOPIC RULE):** Topic #1 Medium round (`Q1676+`, 2-sentence scenarios, same topic ONLY) when Cathy says `"ready"`.
+
+## Copilot Slow-Teaching Block (`C801–C880` — 2026-12-09 | 80 QUESTIONS ATTEMPTED, SCORE PENDING — Cathy reported `"struggling"`; finished with Copilot step-by-step Type I vs Type II re-teach [`Q71`/`Q72` Copilot numbering] and explained it correctly in her own words: *"H0 no improvement, H1 improvement, reality H0 false, fail to reject H0 = Type II"*) 
+- **Status:** Correct-count NOT yet audited (Cathy has not pasted Copilot's score/misses). Lifetime ATTEMPTED = `2,555` (`2,475` + `80`); lifetime CORRECT confirmed = `2,010` (Copilot's 80 pending audit — do NOT inflate).
+- **Weak spot to review:** `Type I` (reject a TRUE H0) vs `Type II` (fail to reject a FALSE H0). Spaced repetition: tomorrow 2 Qs, +3 days 2 new scenarios, +1 week mixed, +2 weeks surprise.
