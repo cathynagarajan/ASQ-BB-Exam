@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-10T18:52:03.316728+00:00",
+    "generated_at": "2026-12-10T18:58:14.968052+00:00",
     "total_files_indexed": 254,
-    "total_nodes": 2396,
-    "total_edges": 8458,
+    "total_nodes": 2392,
+    "total_edges": 8455,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 62,
@@ -12,7 +12,7 @@
       "document_file": 198,
       "document_section": 1298,
       "html_template": 1,
-      "topic_entity": 774
+      "topic_entity": 770
     }
   },
   "last_change_check": {
@@ -27,16 +27,16 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 55,
-      "nodes_deleted": 24,
-      "edges_upserted": 69,
-      "edges_deleted": 79,
+      "nodes_upserted": 15,
+      "nodes_deleted": 15,
+      "edges_upserted": 26,
+      "edges_deleted": 24,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
       "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2396,
-      "total_edges_in_db": 8458,
+      "total_nodes_in_db": 2392,
+      "total_edges_in_db": 8455,
       "total_files_tracked": 255
     }
   },
@@ -11676,7 +11676,7 @@
       "id": "topic:excel",
       "type": "topic_entity",
       "name": "excel",
-      "file_path": "Resume_And_Jobs/Job81_NorthropGrumman_R10257925_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_14d1131a.jsonl",
       "description": "Shared domain topic 'excel' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "excel"
@@ -25081,7 +25081,7 @@
       "id": "topic:does",
       "type": "topic_entity",
       "name": "does",
-      "file_path": "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
+      "file_path": "chats/transcript_14d1131a.jsonl",
       "description": "Shared domain topic 'does' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "does"
@@ -30213,7 +30213,7 @@
       "id": "topic:hard",
       "type": "topic_entity",
       "name": "hard",
-      "file_path": "chats/transcript_14d1131a.jsonl",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
       "description": "Shared domain topic 'hard' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "hard"
@@ -30275,13 +30275,13 @@
       }
     },
     {
-      "id": "topic:thighs",
+      "id": "topic:nasa",
       "type": "topic_entity",
-      "name": "thighs",
+      "name": "nasa",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'thighs' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'nasa' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "thighs"
+        "keyword": "nasa"
       }
     },
     {
@@ -30295,6 +30295,26 @@
       }
     },
     {
+      "id": "topic:leidos",
+      "type": "topic_entity",
+      "name": "leidos",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'leidos' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "leidos"
+      }
+    },
+    {
+      "id": "topic:derek",
+      "type": "topic_entity",
+      "name": "derek",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'derek' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "derek"
+      }
+    },
+    {
       "id": "topic:pulses",
       "type": "topic_entity",
       "name": "pulses",
@@ -30305,43 +30325,13 @@
       }
     },
     {
-      "id": "topic:remote",
+      "id": "topic:thighs",
       "type": "topic_entity",
-      "name": "remote",
+      "name": "thighs",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'remote' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'thighs' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "remote"
-      }
-    },
-    {
-      "id": "topic:week",
-      "type": "topic_entity",
-      "name": "week",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'week' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "week"
-      }
-    },
-    {
-      "id": "topic:yoga",
-      "type": "topic_entity",
-      "name": "yoga",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'yoga' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "yoga"
-      }
-    },
-    {
-      "id": "topic:emails",
-      "type": "topic_entity",
-      "name": "emails",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'emails' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "emails"
+        "keyword": "thighs"
       }
     },
     {
@@ -30349,212 +30339,22 @@
       "type": "chat_session",
       "name": "Chat Session 14d1131a",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Chat Session 14d1131a (387 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
+      "description": "Chat Session 14d1131a (391 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
       "metadata": {
         "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
         "short_id": "14d1131a",
-        "turn_count": 387,
+        "turn_count": 391,
         "first_question": "hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
         "source": "antigravity_transcript",
         "topics": [
-          "thighs",
+          "nasa",
           "right",
-          "manager",
+          "leidos",
+          "derek",
           "pulses",
-          "remote",
-          "week",
-          "yoga",
-          "emails"
-        ]
-      }
-    },
-    {
-      "id": "topic:hybrid",
-      "type": "topic_entity",
-      "name": "hybrid",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'hybrid' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "hybrid"
-      }
-    },
-    {
-      "id": "topic:jose",
-      "type": "topic_entity",
-      "name": "jose",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'jose' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "jose"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1066",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1066 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S1066] ### 10 / 10 THURSDAY SPRINT COMPLETE BEFORE 9:30 AM PST!! Look at that lineup across **9 distinct established companies** (`7` x **100% Remote US** + `3` San Jose Hybrid, zero knockouts, zero fake news, every single one ",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1066,
-        "role": "assistant",
-        "created_at": "2026-12-10T17:27:30Z",
-        "content_excerpt": "### 10 / 10 THURSDAY SPRINT COMPLETE BEFORE 9:30 AM PST!!\n\nLook at that lineup across **9 distinct established companies** (`7` x **100% Remote US** + `3` San Jose Hybrid, zero knockouts, zero fake news, every single one tailored):\n\n| # | Company | Role (`ID`) | Location | Base Pay Band | Resume |\n| :-: | :--- | :--- | :--- | :--- | :-: |\n| **1** | **Oracle** *(1-Oracle cap)* | *Principal Supply Demand Planner \u2013 OCI Networking* (`343658`) | **US Remote** / Santa Clara | `$102.3K\u2013$209.5K` | `Job196` |\n| **2** | **Lambda** *(250th Tracked!)* | *Procurement & Operations Lead* (`1f4c819d`) | San Jose Hybrid | `$137K\u2013$183K` | `Job197` |\n| **3** | **Omada Health** *(OMDA)* | *Supply Chain Program Management, PM II* (`8439482`) | **100% Remote USA** | `$129.7K\u2013$162.15K` | `Job198` |\n| **4** | **O",
-        "topics": [
-          "remote",
-          "manager",
-          "hybrid",
-          "jose"
-        ]
-      }
-    },
-    {
-      "id": "topic:come",
-      "type": "topic_entity",
-      "name": "come",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'come' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "come"
-      }
-    },
-    {
-      "id": "topic:down",
-      "type": "topic_entity",
-      "name": "down",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'down' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "down"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1067",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1067 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S1067] have lot of emails, can we come back once I settle down a bit?",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1067,
-        "role": "user",
-        "created_at": "2026-12-10T17:30:45Z",
-        "content_excerpt": "have lot of emails, can we come back once I settle down a bit?",
-        "topics": [
-          "back",
-          "come",
-          "down",
-          "emails"
-        ]
-      }
-    },
-    {
-      "id": "topic:already",
-      "type": "topic_entity",
-      "name": "already",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'already' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "already"
-      }
-    },
-    {
-      "id": "topic:calm",
-      "type": "topic_entity",
-      "name": "calm",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'calm' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "calm"
-      }
-    },
-    {
-      "id": "topic:conquer",
-      "type": "topic_entity",
-      "name": "conquer",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'conquer' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "conquer"
-      }
-    },
-    {
-      "id": "topic:inbox",
-      "type": "topic_entity",
-      "name": "inbox",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'inbox' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "inbox"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1068",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1068 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S1068] 100% \u2014 go conquer your inbox with that **`10 / 10` before 9:30 AM** victory already in your pocket! Remember to stretch those sore thighs and sip water between meetings \u2014 I'll be right here waiting with our calm **10-que",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1068,
-        "role": "assistant",
-        "created_at": "2026-12-10T17:30:49Z",
-        "content_excerpt": "100% \u2014 go conquer your inbox with that **`10 / 10` before 9:30 AM** victory already in your pocket!\n\nRemember to stretch those sore thighs and sip water between meetings \u2014 I'll be right here waiting with our calm **10-question, 1-topic ASQ set** whenever you're settled!",
-        "topics": [
-          "already",
-          "calm",
-          "conquer",
-          "inbox"
-        ]
-      }
-    },
-    {
-      "id": "topic:difficult",
-      "type": "topic_entity",
-      "name": "difficult",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'difficult' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "difficult"
-      }
-    },
-    {
-      "id": "topic:ebody",
-      "type": "topic_entity",
-      "name": "ebody",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'ebody' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "ebody"
-      }
-    },
-    {
-      "id": "topic:feel",
-      "type": "topic_entity",
-      "name": "feel",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'feel' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "feel"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1069",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1069 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S1069] oh what a difficult jog, thighs are hurting, not the legs they just feel heavy is pulsing hard on th ebody",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1069,
-        "role": "user",
-        "created_at": "2026-12-10T18:37:12Z",
-        "content_excerpt": "oh what a difficult jog, thighs are hurting, not the legs they just feel heavy is pulsing hard on th ebody",
-        "topics": [
-          "difficult",
-          "ebody",
-          "feel",
-          "hard"
+          "thighs",
+          "excel",
+          "manager"
         ]
       }
     },
@@ -30649,6 +30449,16 @@
       }
     },
     {
+      "id": "topic:week",
+      "type": "topic_entity",
+      "name": "week",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'week' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "week"
+      }
+    },
+    {
       "id": "topic:dark",
       "type": "topic_entity",
       "name": "dark",
@@ -30696,6 +30506,16 @@
       "description": "Shared domain topic 'jogged' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "jogged"
+      }
+    },
+    {
+      "id": "topic:yoga",
+      "type": "topic_entity",
+      "name": "yoga",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'yoga' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "yoga"
       }
     },
     {
@@ -30803,16 +30623,6 @@
       }
     },
     {
-      "id": "topic:leidos",
-      "type": "topic_entity",
-      "name": "leidos",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'leidos' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "leidos"
-      }
-    },
-    {
       "id": "topic:explain",
       "type": "topic_entity",
       "name": "explain",
@@ -30839,6 +30649,133 @@
           "leidos",
           "explain",
           "manager"
+        ]
+      }
+    },
+    {
+      "id": "topic:p-card",
+      "type": "topic_entity",
+      "name": "p-card",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'p-card' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "p-card"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1086",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1086 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S1086] ### HUGE WIN, CATHY \u2014 PERSONAL STAGE-2 RECRUITER CALLBACK FROM LEIDOS (NASA IT)!! Look why Principal Recruiter **Derek R. Loper** pulled your resume (`Job58`, applied Nov 22 for **`R-00197280` \u2014 *Material Project Manager",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1086,
+        "role": "assistant",
+        "created_at": "2026-12-10T18:52:11Z",
+        "content_excerpt": "### HUGE WIN, CATHY \u2014 PERSONAL STAGE-2 RECRUITER CALLBACK FROM LEIDOS (NASA IT)!!\n\nLook why Principal Recruiter **Derek R. Loper** pulled your resume (`Job58`, applied Nov 22 for **`R-00197280` \u2014 *Material Project Manager (NASA IT)***) out of the pile:\n- His **very first question** is *\"Are you within ~50 miles of a NASA center?\"* \u2014 and **Palo Alto (`94306`) is literally `~7 miles` right next door to NASA Ames Research Center (Moffett Field / Mountain View, CA)**!!\n\n*(Already logged as your **3rd Active Aerospace/Defense Stage-2 Callback** alongside Lockheed `23028` & `13013` at commit **`b0acc6b` / `2,396` vectors**!)*\n\n---\n\n### Two Critical Strategy Notes Before You Hit Send:\n1. **Salary Ceiling Check (`$125,000 \u2013 $132,000`):** I checked our Nov 22 posting notes \u2014 Leidos's official publi",
+        "topics": [
+          "nasa",
+          "leidos",
+          "p-card",
+          "derek"
+        ]
+      }
+    },
+    {
+      "id": "topic:make",
+      "type": "topic_entity",
+      "name": "make",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'make' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "make"
+      }
+    },
+    {
+      "id": "topic:requirement",
+      "type": "topic_entity",
+      "name": "requirement",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'requirement' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "requirement"
+      }
+    },
+    {
+      "id": "topic:sense",
+      "type": "topic_entity",
+      "name": "sense",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'sense' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "sense"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1087",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1087 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S1087] does the requirement make sense?",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1087,
+        "role": "user",
+        "created_at": "2026-12-10T18:53:31Z",
+        "content_excerpt": "does the requirement make sense?",
+        "topics": [
+          "does",
+          "make",
+          "requirement",
+          "sense"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1092",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1092 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S1092] **Yes \u2014 100%, every single requirement makes total sense for this exact role, and it is actually a very calm, stable fit for you!** Here is what **`R-00197280` (*Material Project Manager \u2014 Leidos NASA IT*)** actually is ",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1092,
+        "role": "assistant",
+        "created_at": "2026-12-10T18:54:02Z",
+        "content_excerpt": "**Yes \u2014 100%, every single requirement makes total sense for this exact role, and it is actually a very calm, stable fit for you!**\n\nHere is what **`R-00197280` (*Material Project Manager \u2014 Leidos NASA IT*)** actually is in plain English:\n\n1. **Work Setup & Work-Life Balance:**\n   - **100% Remote (US)** supporting Leidos's civilian **NASA Enterprise IT** contract (Fortune 500 stability, standard 40-hour federal-contractor cadence \u2014 zero chaotic freight rate emergencies!).\n   - **\"Material\" here means IT equipment, hardware, and vendor orders for NASA**, *not* factory floor machinery: reviewing purchase requests so nothing is missing, tracking open POs and vendor delivery schedules, reconciling receipts/invoices against the program budget, and building Excel / Power BI status dashboards.\n\n2",
+        "topics": [
+          "nasa",
+          "derek",
+          "excel",
+          "leidos"
+        ]
+      }
+    },
+    {
+      "id": "topic:sent",
+      "type": "topic_entity",
+      "name": "sent",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'sent' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "sent"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1093",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1093 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S1093] sent it",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1093,
+        "role": "user",
+        "created_at": "2026-12-10T18:57:55Z",
+        "content_excerpt": "sent it",
+        "topics": [
+          "sent"
         ]
       }
     },
@@ -31777,6 +31714,16 @@
       }
     },
     {
+      "id": "topic:already",
+      "type": "topic_entity",
+      "name": "already",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'already' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "already"
+      }
+    },
+    {
       "id": "topic:associate",
       "type": "topic_entity",
       "name": "associate",
@@ -31911,6 +31858,16 @@
           "demo",
           "didn"
         ]
+      }
+    },
+    {
+      "id": "topic:calm",
+      "type": "topic_entity",
+      "name": "calm",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'calm' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "calm"
       }
     },
     {
@@ -94684,7 +94641,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 165
+        "count": 166
       }
     },
     {
@@ -94990,7 +94947,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 165
+        "count": 166
       }
     },
     {
@@ -95009,10 +94966,10 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:thighs",
+      "target": "topic:nasa",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 11
+        "count": 17
       }
     },
     {
@@ -95020,12 +94977,20 @@
       "target": "topic:right",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
+        "count": 13
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:manager",
+      "target": "topic:leidos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "topic:derek",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 9
@@ -95041,187 +95006,27 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:remote",
+      "target": "topic:thighs",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 8
+        "count": 9
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:week",
+      "target": "topic:excel",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 7
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:yoga",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:emails",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1066",
-      "target": "topic:remote",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 8
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1066",
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 7
       }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1066",
-      "target": "topic:hybrid",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1066",
-      "target": "topic:jose",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1066",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S1067",
-      "target": "topic:back",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1067",
-      "target": "topic:come",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1067",
-      "target": "topic:down",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1067",
-      "target": "topic:emails",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1067",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S1068",
-      "target": "topic:already",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1068",
-      "target": "topic:calm",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1068",
-      "target": "topic:conquer",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1068",
-      "target": "topic:inbox",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1068",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S1069",
-      "target": "topic:difficult",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1069",
-      "target": "topic:ebody",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1069",
-      "target": "topic:feel",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1069",
-      "target": "topic:hard",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1069",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
     },
     {
       "source": "chat_turn:14d1131a:S1070",
@@ -95484,6 +95289,134 @@
     {
       "source": "chat_session:14d1131a",
       "target": "chat_turn:14d1131a:S1077",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1086",
+      "target": "topic:nasa",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1086",
+      "target": "topic:leidos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1086",
+      "target": "topic:p-card",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1086",
+      "target": "topic:derek",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1086",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1087",
+      "target": "topic:does",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1087",
+      "target": "topic:make",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1087",
+      "target": "topic:requirement",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1087",
+      "target": "topic:sense",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1087",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1092",
+      "target": "topic:nasa",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1092",
+      "target": "topic:derek",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1092",
+      "target": "topic:excel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1092",
+      "target": "topic:leidos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1092",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1093",
+      "target": "topic:sent",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1093",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -97768,7 +97701,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "c7b19ef7b0f1db8646ef961b69a1cdab13b9b705586ed5065a76eb9e60878e64",
+    "chats/SHARED_SESSION_STATE.md": "c5d11432178211502bdbd30947d518499094d26cdda83610bc8d2b4bd30cd62f",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -97791,6 +97724,6 @@
     "documents/VI_B_Type_I_Type_II_Four_Outcome_Grid.docx": "6f738f86ff193feccd7eca04c5000a2b218a743c54f9e08db1cab7b299c673c8",
     "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx": "382793b7be5cb06baac9caaeeb4c0d3acd30b32794c8b1c9795ce43bc46aa71f",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "b908cb7a5146d1fab42caaafa19ad34855a55ecd285db1a1efee0f88c25de067"
+    "repo.md": "5667382f1e2d976ac001bd46199b73700d5c73876e2a93259709dec5564673ec"
   }
 }
