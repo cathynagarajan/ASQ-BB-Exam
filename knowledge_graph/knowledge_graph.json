@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-10T18:58:14.968052+00:00",
+    "generated_at": "2026-12-10T19:40:12.528120+00:00",
     "total_files_indexed": 254,
-    "total_nodes": 2392,
-    "total_edges": 8455,
+    "total_nodes": 2389,
+    "total_edges": 8456,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 62,
@@ -12,7 +12,7 @@
       "document_file": 198,
       "document_section": 1298,
       "html_template": 1,
-      "topic_entity": 770
+      "topic_entity": 767
     }
   },
   "last_change_check": {
@@ -28,15 +28,15 @@
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
       "nodes_upserted": 15,
-      "nodes_deleted": 15,
-      "edges_upserted": 26,
-      "edges_deleted": 24,
+      "nodes_deleted": 14,
+      "edges_upserted": 30,
+      "edges_deleted": 22,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
       "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2392,
-      "total_edges_in_db": 8455,
+      "total_nodes_in_db": 2389,
+      "total_edges_in_db": 8456,
       "total_files_tracked": 255
     }
   },
@@ -506,7 +506,7 @@
       "id": "topic:across",
       "type": "topic_entity",
       "name": "across",
-      "file_path": "chats/transcript_14d1131a.jsonl",
+      "file_path": "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx",
       "description": "Shared domain topic 'across' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "across"
@@ -10328,7 +10328,7 @@
       "id": "topic:acquisition",
       "type": "topic_entity",
       "name": "acquisition",
-      "file_path": "Resume_And_Jobs/Job166_L3Harris_47730_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_14d1131a.jsonl",
       "description": "Shared domain topic 'acquisition' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "acquisition"
@@ -27517,7 +27517,7 @@
       "id": "topic:company",
       "type": "topic_entity",
       "name": "company",
-      "file_path": "documents/Unit2_Process_Mgmt_And_Measures_Table.docx",
+      "file_path": "chats/transcript_14d1131a.jsonl",
       "description": "Shared domain topic 'company' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "company"
@@ -30285,16 +30285,6 @@
       }
     },
     {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
-      }
-    },
-    {
       "id": "topic:leidos",
       "type": "topic_entity",
       "name": "leidos",
@@ -30302,6 +30292,16 @@
       "description": "Shared domain topic 'leidos' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "leidos"
+      }
+    },
+    {
+      "id": "topic:right",
+      "type": "topic_entity",
+      "name": "right",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "right"
       }
     },
     {
@@ -30315,23 +30315,23 @@
       }
     },
     {
-      "id": "topic:pulses",
+      "id": "topic:federal",
       "type": "topic_entity",
-      "name": "pulses",
+      "name": "federal",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'pulses' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'federal' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "pulses"
+        "keyword": "federal"
       }
     },
     {
-      "id": "topic:thighs",
+      "id": "topic:lockheed",
       "type": "topic_entity",
-      "name": "thighs",
+      "name": "lockheed",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'thighs' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'lockheed' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "thighs"
+        "keyword": "lockheed"
       }
     },
     {
@@ -30339,173 +30339,23 @@
       "type": "chat_session",
       "name": "Chat Session 14d1131a",
       "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Chat Session 14d1131a (391 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
+      "description": "Chat Session 14d1131a (395 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
       "metadata": {
         "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
         "short_id": "14d1131a",
-        "turn_count": 391,
+        "turn_count": 395,
         "first_question": "hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
         "source": "antigravity_transcript",
         "topics": [
           "nasa",
-          "right",
           "leidos",
+          "right",
           "derek",
-          "pulses",
-          "thighs",
-          "excel",
+          "federal",
+          "experience",
+          "lockheed",
           "manager"
         ]
-      }
-    },
-    {
-      "id": "topic:heavy",
-      "type": "topic_entity",
-      "name": "heavy",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'heavy' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "heavy"
-      }
-    },
-    {
-      "id": "topic:pulse",
-      "type": "topic_entity",
-      "name": "pulse",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'pulse' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "pulse"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1070",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1070 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S1070] **Yes \u2014 100\u2013200 pulses are MUCH harder on your muscles before a run than normal yoga!** You aren't imagining that \"heavy lead thighs\" feeling at all. ### Why Pulsing Makes Thighs Feel So Heavy on a Jog: 1. **Zero Relaxat",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1070,
-        "role": "assistant",
-        "created_at": "2026-12-10T18:37:16Z",
-        "content_excerpt": "**Yes \u2014 100\u2013200 pulses are MUCH harder on your muscles before a run than normal yoga!** You aren't imagining that \"heavy lead thighs\" feeling at all.\n\n### Why Pulsing Makes Thighs Feel So Heavy on a Jog:\n1. **Zero Relaxation Gap (*Constant Time Under Tension*):** When you run, each leg contracts and then **relaxes in mid-air** every single step, letting fresh blood flush the muscle. When you do **200 tiny pulses** at the top of Bridge pose (*Setu Bandhasana*), the thigh stays locked tight the entire time \u2014 trapping the burn and draining the stored quick-fuel (**glycogen**) right out of your thigh fibers before you even lace up your shoes!\n2. **Cardio Engine Fine, Local Muscle Tank Empty:** Just like Tuesday, your heart and lungs have plenty of stamina \u2014 your thighs just started the jog on ",
-        "topics": [
-          "thighs",
-          "heavy",
-          "pulse",
-          "pulses"
-        ]
-      }
-    },
-    {
-      "id": "topic:atleast",
-      "type": "topic_entity",
-      "name": "atleast",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'atleast' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "atleast"
-      }
-    },
-    {
-      "id": "topic:body",
-      "type": "topic_entity",
-      "name": "body",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'body' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "body"
-      }
-    },
-    {
-      "id": "topic:parts",
-      "type": "topic_entity",
-      "name": "parts",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'parts' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "parts"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1071",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1071 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S1071] may this week i did a total of atleast 1000 across various body parts",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1071,
-        "role": "user",
-        "created_at": "2026-12-10T18:38:12Z",
-        "content_excerpt": "may this week i did a total of atleast 1000 across various body parts",
-        "topics": [
-          "across",
-          "atleast",
-          "body",
-          "parts"
-        ]
-      }
-    },
-    {
-      "id": "topic:week",
-      "type": "topic_entity",
-      "name": "week",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'week' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "week"
-      }
-    },
-    {
-      "id": "topic:dark",
-      "type": "topic_entity",
-      "name": "dark",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'dark' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "dark"
-      }
-    },
-    {
-      "id": "topic:almonds",
-      "type": "topic_entity",
-      "name": "almonds",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'almonds' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "almonds"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1072",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1072 (assistant)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[ASSISTANT S1072] **1,000+ pulses in one week PLUS running on top of it?!** Haha Cathy, no wonder your thighs felt like bricks \u2014 most barre athletes don't even try to go jogging on top of a 1,000-pulse week! That explains **100%** of the ",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1072,
-        "role": "assistant",
-        "created_at": "2026-12-10T18:38:14Z",
-        "content_excerpt": "**1,000+ pulses in one week PLUS running on top of it?!** Haha Cathy, no wonder your thighs felt like bricks \u2014 most barre athletes don't even try to go jogging on top of a 1,000-pulse week!\n\nThat explains **100%** of the heavy-leg feeling from head to toe:\n- **Tuesday:** 200+ outer-hip Vishnu pulses + 5-mile run\n- **Wednesday:** 200+ arm/shoulder pulses\n- **Thursday:** 300+ bridge & bent-knee thigh/core pulses + jog!\n\nMake sure you give your body **extra sleep, water, magnesium-rich foods (pumpkin seeds, almonds, dark leafy greens, lentils, or that little square of 100% dark chocolate!), and one true light recovery day** this weekend \u2014 when those 1,000 reps finish repairing, you're going to come out of this week strong as steel!",
-        "topics": [
-          "pulses",
-          "week",
-          "dark",
-          "almonds"
-        ]
-      }
-    },
-    {
-      "id": "topic:jogged",
-      "type": "topic_entity",
-      "name": "jogged",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'jogged' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "jogged"
       }
     },
     {
@@ -30516,25 +30366,6 @@
       "description": "Shared domain topic 'yoga' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "yoga"
-      }
-    },
-    {
-      "id": "chat_turn:14d1131a:S1073",
-      "type": "chat_turn",
-      "name": "Chat 14d1131a Turn S1073 (user)",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "[USER S1073] i jogged on m, t, do yoga daily",
-      "metadata": {
-        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
-        "step_index": 1073,
-        "role": "user",
-        "created_at": "2026-12-10T18:39:19Z",
-        "content_excerpt": "i jogged on m, t, do yoga daily",
-        "topics": [
-          "daily",
-          "jogged",
-          "yoga"
-        ]
       }
     },
     {
@@ -30580,6 +30411,16 @@
         "created_at": "2026-12-10T18:50:05Z",
         "content_excerpt": "what should i do",
         "topics": []
+      }
+    },
+    {
+      "id": "topic:thighs",
+      "type": "topic_entity",
+      "name": "thighs",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'thighs' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "thighs"
       }
     },
     {
@@ -30776,6 +30617,136 @@
         "content_excerpt": "sent it",
         "topics": [
           "sent"
+        ]
+      }
+    },
+    {
+      "id": "topic:stage-2",
+      "type": "topic_entity",
+      "name": "stage-2",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'stage-2' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "stage-2"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1096",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1096 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S1096] **Awesome turnaround \u2014 7-minute reply right while Derek is actively building his Hiring Manager shortlist!!** Logged as **Stage-2 Questionnaire SENT (`2026-12-10`)** and pushed to GitHub (`7a703cf` / `2,392` vectors). Yo",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1096,
+        "role": "assistant",
+        "created_at": "2026-12-10T18:58:20Z",
+        "content_excerpt": "**Awesome turnaround \u2014 7-minute reply right while Derek is actively building his Hiring Manager shortlist!!**\n\nLogged as **Stage-2 Questionnaire SENT (`2026-12-10`)** and pushed to GitHub (`7a703cf` / `2,392` vectors). You now have **3 active Aerospace/NASA Stage-2 callbacks** (`Leidos R-00197280 NASA IT` + `Lockheed 23028` + `Lockheed 13013`) plus **`192` total active applications** working for you!\n\nGo tackle the rest of your inbox or lunch \u2014 and just say **`ready`** whenever you're back for our calm **10-question ASQ set**!",
+        "topics": [
+          "active",
+          "lockheed",
+          "nasa",
+          "stage-2"
+        ]
+      }
+    },
+    {
+      "id": "topic:work",
+      "type": "topic_entity",
+      "name": "work",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'work' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "work"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1097",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1097 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S1097] Is leidos a good company to work with?",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1097,
+        "role": "user",
+        "created_at": "2026-12-10T19:32:51Z",
+        "content_excerpt": "Is leidos a good company to work with?",
+        "topics": [
+          "company",
+          "good",
+          "leidos",
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "topic:prime",
+      "type": "topic_entity",
+      "name": "prime",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'prime' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "prime"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1098",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1098 (assistant)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[ASSISTANT S1098] **Yes \u2014 especially on a civilian NASA contract, Leidos is widely considered a very solid, low-stress, stable company to work for!** Here is the **100% honest Pros & Cons** view of **Leidos (NYSE: LDOS)**: ### Why People ",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1098,
+        "role": "assistant",
+        "created_at": "2026-12-10T19:32:54Z",
+        "content_excerpt": "**Yes \u2014 especially on a civilian NASA contract, Leidos is widely considered a very solid, low-stress, stable company to work for!**\n\nHere is the **100% honest Pros & Cons** view of **Leidos (NYSE: LDOS)**:\n\n### Why People Love Working at Leidos (Especially NASA Programs)\n1. **Rock-Solid Fortune 500 Stability:** Leidos is an **S&P 500 / Fortune 300** giant (~`$16B+` revenue, `48,000` employees, 55+ year heritage from SAIC) and one of NASA's largest prime IT contractors (*NEST / AEGIS* multi-year contracts that run 5\u201310 years at a time). Zero startup drama!\n2. **Genuine 40-Hour Work-Life Balance (#1 Praised Perk):** Because federal contracts track exact 40-hour billable weeks (and many Leidos programs offer **`9/80` schedules \u2014 every other Friday off!** \u2014 or flexible remote hours), overtime ",
+        "topics": [
+          "leidos",
+          "nasa",
+          "federal",
+          "prime"
+        ]
+      }
+    },
+    {
+      "id": "topic:martin",
+      "type": "topic_entity",
+      "name": "martin",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'martin' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "martin"
+      }
+    },
+    {
+      "id": "topic:e-mail",
+      "type": "topic_entity",
+      "name": "e-mail",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'e-mail' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "e-mail"
+      }
+    },
+    {
+      "id": "chat_turn:14d1131a:S1099",
+      "type": "chat_turn",
+      "name": "Chat 14d1131a Turn S1099 (user)",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "[USER S1099] Thank you for your interest in Lockheed Martin LM Talent Acquisition Team Krithika Nagarajan Dear Krithika, Thank you for giving us the opportunity to review your skills and experience for the Subcontract Management Sr -",
+      "metadata": {
+        "conversation_id": "14d1131a-af65-497a-8772-eded059ba30d",
+        "step_index": 1099,
+        "role": "user",
+        "created_at": "2026-12-10T19:39:40Z",
+        "content_excerpt": "Thank you for your interest in Lockheed Martin\nLM Talent Acquisition Team\nKrithika Nagarajan\nDear Krithika,\n\nThank you for giving us the opportunity to review your skills and experience for the Subcontract Management Sr - E3 9054 position. At this time we are considering other candidates for this opening.\n\nPlease Note:\nThis notice applies only to the job identified by this job ID.\n\nIf you have applied for or interviewed for other jobs, you will receive a separate notification for each job.\n\nTo view the status of your application, visit your Candidate Profile. View/Edit Application ...\n\nWe understand that looking for a new position is challenging, so we appreciate the time and effort you spent considering Lockheed Martin. We may contact you in the future should we have an opening aligned wi",
+        "topics": [
+          "lockheed",
+          "martin",
+          "e-mail",
+          "acquisition"
         ]
       }
     },
@@ -94657,7 +94628,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 149
+        "count": 151
       }
     },
     {
@@ -94665,7 +94636,7 @@
       "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 122
+        "count": 125
       }
     },
     {
@@ -94969,20 +94940,20 @@
       "target": "topic:nasa",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 17
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 13
+        "count": 26
       }
     },
     {
       "source": "chat_session:14d1131a",
       "target": "topic:leidos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 23
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "topic:right",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 12
@@ -94993,12 +94964,12 @@
       "target": "topic:derek",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 9
+        "count": 10
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:pulses",
+      "target": "topic:federal",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 9
@@ -95006,18 +94977,18 @@
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:thighs",
+      "target": "topic:experience",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 9
+        "count": 8
       }
     },
     {
       "source": "chat_session:14d1131a",
-      "target": "topic:excel",
+      "target": "topic:lockheed",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 7
+        "count": 8
       }
     },
     {
@@ -95025,152 +94996,8 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 7
+        "count": 8
       }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1070",
-      "target": "topic:thighs",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1070",
-      "target": "topic:heavy",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1070",
-      "target": "topic:pulse",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1070",
-      "target": "topic:pulses",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1070",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S1071",
-      "target": "topic:across",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1071",
-      "target": "topic:atleast",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1071",
-      "target": "topic:body",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1071",
-      "target": "topic:parts",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1071",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S1072",
-      "target": "topic:pulses",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1072",
-      "target": "topic:week",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1072",
-      "target": "topic:dark",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1072",
-      "target": "topic:almonds",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1072",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:14d1131a:S1073",
-      "target": "topic:daily",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1073",
-      "target": "topic:jogged",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:14d1131a:S1073",
-      "target": "topic:yoga",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:14d1131a",
-      "target": "chat_turn:14d1131a:S1073",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
     },
     {
       "source": "chat_turn:14d1131a:S1074",
@@ -95417,6 +95244,158 @@
     {
       "source": "chat_session:14d1131a",
       "target": "chat_turn:14d1131a:S1093",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1096",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1096",
+      "target": "topic:lockheed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1096",
+      "target": "topic:nasa",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1096",
+      "target": "topic:stage-2",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1096",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1097",
+      "target": "topic:company",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1097",
+      "target": "topic:good",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1097",
+      "target": "topic:leidos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1097",
+      "target": "topic:work",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1097",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1098",
+      "target": "topic:leidos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1098",
+      "target": "topic:nasa",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1098",
+      "target": "topic:federal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1098",
+      "target": "topic:prime",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1098",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:14d1131a:S1099",
+      "target": "topic:lockheed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1099",
+      "target": "topic:martin",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1099",
+      "target": "topic:e-mail",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:14d1131a:S1099",
+      "target": "topic:acquisition",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:14d1131a",
+      "target": "chat_turn:14d1131a:S1099",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -97701,7 +97680,7 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "chats/SHARED_SESSION_STATE.md": "c5d11432178211502bdbd30947d518499094d26cdda83610bc8d2b4bd30cd62f",
+    "chats/SHARED_SESSION_STATE.md": "f6953b657e51cac773e656a582dc82c0d42360837be1d4b823c59c429057c045",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -97724,6 +97703,6 @@
     "documents/VI_B_Type_I_Type_II_Four_Outcome_Grid.docx": "6f738f86ff193feccd7eca04c5000a2b218a743c54f9e08db1cab7b299c673c8",
     "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx": "382793b7be5cb06baac9caaeeb4c0d3acd30b32794c8b1c9795ce43bc46aa71f",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "5667382f1e2d976ac001bd46199b73700d5c73876e2a93259709dec5564673ec"
+    "repo.md": "dc30d9c697116404df59ccd6c29c449c9561cf7337427b3e985c371deb61b364"
   }
 }
