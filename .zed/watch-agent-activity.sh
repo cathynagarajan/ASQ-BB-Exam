@@ -45,7 +45,10 @@ TTY_FILE="/tmp/${MODE_NAME}_${USER_SAFE}.tty"
 if [ "$TARGET_ARG" != "--status" ] && [ "$TARGET_ARG" != "--once" ] && [ "$SECOND_ARG" != "--status" ] && [ "$SECOND_ARG" != "--once" ]; then
     if [ -f "$PID_FILE" ]; then
         OLD_PID="$(cat "$PID_FILE" 2>/dev/null || true)"
-        if [ -n "$OLD_PID" ] && [ "$OLD_PID" != "$$" ]; then
+        if [ -n "$OLD_PID" ] && [ "$OLD_PID" != "$$" ] && kill -0 "$OLD_PID" 2>/dev/null; then
+            if [ ! -t 0 ]; then
+                exit 0
+            fi
             kill "$OLD_PID" 2>/dev/null || true
         fi
     fi
@@ -578,6 +581,12 @@ startup_mtime = time.time()
 _cached_transcripts = []
 _last_glob_ts = 0.0
 
+sys.path.insert(0, os.path.expanduser("~/.local/share/antigravity-tools"))
+try:
+    from opencode_watch_tailer import poll_opencode_db as _poll_oc
+except Exception:
+    _poll_oc = None
+
 while True:
     try:
         now_ts = time.monotonic()
@@ -665,7 +674,9 @@ while True:
                         except Exception:
                             pass
 
-        time.sleep(0.5)
+        if _poll_oc:
+            _poll_oc(ts, C_BOLD, C_CYAN, C_GREEN, C_CYAN, C_YELLOW, C_DIM, C_RED, C_RESET)
+        time.sleep(0.15)
     except (KeyboardInterrupt, BrokenPipeError, EOFError):
         label_stop = "Delegated Subagents Monitor" if subagents_only else "Unified Agent & Subagent Monitor"
         print(f"\n{C_CYAN}Stopped {label_stop}.{C_RESET}", flush=True)

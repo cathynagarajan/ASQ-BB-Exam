@@ -1384,3 +1384,42 @@
 - **Nailed Solo (`9/10` ✅):** `Q1688` (`Producer's Risk = Type I / alpha`), `Q1689` (`Consumer's Risk = Type II / beta`), `Q1690` (**`Alpha` chosen before vs `p-value` calculated after — FIXED!**), `Q1692` (`beta=0.12 -> Power=0.88`), `Q1693` (`Shapiro 0.45 + Levene 0.38 -> Standard ANOVA`), `Q1694` (`Shapiro 0.52 + Levene 0.008 -> Welch's ANOVA`), `Q1695` (`Shapiro 0.002 -> Kruskal-Wallis`), `Q1696` (**Triple-p: `Shapiro 0.29 + Levene 0.015 + Welch 0.24` -> Variances differ, means do NOT differ!**), `Q1697` (**Triple-p: `Shapiro 0.61 + Levene 0.55 + ANOVA 0.004` -> Normal, equal variances, at least one mill differs!**).
 - **Only Slip (`1/10` ❌ — Added `"Agree vs Disagree First"` Check!):**
   - `Q1691` (`VI.B.1` Correct Decision Trap, `Tab 6`): Reality = new box makes **NO difference** (`H0` true); Test = **fails to reject `H0`** ("no improvement detected") -> Reality & Test **AGREED**! -> **`D. Correct decision (no error occurred)`**, picked `B. Type II error` (jumped on the phrase *"fails to reject H0"* without checking that `H0` was actually TRUE!).
+
+## Round 148 — Thursday Topic #1 Hard (`Shapiro + Levene + ANOVA / Post-Hoc`) + Smoke-Alarm Grid (`Q1698–Q1707` — 2026-12-10 | HONEST SOLO: `8 / 10 = 80.0%` [`6/6` PERFECT ON TOPIC #1 HARD -> `16/16` STREAK!])
+- **Nailed Solo (`8/10` ✅):** `Q1699`, `Q1701`, `Q1702` (Welch's ANOVA), `Q1703` (Kruskal-Wallis), `Q1704` (Chi-Square), `Q1705` (Tukey post-hoc), `Q1706` (Welch's 2-sample t-test), `Q1707` (Power increases with n).
+- **Missed (`2/10` ❌):** `Q1698` (`Correct decision` when H0 true & fail to reject) & `Q1700` (`Type I error` when H0 true & reject H0).
+
+## Round 149 — Thursday Topic #2 (`Heteroscedasticity` vs `Multicollinearity`) + Smoke-Alarm Grid (`Q1708–Q1717` — 2026-12-10 | HONEST SOLO: `8 / 10 = 80.0%` [`6/6` PERFECT ON TOPIC #2!])
+- **Nailed Solo (`8/10` ✅):** `Q1708`, `Q1709`, `Q1712–Q1717` (`6/6` on funnel residuals = Heteroscedasticity vs VIF = Multicollinearity).
+- **Missed (`2/10` ❌):** `Q1710` (`Type II error`) & `Q1711` (`Correct decision / Power`).
+
+## Round 150 — 150th Round Milestone: Topic #3 (`Adjusted R-sq / Curved Residuals / Autocorrelation`) + Grid Lock-In (`Q1718–Q1727` — 2026-12-10 | HONEST SOLO: `8 / 10 = 80.0%`)
+- **Nailed Solo (`8/10` ✅):** `Q1718`, `Q1719` (all 4 Smoke-Alarm Grid boxes locked!), `Q1720` (Adjusted R-sq), `Q1721` (Curved U residuals = Nonlinearity), `Q1723` (Random cloud), `Q1724` (Bayes 50%), `Q1725` (Gage R&R %Contribution 9%), `Q1727` (Cp 1.75 / Cpk 0.80).
+- **Missed (`2/10` ❌):** `Q1722` (Time-order waves / Durbin-Watson 0.6 = `Autocorrelation`) & `Q1726` (Varying sq yds + pinholes = `u-chart`).
+
+## Round 151 — Analyze + Daily Sticky Rotation (`Q1728–Q1737` — 2026-12-10 / Completed 2026-12-12 | HONEST SOLO: `8 / 10 = 80.0%`)
+- **Nailed Solo (`8/10` ✅):** `Q1728` (**`Autocorrelation` DW=0.5 — FIXED!**), `Q1730` (`p-chart`), `Q1732` (Chi-square goodness-of-fit), `Q1733` (Value-Added), `Q1734` (RTY 72%), `Q1735` (4,000 DPMO), `Q1736` (3.5 Sigma long-term), `Q1737` (Poka-Yoke lowers Occurrence O).
+- **Missed (`2/10` ❌):** `Q1729` (Varying batch sizes 80/140/110 + ink smudges -> `B. u-chart`, picked `C. np-chart`) & `Q1731` (Pass/Fail 20/500 vs 8/500 across 2 shifts -> `C. Two-proportion Z-test`, picked `A. Two-sample t-test`).
+
+## Copilot Outage Solo Study Block (`C881–C1030` — 2026-12-11 to 2026-12-12 | `150+` QUESTIONS COMPLETED @ `70–80%` SOLO DURING 123-HR OUTAGE)
+- **Status:** Cathy completed `150+` practice questions solo on Copilot averaging `70–80%` (un-audited exact counts kept separate from audited `2,065 / 2,547` numerator; cumulative practice volume = `2,777` attempted!).
+
+## Round 152 — Saturday Evening Domain VI (`Analyze`) Lock-In Drill (`Q1738–Q1747` — 2026-12-12 | HONEST SOLO: `5 / 10 = 50.0%` [FIXED BOTH ROUND 151 MISSES: `u-chart` `Q1738` & `Two-proportion Z-test` `Q1742` + `np-chart`, `p-chart`, `Autocorrelation`!] | AUDITED LIFETIME: `2,065 / 2,547 = 81.1%` | TOTAL ATTEMPTED INCL. COPILOT: `2,777`)
+- **Nailed Solo (`5/10` ✅):** `Q1738` (**varying fabric rolls + snags = `u-chart` — FIXED!**), `Q1740` (`np-chart`), `Q1741` (`p-chart`), `Q1742` (**28/400 vs 12/400 Pass/Fail = `Two-proportion Z-test` — FIXED!**), `Q1745` (`Autocorrelation` DW=0.48).
+- **Missed (`5/10` ❌ — Re-test gently in Round 153):**
+  - `Q1739` (1 identical car door + paint scratches -> **`A. c-chart`**, picked `C. p-chart` — multiple flaws on 1 constant area = Red-Pen Circles `c-chart`).
+  - `Q1743` (Average delivery minutes of Carrier A vs B -> **`A. Two-sample t-test`**, picked `C. Chi-square` — continuous measured average across 2 groups = `Two-sample t-test`).
+  - `Q1744` (3x3 count table Crack/Dent/Scratch vs Line 1/2/3 -> **`B. Chi-square independence`**, picked `A. One-way ANOVA` — category counts = `Chi-square`; `ANOVA` requires continuous measurements).
+  - `Q1746` (Route DOES save time + test detects it -> **`C. Correct decision (Power = 1 - Beta)`**, picked `B. Type II` — Reality & Test AGREED, so NO error!).
+  - `Q1747` (Holding n constant, tighten Alpha 0.05 -> 0.01 -> **`B. Beta increases, Power decreases`**, picked `A` — Alpha & Beta sit on a seesaw when n is fixed).
+
+## Round 153 — Saturday 2-Finger Reading Check Mini-Set (`Q1748–Q1753` — 2026-12-12 | HONEST SOLO: `3 / 6 = 50.0%` [Diagnostic breakthrough: spotted stopping at Clue #1 before Clue #2; NAILED `Q1750` `2-Sample t`, `Q1752` `n UP -> Beta DOWN / Power UP`, and `Q1753` `Paired Wilcoxon`!])
+- **Nailed Solo (`3/6` ✅):** `Q1750` (`2-Sample t-test`), `Q1752` (`n UP -> Beta DOWN, Power UP`), `Q1753` (**`Paired Wilcoxon` — FIXED!**).
+- **Missed (`3/6` ❌ — Stopped at Clue #1 before Clue #2):** `Q1748` (`c-chart` air bubbles on 1 windshield, picked `I-MR`), `Q1749` (`Paired Wilcoxon` skewed, picked `Paired t`), `Q1751` (`Chi-square` 3x3 table, picked `ANOVA`).
+
+## Round 154 — Gentle Box 1 (`np/p/c/u`) & Box 2 (`Twin Test Grid`) Confidence Set (`Q1754–Q1763` — 2026-12-12 | HONEST SOLO: `7 / 10 = 70.0%`!! [`+20%` JUMP! FIXED `c-chart` TWICE (`Q1754, Q1758`), FIXED `Paired Wilcoxon` (`Q1760`), AND FIXED `Chi-Square` vs `ANOVA` (`Q1763`)!] | AUDITED LIFETIME: `2,075 / 2,563 = 81.0%` | TOTAL ATTEMPTED INCL. COPILOT: `2,793`)
+- **Nailed Solo (`7/10` ✅):** `Q1754` (**`c-chart` — FIXED!**), `Q1757` (`p-chart`), `Q1758` (**`c-chart` — 2/2 LOCKED!**), `Q1759` (`Paired t-test`), `Q1760` (**`Paired Wilcoxon` — FIXED!**), `Q1762` (`One-Way ANOVA`), `Q1763` (**`Chi-Square` 3x3 table vs `ANOVA` — FIXED!**).
+- **Only 3 Slips (`3/10` ❌ — Re-test gently next set):**
+  - `Q1755` (Varying roll lengths 100/150/120 ft + ink spots -> **`D. u-chart`**, picked `A. np-chart` — `"varying"` kills `np` & `c` instantly!).
+  - `Q1756` (Constant 100 boxes + whole crushed boxes Pass/Fail -> **`A. np-chart`**, picked `C. c-chart` — `np` = **P**ieces [whole crushed boxes]; `c` = **C**ircles [scratches on 1 surface]).
+  - `Q1761` (2 **separate** suppliers Vendor A vs B + skewed -> **`D. Mann-Whitney U`**, picked `B. Paired Wilcoxon` — `Paired Wilcoxon` requires the **same** items before & after; 2 separate skewed groups = `Mann-Whitney U`).
