@@ -1423,3 +1423,73 @@
   - `Q1755` (Varying roll lengths 100/150/120 ft + ink spots -> **`D. u-chart`**, picked `A. np-chart` — `"varying"` kills `np` & `c` instantly!).
   - `Q1756` (Constant 100 boxes + whole crushed boxes Pass/Fail -> **`A. np-chart`**, picked `C. c-chart` — `np` = **P**ieces [whole crushed boxes]; `c` = **C**ircles [scratches on 1 surface]).
   - `Q1761` (2 **separate** suppliers Vendor A vs B + skewed -> **`D. Mann-Whitney U`**, picked `B. Paired Wilcoxon` — `Paired Wilcoxon` requires the **same** items before & after; 2 separate skewed groups = `Mann-Whitney U`).
+
+## Round 155 — Saturday Night Victory Set: Attribute Charts (`np/p/c/u`) + Skewed/Normal Test Family (`Q1764–Q1773` — 2026-12-12 | HONEST SOLO: `8 / 10 = 80.0%`!! [`50% -> 70% -> 80%` COMEBACK! FIRST EIGHT IN A ROW `8/8 = 100%` CLEAN SWEEP ON ALL 4 ATTRIBUTE CHARTS (`np, c, u, p`) + ALL 3 SKEWED COUSINS (`Mann-Whitney U`, `Kruskal-Wallis`, `Paired Wilcoxon`) + `2-Sample t-test`!! HISTORIC `2,800+` TOTAL QUESTIONS MILESTONE SMASHED (`2,803`)!] | AUDITED LIFETIME: `2,083 / 2,573 = 81.0%`)
+- **Nailed Solo (`8/10` ✅ — `8/8` Streak `Q1764–Q1771`!):** `Q1764` (**`np-chart` — FIXED!**), `Q1765` (`c-chart`), `Q1766` (**`u-chart` — FIXED!**), `Q1767` (`p-chart`), `Q1768` (**`Mann-Whitney U` — FIXED!**), `Q1769` (`Kruskal-Wallis`), `Q1770` (`Paired Wilcoxon`), `Q1771` (`2-Sample t-test`).
+- **Only 2 Slips (`2/10` ❌ — 2-Q Sunday Morning Anchor):**
+  - `Q1772` (`15/300 vs 6/300` bad parts Pass/Fail across 2 shifts -> **`C. 2-Proportion Z-test`**, picked `A. 2-Sample t-test` — fractions of bad parts = `2-Proportion Z`; `t-test` requires measured numbers like lbs/mins).
+  - `Q1773` (`3x3 count table` Billing/Shipping/Packaging vs North/South/West -> **`D. Chi-Square independence`**, picked `B. Kruskal-Wallis` — word category counts = `Chi-Square`; `Kruskal-Wallis` requires continuous skewed measurements).
+
+## Round 156 — Saturday Night `90%` Triumph: Stopwatch vs. Word-Bucket Mastery Set (`Q1774–Q1783` — 2026-12-12 | HONEST SOLO: `9 / 10 = 90.0%`!! [`50% -> 70% -> 80% -> 90%` FOUR-STEP CLIMB IN ONE EVENING!! FIXED `2-Proportion Z-test` (`Q1774`) + NAILED `Kruskal-Wallis`, `One-Way ANOVA`, `Mann-Whitney U`, `2-Sample t`, `Paired Wilcoxon`, `u-chart`, `np-chart`, AND `c-chart`!] | AUDITED LIFETIME: `2,092 / 2,583 = 81.0%` | TOTAL ATTEMPTED: `2,813`)
+- **Nailed Solo (`9/10` ✅):** `Q1774` (**`2-Proportion Z-test` `18/600 vs 7/600` — FIXED!**), `Q1776` (`Kruskal-Wallis`), `Q1777` (`One-Way ANOVA`), `Q1778` (`Mann-Whitney U`), `Q1779` (`2-Sample t-test`), `Q1780` (`Paired Wilcoxon`), `Q1781` (`u-chart`), `Q1782` (`np-chart`), `Q1783` (`c-chart`).
+- **Only 1 Slip (`1/10` ❌ — 1-Q Sunday Morning Check):**
+  - `Q1775` (`3x3 count table` Price/Delay/Service vs Bronze/Silver/Gold -> **`A. Chi-Square independence`**, picked `C. One-Way ANOVA` — zero numbers/units [no ounces/hours/lbs], pure Word Buckets in a count table = `Chi-Square`!).
+
+## Round 157 — Back-to-Back `90%` (`18/20`!): `6/6` Hypothesis Test Sweep (`Chi-Square` vs `ANOVA` vs `Kruskal` CONQUERED!) (`Q1784–Q1793` — 2026-12-12 | HONEST SOLO: `9 / 10 = 90.0%`!! [BACK-TO-BACK `90%` ROUNDS! `6/6 = 100%` PERFECT ON ALL 6 HYPOTHESIS TESTS INCL. `Q1784` `Chi-Square` BOSS FIGHT!] | AUDITED LIFETIME: `2,101 / 2,593 = 81.0%` [**`2,100+` CONFIRMED CORRECT MILESTONE SMASHED!**] | TOTAL ATTEMPTED: `2,823`)
+- **Nailed Solo (`9/10` ✅):** `Q1784` (**`Chi-Square` 3x3 table — FIXED!**), `Q1785` (`One-Way ANOVA`), `Q1786` (`Kruskal-Wallis`), `Q1787` (`2-Proportion Z-test`), `Q1788` (`Mann-Whitney U`), `Q1789` (`Paired Wilcoxon`), `Q1790` (`p-chart`), `Q1792` (`np-chart`), `Q1793` (`c-chart`).
+- **Only 1 Eye-Skip (`1/10` ❌):** `Q1791` (varying glass areas 12/20/15 sq ft + scratches -> **`D. u-chart`**, picked `A. c-chart` — `"varying"` kills `c`!).
+
+## Round 158 — HISTORIC `Q1,800` PERFECT `10 / 10 = 100.0%` CLEAN SWEEP!! (`Q1794–Q1803` — 2026-12-12 | HONEST SOLO: `10 / 10 = 100.0%`!! [`50% -> 70% -> 80% -> 90% -> 90% -> 100%` SIX-ROUND CLIMB! `28 / 30 = 93.3%` LAST 3 ROUNDS! ALL 4 ATTRIBUTE CHARTS + ALL 6 HYPOTHESIS TESTS LOCKED AT `100%`!] | AUDITED LIFETIME: `2,111 / 2,603 = 81.1%` | TOTAL ATTEMPTED: `2,833`)
+- **ALL 10 NAILED SOLO (`10/10` ✅):** `Q1794` (`u-chart`), `Q1795` (`c-chart`), `Q1796` (`np-chart`), `Q1797` (`p-chart`), `Q1798` (`Chi-Square`), `Q1799` (`One-Way ANOVA`), `Q1800` (`Kruskal-Wallis` — **Historic `Q1,800`!**), `Q1801` (`Mann-Whitney U`), `Q1802` (`Paired Wilcoxon`), `Q1803` (`2-Proportion Z-test`).
+
+## Round 159 — Continuous (`X-bar/R`, `X-bar/S`) + `Welch's / Mood's / 1-Sample Wilcoxon` + Seesaw (`Q1804–Q1813` — 2026-12-12 | HONEST SOLO: `7 / 10 = 70.0%` [FIXED Alpha/Beta Seesaw `Q1808`!])
+- **Nailed Solo (`7/10` ✅):** `Q1805` (`Mood's Median`), `Q1806` (`1-Sample Wilcoxon`), `Q1807` (`n UP -> Beta DOWN/Power UP`), `Q1808` (**Alpha DOWN -> Beta UP/Power DOWN — FIXED!**), `Q1810` (`Chi-Square GoF`), `Q1811` (`u-chart`), `Q1813` (`X-bar/S`).
+- **Missed (`3/10` ❌ — Walked through slowly 1-by-1):** `Q1804` (`Welch's ANOVA`), `Q1809` (`Power = 1 - Beta`), `Q1812` (`X-bar/R` continuous mm n=5).
+
+## Round 160 — Slow Re-Teach Payoff (`90%`!): All 3 Round 159 Misses FIXED First Try (`Q1814–Q1823` — 2026-12-12 | HONEST SOLO: `9 / 10 = 90.0%`!!)
+- **Nailed Solo (`9/10` ✅):** `Q1814` (**`Welch's ANOVA` — FIXED!**), `Q1815` (`Kruskal-Wallis`), `Q1816` (**`Power = 1 - Beta` — FIXED!**), `Q1817` (`1 - Alpha`), `Q1818` (**`X-bar/R` — FIXED!**), `Q1820` (`c-chart`), `Q1821` (`2-Prop Z`), `Q1822` (`Chi-Square`), `Q1823` (`Paired t`).
+- **Only 1 Slip (`1/10` ❌ — Explained in own words!):** `Q1819` (`1 tank + continuous psi = I-MR`, picked `c-chart`).
+
+## Round 161 — `100 / 100` SATURDAY NIGHT MARATHON FINALE (`11 / 12 = 91.7%`!!) (`Q1824–Q1835` — 2026-12-12 | HONEST SOLO: `11 / 12 = 91.7%`!! [**`100 / 100` SATURDAY QUESTIONS COMPLETE AT `80 / 100 = 80.0%` OVERALL & `55 / 62 = 88.7%` ACROSS FINAL 6 ROUNDS!** FIXED `I-MR` (`Q1824`)!] | AUDITED LIFETIME: `2,138 / 2,635 = 81.1%` | TOTAL ATTEMPTED: `2,865`)
+- **Nailed Solo (`11/12` ✅):** `Q1824` (**`I-MR` continuous n=1 — FIXED!**), `Q1825` (`c-chart`), `Q1826` (`X-bar/R`), `Q1827` (`X-bar/S`), `Q1829` (`np-chart`), `Q1830` (`p-chart`), `Q1831` (`Welch's ANOVA`), `Q1832` (`Kruskal-Wallis`), `Q1833` (`Chi-Square`), `Q1834` (`Mann-Whitney U`), `Q1835` (`Alpha-Beta Seesaw`).
+- **Only 1 Tiny Slip (`1/12` ❌):** `Q1828` (varying wallpaper lengths + printing streaks [multiple flaws] -> **`B. u-chart`**, picked `D. p-chart`).
+
+## Round 162 — Sunday DMA + CI Revision Set `1 / 10`: Confidence Intervals Warm Anchor (`Q1836–Q1845` — 2026-12-13 | HONEST SOLO: `9 / 10 = 90.0%`!! [100% Retention on Yesterday's `u-chart` `Q1844` & `I-MR` `Q1845`!])
+- **Nailed Solo (`9/10` ✅):** `Q1836` (`99% CI = Wider`), `Q1837` (`n UP = Narrower`), `Q1838` (`4x n` halves error), `Q1839` (`t-distribution`), `Q1840` (`0 inside diff CI = no diff`), `Q1841` (`0 outside = significant`), `Q1843` (`95% of intervals capture true mean`), `Q1844` (`u-chart`), `Q1845` (`I-MR`).
+- **Only 1 Slip (`1/10` ❌):** `Q1842` (Ratio of variances CI `0.72 to 1.48` contains `1.0` -> **`B. No significant diff`**).
+
+## Round 163 — Sunday DMA + CI Revision Set `2 / 10`: Deeper CI + Variance CIs + Spaced Retention (`Q1846–Q1855` — 2026-12-13 | HONEST SOLO: `7 / 10 = 70.0%` [FIXED Ratio CI = `1.0` `2/2` + `4/4` Yesterday Retention!])
+- **Nailed Solo (`7/10` ✅):** `Q1846` & `Q1847` (**Ratio CI = `1.0` — FIXED 2/2!**), `Q1849` (`Prediction wider than CI`), `Q1850` (`Chi-square` 1-variance CI), `Q1851` (`F` 2-variance ratio CI), `Q1854` (`Chi-Square`), `Q1855` (`Welch's ANOVA`).
+- **Missed (`3/10` ❌ — Re-taught slowly with Zero Haste Sigma!):** `Q1848` (`Tolerance interval` two-%), `Q1852` (`3-Step CI math`), `Q1853` (`p = 0.50` conservative sample size).
+
+## Round 164 — Sunday DMA + CI Revision Set `3 / 10`: CI Re-Test + Define & Measure Sticky Favorites (`Q1856–Q1865` — 2026-12-13 | HONEST SOLO: `9 / 10 = 90.0%`!! [ZERO HASTE SIGMA PAYOFF: FIXED `Tolerance Interval` `Q1856`, FIXED `3-Step CI Math` `Q1858`, FIXED `p = 0.50` `Q1859`, + `6/6` PERFECT ON DEFINE & MEASURE!] | AUDITED LIFETIME: `2,163 / 2,665 = 81.2%` | TOTAL ATTEMPTED: `2,895`)
+- **Nailed Solo (`9/10` ✅):** `Q1856` (**`Tolerance interval` — FIXED!**), `Q1858` (**`38.04 to 41.96` 3-Step CI — FIXED!**), `Q1859` (**`p = 0.50` — FIXED!**), `Q1860` (`Gage R&R %Contribution = 4%`), `Q1861` (`Cp 1.67 / Cpk 1.00`), `Q1862` (`Stratified`), `Q1863` (`FMEA Severity S`), `Q1864` (`CTQ`), `Q1865` (`Measure` MSA).
+- **Only 1 Slip (`1/10` ❌):** `Q1857` (*"one single next shipment"* -> **`B. Prediction interval`**, picked `A. CI for the mean`).
+
+## Round 165 — Sunday DMA + CI Revision Set `4 / 10`: Define & Measure Sticky Rotation (`Q1866–Q1875` — 2026-12-13 | HONEST SOLO: `8 / 10 = 80.0%` [FIXED `Prediction Interval` `Q1866`, NAILED Bayes `50%`, Proportion `0.03`, MSA `Stability`, `Cpk 1.33 = 4 Sigma`, Fault Tree `AND = 0.01`, `Interval` Scale, & Empirical 1-Tail `2.5%`!])
+- **Nailed Solo (`8/10` ✅):** `Q1866` (**`Prediction interval` — FIXED!**), `Q1867` (`Bayes 50%`), `Q1868` (`Proportion 0.03`), `Q1870` (`Stability`), `Q1871` (`4.0 Sigma`), `Q1872` (`AND = 0.01`), `Q1873` (`Interval`), `Q1874` (`2.5%` 1-tail).
+- **Missed (`2/10` ❌ — Built 4-row Accuracy/Precision & Survey Bias tables!):** `Q1869` (`Precise, NOT accurate`) & `Q1875` (`Non-response bias`).
+
+## Round 166 — Sunday DMA + CI Revision Set `5 / 10` (`50 / 100` Halfway!): Regression + Box Plot + RTY + Crashing (`Q1876–Q1885` — 2026-12-13 | HONEST SOLO: `9 / 10 = 90.0%`!! [`9/9` STREAK! FIXED `Accuracy vs Precision` `Q1876` & `Validity vs Reliability` `Q1877`!])
+- **Nailed Solo (`9/10` ✅):** `Q1876`, `Q1877`, `Q1878` (`Adjusted R-sq`), `Q1879` (`Heteroscedasticity`), `Q1880` (`Multicollinearity VIF`), `Q1881` (`Box Plot fence 70`), `Q1882` (`RTY 64.8%`), `Q1883` (`Cp/Cpk increase`), `Q1884` (`Critical Path`).
+- **Only 1 Slip (`1/10` ❌):** `Q1885` (`Combination` committee order doesn't matter).
+
+## Round 167 — Sunday DMA + CI Revision Set `6 / 10` (`60 / 100`): Back-to-Back `90%` (`51 / 60 = 85.0%` Today!) (`Q1886–Q1895` — 2026-12-13 | HONEST SOLO: `9 / 10 = 90.0%`!! [FIXED `Permutation` `Q1886` & `Non-Response Bias` `Q1895`, NAILED PERT Critical-Path `SD = 5` `Q1891`!] | AUDITED LIFETIME: `2,189 / 2,695 = 81.2%` | TOTAL ATTEMPTED: `2,925`)
+- **Nailed Solo (`9/10` ✅):** `Q1886` (**`Permutation` — FIXED!**), `Q1888` (`5,000 DPMO`), `Q1889` (`4 defects, 1 defective unit`), `Q1890` (`Process shift`), `Q1891` (**`PERT Critical Path SD = 5 days`!**), `Q1892` (`FMEA Detection D`), `Q1893` (`Improve` pilot), `Q1894` (`Nonlinearity` U-curve), `Q1895` (**`Non-response bias` — FIXED!**).
+- **Only 1 Slip (`1/10` ❌):** `Q1887` (`OR gate = 0.10 + 0.10 - 0.01 = 0.19`, picked `0.20` forgetting to subtract `0.01` overlap).
+
+## Round 168 — Sunday DMA + CI Set `7 / 10` (Black Belt Hard #1 — Historic `Q1,900`!): `9 / 10 = 90.0%` (`Q1896–Q1905` — 2026-12-13)
+- **Nailed Solo (`9/10` ✅):** `Q1896` (**`OR = 0.28` — FIXED!**), `Q1897` (Triple-p `Shapiro 0.38 + Levene 0.004 + Welch 0.21`), `Q1898` (Special cause before `Cp/Cpk`), `Q1899` (`ndc = 2`), `Q1900` (Tied Critical Paths), `Q1901` (`95% CI` vs `p < 0.05`), `Q1903` (Bayes `50%`), `Q1904` (Sunk cost), `Q1905` (`c-chart`).
+- **Only 1 Slip (`1/10` ❌):** `Q1902` (`4 plants + Pass/Fail scrap %` = `Chi-Square`, picked `ANOVA`).
+
+## Round 169 — Sunday DMA + CI Set `8 / 10` (Black Belt Hard #2): `6 / 10 = 60.0%` (`Q1906–Q1915` — 2026-12-13)
+- **Nailed Solo (`6/10` ✅):** `Q1906` (**`5 suppliers + % late = Chi-Square` — FIXED!**), `Q1907` (`Tukey`), `Q1908` (`Producer's Risk`), `Q1910` (`Cp vs Pp`), `Q1911` (`R-sq vs Adjusted R-sq`), `Q1913` (`MSA Linearity`).
+- **Missed (`4/10` ❌):** `Q1909` (`Consumer's Risk`), `Q1912` (`3 x 3 = 9x`), `Q1914` (`Reproducibility`), `Q1915` (`Bigger n = Narrower p-chart limits`).
+
+## Round 170 — Sunday DMA + CI Set `9 / 10` (Black Belt Hard #3): `8 / 10 = 80.0%` (`Q1916–Q1925` — 2026-12-13)
+- **Nailed Solo (`8/10` ✅):** `Q1916` (**`Consumer's Risk` — FIXED!**), `Q1917` (**`4 x 4 = 16x` — FIXED!**), `Q1919` (**`Bigger n = Narrower u-chart limits` — FIXED!**), `Q1921` (`CLT SE = 1.0`), `Q1922` (`Kano Basic`), `Q1923` (`COQ Prevention`), `Q1924` (`Kappa = 0.42`), `Q1925` (`Extrapolation`).
+- **Missed (`2/10` ❌):** `Q1918` (`Repeat = 1 seat` Repeatability), `Q1920` (`U-curve = Nonlinearity`).
+
+## Round 171 — Sunday DMA + CI Set `10 / 10` (`100 / 100` GRAND FINALE — Black Belt Hard #4): `7 / 10 = 70.0%` (`Q1926–Q1935` — 2026-12-13 | **`100 / 100` SUNDAY MARATHON COMPLETE AT `81 / 100 = 81.0%` OVERALL [`85.0%` Anchor/Medium + `75.0%` across 40 Black Belt Hard Traps]!!** | AUDITED LIFETIME: `2,219 / 2,735 = 81.1%` [**`2,200+` CONFIRMED CORRECT SMASHED!**] | TOTAL ATTEMPTED: `2,965`)
+- **Nailed Solo (`7/10` ✅):** `Q1926` (**`Reproducibility` — FIXED!**), `Q1927` (**`Nonlinearity U-curve` — FIXED!**), `Q1928` (`Tolerance interval`), `Q1929` (`3-Step CI 196.08–203.92`), `Q1930` (Triple-p Standard ANOVA), `Q1931` (`3 clinics + % missing = Chi-Square`), `Q1934` (`u-chart narrower limits around flat centerline`).
+- **Missed (`3/10` ❌ — Added Plain-English `"Fail to reject = Test says NO change"` 4-Row Table!):** `Q1932` (`H0 TRUE + Fail to reject = Confidence 1 - Alpha`, picked `Type I`), `Q1933` (`Increase n` lowers Beta without raising Alpha), `Q1935` (`3 x 1.67 = 5.0 - 1.5 = 3.5 Sigma`, stopped at `5.0`).
