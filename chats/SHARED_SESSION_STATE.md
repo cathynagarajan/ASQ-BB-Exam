@@ -3,7 +3,7 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-12-14`
+- **Last Synced**: `2026-12-15`
 
 ---
 
@@ -377,8 +377,16 @@
   264. **Cerebras Systems (NASDAQ: CBRS)** — *Staff Cloud Capacity Planner* (`ID 461cfc29`, Sunnyvale CA ~9 mi Hybrid, 200K–250K USD + equity, Pure IC, `Job209` / `Job187` — applied **2026-12-14**, *Submitted*! `Active: 2` at Cerebras!)
   265. **Linear** — *Deal Desk* (`ID 1aa6f672`, 100% Remote US, 172K–220K USD + equity, Pure IC, `Job210` / `Job205` + Cover Letter — applied **2026-12-14**, *Submitted*! `Active: 1` at Linear!)
   266. **Waymo (Alphabet)** — *Workplace Planning & Strategy Specialist* (`ID 8354486`, Mountain View CA ~4 mi Hybrid, 152K–187K USD + equity, Pure IC, reused `Job142` — applied **2026-12-14**, *Submitted*! **`10 / 10` MONDAY SPRINT COMPLETE!!**)
-  - **SAVED FOR SUNDAY `2026-12-06` BIOTECH + DEFENSE SPRINT (`10–15` Roles at Cathy's Energy & Pace — Lead with `#1` Gilead!):**
-    - **`#1` Locked Starter:** **Gilead Sciences (`Req R0055557`)** — *Manager, Supply Chain (Global Trade Compliance) - USA & Canada* (`Foster City CA ~10 mi`, Posted Dec 2, `136,340 – 176,440 USD`, customs clearance, ZERO duplicates — `https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Manager--Supply-Chain--Global-Trade-Compliance---USA---Canada_R0055557-1`)
+- **Day-32 Tuesday Weekday Sprint (2026-12-15 — `8+ / 10` CONFIRMED ACROSS `8` DISTINCT COMPANIES BEFORE 8:50 AM PST [`#267–#274` — HISTORIC `300+` UNIQUE TRACKED APPLICATIONS MILESTONE SMASHED!!] `303` Unique Tracked = `220` Active [`72.6%`], `83` Closed/Rejected/Cancelled! Note: Old Dec 2 Gilead `R0055557` & NVIDIA `JR2022635` closed; OpenAI enforces 1-app/month rolling cap [resets ~2027-01-08 after Dec 8 `#214`]. Next Tailored Resume: `Job211`)**:
+  267. **Oracle (NYSE: ORCL)** — *Supply-Demand Planner – Commodity and Memory* (`Job ID 353860`, Posted Dec 14, Santa Clara CA ~11 mi, 102.3K–209.5K USD + bonus/equity, Pure IC, reused `Job174` — applied **2026-12-15**, *Submitted*! Today's 1 Oracle/day complete!)
+  268. **Zoox (Amazon)** — *Strategic Sourcing Manager, Battery* (`ID a1e4ce53`, Foster City CA ~14 mi Hybrid, 137K–194K USD + Amazon RSUs, Pure IC, reused `Job175` — applied **2026-12-15**, *Submitted*! `Active: 6` at Zoox!)
+  269. **Samsara (NYSE: IOT)** — *Sr. Manager, Procure to Pay* (`ID 8351204`, 100% Remote CA, 117.04K–188.1K USD + equity, Pure IC, reused `Job199` — applied **2026-12-15**, *Submitted*! `Active: 1` at Samsara!)
+  270. **Lambda** — *Commodity Sourcing Manager – AI Infrastructure* (`ID f349200b`, San Jose Zanker ~13 mi Hybrid, 203K–271K USD + equity, Pure IC, reused `Job197` — applied **2026-12-15**, *Submitted*! **HISTORIC `300` UNIQUE TRACKED APPLICATIONS MILESTONE!!** `Active: 4` at Lambda!)
+  271. **Intuitive Surgical (NASDAQ: ISRG)** — *Senior Project Manager, PMO* (`Req JOB221854` / `744000166315259`, Sunnyvale CA ~9 mi Hybrid, Pure IC, reused `Job176` — applied **2026-12-15**, *Submitted*! `Active: 13` at Intuitive Surgical!)
+  272. **Cohere** — *Direct Strategic Sourcing Lead* (`ID 789f7d5f`, 100% Remote US, Pure IC reporting to Head of Procurement, reused `Job197` — applied **2026-12-15**, *Submitted*! `Active: 1` at Cohere!)
+  273. **Wing (Alphabet)** — *Staff Sourcing Manager* (`ID 8617189002`, Palo Alto CA 0 mi Hybrid, 220K–234K USD + Alphabet bonus/equity, Pure Staff IC, reused `Job175` — applied **2026-12-15**, *Submitted*! `Active: 1` at Wing!)
+  274. **Crusoe** — *Senior Strategic Sourcing Specialist* (`ID fa9563f2`, Sunnyvale CA ~9 mi, 110K–135K USD + bonus/RSUs, Pure IC, reused `Job197` — applied **2026-12-15**, *Submitted*! `Active: 2` at Crusoe!)
+  - **Biotech + Defense Focus Lanes:**
     - **Sunday Focus Lanes:** **Biotech / Pharma / MedTech** (`Gilead`, `Amgen`, `Genentech / Roche`, `Twist Bioscience SSF 8434611`, `Intuitive Surgical`, `Abbott`, `BioMarin`, `Illumina`, `Stryker`, `BridgeBio`, `Exelixis`, `Jazz Pharma`, `Natera`) + **Defense & Aerospace Primes** (`Northrop`, `BAE`, `RTX`, `General Dynamics`, `Leidos`, `GE Aerospace`, `L3Harris`)!
   - **Permanent Priority Company Watchlist (Added `2026-11-29` Per Cathy):** Actively watch **Zscaler**, **Tenstorrent**, and **South Bay Nuclear Energy (Oklo Santa Clara HQ, GE Vernova, Kairos Power, EPRI)** for all new Supply Chain, Logistics, Procurement, Sourcing, Contracts, and Operations openings!
   - **Verified 10-Role Monday Bench (`2026-11-30` — Live `HTTP 200`, Pure IC, ZERO Duplicates, ZERO Knockouts, Fire 1-by-1 When Cathy Says Ready — `Job119–Job128`):**
