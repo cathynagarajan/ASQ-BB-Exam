@@ -1520,3 +1520,8 @@
 
 ## Round 177 — Monday Dec 14 Measure Phase Set #2 (**HISTORIC `Q2,000` SMASHED!!**): **`10 / 10 = 100.0%` SECOND PERFECT SWEEP TONIGHT!!** (`Q1996–Q2005` — 2026-12-14 | **MONDAY `70`-QUESTION GRAND TOTAL: `63 / 70 = 90.0%`!!** | AUDITED LIFETIME: `2,282 / 2,805 = 81.4%` | TOTAL ATTEMPTED: `3,035`)
 - **Nailed Solo (`10/10` ✅):** `Q1996` (**`Hypergeometric` — FIXED!**), `Q1997` (**`Cp > Pp` — FIXED!**), `Q1998` (`RTY = 64.8%`), `Q1999` (`CLT SE = 2.0`), `Q2000` (**`#2,000`: `5,000 DPMO`!**), `Q2001` (`Empirical Rule 1-tail > Mean + 2 SD = 2.5%` — refreshed 3-step shortcut!), `Q2002` (`Box Plot fence = 70`), `Q2003` (`MSA Linearity`), `Q2004` (`Attribute MSA Kappa`), `Q2005` (`10-to-1 Gage Resolution = 0.01 mm`).
+
+
+## Round 178 — Tuesday Dec 15 Set `1 of 2`: Daily 10-Question Weak-Topic Warm-Up + Monday Re-Checks (`Q2006–Q2015` — 2026-12-15 | HONEST SOLO: `8 / 10 = 80.0%` | AUDITED LIFETIME: `2,290 / 2,815 = 81.3%` | TOTAL ATTEMPTED: `3,045`)
+- **Nailed Solo (`8/10` ✅):** `Q2006` (`Type I error / Producer's risk`), `Q2007` (**`16%` Empirical Rule 1-tail `+1 SD` — LOCKED IN!**), `Q2008` (`40%` Bayes 2-Machine twist), `Q2010` (**`Cp > Pp` — CONFIRMED!**), `Q2011` (`20` Combinations), `Q2012` (**`c-chart` Red-Pen Circles — CONFIRMED!**), `Q2014` (**`Groupthink` — CONFIRMED!**), `Q2015` (**`Hypergeometric` — CONFIRMED!**).
+- **Missed (`2/10` ❌ — Re-check in `Q2016–Q2025`!):** `Q2009` (computed `%Contribution = 4%` right, but picked `B` `"under 1% ideal"` instead of `D` **`"1% to 9% marginal"`** — watch AIAG `%Contribution <1% / 1%–9% / >9%` vs `%StudyVar <10% / 10%–30% / >30%`!) & `Q2013` (`Interrelationship Digraph` `Issue Y` `5 out, 1 in` = primary root driver, picked `B` `Issue X` `4 out, 4 in`).
