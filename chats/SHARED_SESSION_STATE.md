@@ -3,7 +3,7 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-12-15`
+- **Last Synced**: `2026-12-16`
 
 ---
 
@@ -388,6 +388,9 @@
   274. **Crusoe** — *Senior Strategic Sourcing Specialist* (`ID fa9563f2`, Sunnyvale CA ~9 mi, 110K–135K USD + bonus/RSUs, Pure IC, reused `Job197` — applied **2026-12-15**, *Submitted*! `Active: 2` at Crusoe!)
   275. **Block (NYSE: XYZ)** — *Senior Sourcing Security Assurance Analyst* (`ID 5480508008`, Bay Area CA Flexible, 188.1K–282.1K USD + equity, Pure IC, reused `Job192` — applied **2026-12-15**, *Submitted*! `Active: 1` at Block!)
   276. **Fireworks AI** — *Contracts Manager* (`ID 48970d9f`, San Mateo CA ~15 mi Hybrid, 250K–300K USD + equity, Pure IC, reused `Job203` — applied **2026-12-15**, *Submitted*! `Active: 1` at Fireworks AI! **`10 / 10` TUESDAY SPRINT COMPLETE!!**)
+- **Day-33 Wednesday Weekday Sprint (2026-12-16 — `2 / 10` IN PROGRESS [`#277–#278`], `307` Unique Tracked = `222` Active [`72.3%`], `85` Closed/Rejected/Cancelled! Skipped zero-fake-news: Pure Storage `8431634` [deep SAP MM/PP MDM config]. Next Tailored Resume: `Job211`)**:
+  277. **Oracle (NYSE: ORCL)** — *Strategic Supply Planner – Data Center* (`Job ID 343675`, Posted Dec 14, Santa Clara CA ~11 mi, 102.3K–209.5K+ USD + bonus/equity, Pure IC, reused `Job174` — applied **2026-12-16**, *Submitted*! Today's 1 Oracle/day complete!)
+  278. **Cerebras Systems (NASDAQ: CBRS)** — *Principal Ops Planning TPM* (`ID 08b0f578`, Posted Dec 16, Sunnyvale CA ~9 mi, 224K–315K USD + equity, Pure IC, reused `Job209` — applied **2026-12-16**, *Submitted*! `Active: 3` at Cerebras!)
   - **Biotech + Defense Focus Lanes:**
     - **Sunday Focus Lanes:** **Biotech / Pharma / MedTech** (`Gilead`, `Amgen`, `Genentech / Roche`, `Twist Bioscience SSF 8434611`, `Intuitive Surgical`, `Abbott`, `BioMarin`, `Illumina`, `Stryker`, `BridgeBio`, `Exelixis`, `Jazz Pharma`, `Natera`) + **Defense & Aerospace Primes** (`Northrop`, `BAE`, `RTX`, `General Dynamics`, `Leidos`, `GE Aerospace`, `L3Harris`)!
   - **Permanent Priority Company Watchlist (Added `2026-11-29` Per Cathy):** Actively watch **Zscaler**, **Tenstorrent**, and **South Bay Nuclear Energy (Oklo Santa Clara HQ, GE Vernova, Kairos Power, EPRI)** for all new Supply Chain, Logistics, Procurement, Sourcing, Contracts, and Operations openings!
