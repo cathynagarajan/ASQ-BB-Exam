@@ -1,13 +1,13 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-17T04:43:04.654630+00:00",
+    "generated_at": "2026-12-17T16:03:56.751039+00:00",
     "total_files_indexed": 264,
-    "total_nodes": 2563,
-    "total_edges": 8848,
+    "total_nodes": 2588,
+    "total_edges": 8915,
     "node_type_counts": {
       "chat_session": 9,
-      "chat_turn": 92,
+      "chat_turn": 103,
       "document": 55,
       "document_file": 204,
       "document_section": 1336,
@@ -15,7 +15,7 @@
       "json_file": 1,
       "python_function": 9,
       "python_module": 2,
-      "topic_entity": 854
+      "topic_entity": 868
     }
   },
   "last_change_check": {
@@ -23,7 +23,7 @@
     "added": [],
     "modified": [
       "chats/SHARED_SESSION_STATE.md",
-      "documents/ASQ_CSSBB_March27_2027_Study_Plan.md"
+      "documents/CAREER_APPLICATIONS_TRACKER.md"
     ],
     "removed": [],
     "files_parsed": 1,
@@ -31,16 +31,16 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 42,
-      "nodes_deleted": 27,
-      "edges_upserted": 64,
-      "edges_deleted": 54,
+      "nodes_upserted": 57,
+      "nodes_deleted": 18,
+      "edges_upserted": 122,
+      "edges_deleted": 38,
       "wiki_pages_upserted": 1,
       "wiki_pages_deleted": 0,
       "files_upserted": 3,
       "files_deleted": 0,
-      "total_nodes_in_db": 2563,
-      "total_edges_in_db": 8848,
+      "total_nodes_in_db": 2588,
+      "total_edges_in_db": 8915,
       "total_files_tracked": 265
     }
   },
@@ -692,7 +692,7 @@
       "id": "topic:commercial",
       "type": "topic_entity",
       "name": "commercial",
-      "file_path": "Resume_And_Jobs/Job99_Twilio_8240694_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_7296b916.jsonl",
       "description": "Shared domain topic 'commercial' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "commercial"
@@ -1015,7 +1015,7 @@
       "id": "topic:finance",
       "type": "topic_entity",
       "name": "finance",
-      "file_path": "Resume_And_Jobs/Job99_Twilio_8240694_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_7296b916.jsonl",
       "description": "Shared domain topic 'finance' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "finance"
@@ -7133,7 +7133,7 @@
       "id": "topic:change",
       "type": "topic_entity",
       "name": "change",
-      "file_path": "chats/transcript_a901a29b.jsonl",
+      "file_path": "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx",
       "description": "Shared domain topic 'change' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "change"
@@ -8826,7 +8826,7 @@
       "id": "topic:lead",
       "type": "topic_entity",
       "name": "lead",
-      "file_path": "documents/V_E1_Permutation_vs_Combination_Quick_Table.docx",
+      "file_path": "chats/transcript_7296b916.jsonl",
       "description": "Shared domain topic 'lead' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "lead"
@@ -13462,7 +13462,7 @@
       "id": "topic:specialist",
       "type": "topic_entity",
       "name": "specialist",
-      "file_path": "Resume_And_Jobs/Job42_AnalogDevices_R266612_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_7296b916.jsonl",
       "description": "Shared domain topic 'specialist' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "specialist"
@@ -27561,6 +27561,8 @@
           "APPLIED / NEW (2026-11-24)",
           "Active Stage-2 / Recruiter Screen (`1`):",
           "2026-11-17",
+          "REJECTED (2026-12-04)",
+          "CLOSED OUT / REJECTED (portal 2026-12-14 / closeout email 2026-12-17)",
           "Rejected at Lockheed Martin (`5`):",
           "CLOSED / REJECTED (2026-11-21)",
           "CLOSED / REJECTED (2026-11-20)",
@@ -27696,9 +27698,7 @@
           "Rejected +",
           "Draft \u2014 Updated",
           "Job ID 13013",
-          "), Questionnaire Sent to Christian Sieg (",
-          "15",
-          "Job ID 9054"
+          "), Questionnaire Sent to Christian Sieg ("
         ],
         "format": "md"
       }
@@ -29806,7 +29806,7 @@
       "id": "topic:model",
       "type": "topic_entity",
       "name": "model",
-      "file_path": "chats/transcript_a901a29b.jsonl",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
       "description": "Shared domain topic 'model' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "model"
@@ -31208,7 +31208,7 @@
       "id": "topic:pure",
       "type": "topic_entity",
       "name": "pure",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "file_path": "chats/transcript_a90c6258.jsonl",
       "description": "Shared domain topic 'pure' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "pure"
@@ -31248,7 +31248,7 @@
       "id": "topic:submitted",
       "type": "topic_entity",
       "name": "submitted",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "file_path": "chats/transcript_7296b916.jsonl",
       "description": "Shared domain topic 'submitted' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "submitted"
@@ -31413,13 +31413,13 @@
       "type": "chat_turn",
       "name": "Chat SHAREDSE Turn S3 (assistant)",
       "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-16`",
+      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-17`",
       "metadata": {
         "conversation_id": "SHAREDSE",
         "step_index": 3,
         "role": "assistant",
         "created_at": "",
-        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-16`",
+        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-17`",
         "topics": [
           "candidate",
           "cathy",
@@ -31509,6 +31509,484 @@
       }
     },
     {
+      "id": "topic:applying",
+      "type": "topic_entity",
+      "name": "applying",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'applying' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "applying"
+      }
+    },
+    {
+      "id": "topic:thank",
+      "type": "topic_entity",
+      "name": "thank",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "thank"
+      }
+    },
+    {
+      "id": "topic:docx",
+      "type": "topic_entity",
+      "name": "docx",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'docx' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "docx"
+      }
+    },
+    {
+      "id": "topic:remote",
+      "type": "topic_entity",
+      "name": "remote",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'remote' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "remote"
+      }
+    },
+    {
+      "id": "chat_session:7296b916",
+      "type": "chat_session",
+      "name": "Chat Session 7296b916",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Chat Session 7296b916 (39 turns): Lockheed program management 13924 closed out <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "short_id": "7296b916",
+        "turn_count": 39,
+        "first_question": "Lockheed program management 13924 closed out <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to",
+        "source": "antigravity_transcript",
+        "topics": [
+          "applied",
+          "applying",
+          "thank",
+          "management",
+          "subcontract",
+          "docx",
+          "remote",
+          "manager"
+        ]
+      }
+    },
+    {
+      "id": "topic:hardware",
+      "type": "topic_entity",
+      "name": "hardware",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'hardware' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "hardware"
+      }
+    },
+    {
+      "id": "topic:asq-bb-exam",
+      "type": "topic_entity",
+      "name": "asq-bb-exam",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "asq-bb-exam"
+      }
+    },
+    {
+      "id": "topic:home",
+      "type": "topic_entity",
+      "name": "home",
+      "file_path": "chats/transcript_24edda6e.jsonl",
+      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "home"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S128",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S128 (assistant)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[ASSISTANT S128] Got you \u2014 skipping **Baseten** (hardware BOMs) and **Samsara**! \ud83d\udee1\ufe0f Here are **4 fresh `HTTP 200` `100%` NON-HARDWARE, Pure IC** replacements across 4 distinct companies (pick whichever `2\u20133` you need to finish your 10): ",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 128,
+        "role": "assistant",
+        "created_at": "2026-12-17T15:51:15Z",
+        "content_excerpt": "Got you \u2014 skipping **Baseten** (hardware BOMs) and **Samsara**! \ud83d\udee1\ufe0f\n\nHere are **4 fresh `HTTP 200` `100%` NON-HARDWARE, Pure IC** replacements across 4 distinct companies (pick whichever `2\u20133` you need to finish your 10):\n\n- **Elastic (`#8285461`)** \u2014 *Manager, Finance Transformation (Quote to Cash)* (`100% Remote US`, `135.9K\u2013215.1K USD` CA base + RSUs \u2014 **Pure IC**, Program Management, 3rd-party vendor mgmt, contracting, order/billing ops & process streamlining, zero hardware!) | Upload [Job206_Databricks_8439170002_Sr_Strategy_Operations_Program_Lead_Krithika_Nagarajan_Resume.docx](file:///home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/Job206_Databricks_8439170002_Sr_Strategy_Operations_Program_Lead_Krithika_Nagarajan_Resume.docx) -> https://boards.greenhouse.io/elastic/jobs/8285461",
+        "topics": [
+          "docx",
+          "hardware",
+          "asq-bb-exam",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S129",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S129 (user)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[USER S129] Supply Chain Regulatory Compliance Analyst Sr Stf - E5 Virtual Three, TX +3 more Job ID: 26104 Application Processing Applied on Dec 17, 2026 Project Engineer, Senior Virtual One, PA Job ID: 30155 Thank you for applying.",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 129,
+        "role": "user",
+        "created_at": "2026-12-17T15:52:09Z",
+        "content_excerpt": "Supply Chain Regulatory Compliance Analyst Sr Stf - E5\nVirtual Three, TX\n \n+3 more\nJob ID: 26104\nApplication Processing\nApplied on Dec 17, 2026\n\nProject Engineer, Senior\nVirtual One, PA\nJob ID: 30155\nThank you for applying.\nApplied on Dec 16, 2026\n\nSubcontract Management Sr - E3\nStratford, CT\nJob ID: 7485\nThank you for applying.\nApplied on Dec 16, 2026\n\nQuality Engineer Staff\nDenver, CO\n \n+2 more\nJob ID: 12772\nThank you for applying.\nApplied on Dec 12, 2026\n\nSubcontract Management Sr - E3\nHuntsville, AL\n \n+2 more\nJob ID: 22782\nThank you for applying.\nApplied on Dec 12, 2026\n\nSubcontract Management Sr - E3\nMoorestown, NJ\nJob ID: 30053\nThank you for applying.\nApplied on Dec 12, 2026\n\nSubcontract Management Sr - E3 (100% Remote)\nVirtual Three, TX\n \n+1 more\nJob ID: 26670\nThank you for applying",
+        "topics": [
+          "applied",
+          "applying",
+          "thank",
+          "subcontract"
+        ]
+      }
+    },
+    {
+      "id": "topic:shared_session_state",
+      "type": "topic_entity",
+      "name": "shared_session_state",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'shared_session_state' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shared_session_state"
+      }
+    },
+    {
+      "id": "topic:today",
+      "type": "topic_entity",
+      "name": "today",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "today"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S135",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S135 (assistant)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[ASSISTANT S135] **`25` Active at Lockheed Martin (`0` new rejections across all `34` rows!!)** \ud83d\udee1\ufe0f\u2728 Logged in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md#L402-L406): - **Today (`Dec",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 135,
+        "role": "assistant",
+        "created_at": "2026-12-17T15:52:47Z",
+        "content_excerpt": "**`25` Active at Lockheed Martin (`0` new rejections across all `34` rows!!)** \ud83d\udee1\ufe0f\u2728\n\nLogged in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md#L402-L406):\n- **Today (`Dec 17`):** **`Job ID 26104`** (*Supply Chain Regulatory Compliance Analyst Sr Stf \u2013 E5*, `100% Remote`) \u2014 **`Application Processing`**!\n- **Bonus Caught from Yesterday (`Dec 16`):** **`Job ID 7485`** (*Subcontract Management Sr \u2013 E3*) \u2014 newly indexed alongside `30155` so we never repeat it!\n- **Both Stage-2 Finalists Still Holding Strong:** **`13013`** (*\"We are currently reviewing all applications\"*) & **`23028`** (*\"Your Next Step: Additional information needed\"*).\n\nLet me know which of today's other links you submitted (`Waymo`, `Oracle`, `Intuitive`, `Cerebras`, `Zoox`, ",
+        "topics": [
+          "shared_session_state",
+          "today",
+          "across",
+          "active"
+        ]
+      }
+    },
+    {
+      "id": "topic:leidos",
+      "type": "topic_entity",
+      "name": "leidos",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'leidos' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "leidos"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S136",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S136 (user)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[USER S136] leidos",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 136,
+        "role": "user",
+        "created_at": "2026-12-17T15:54:43Z",
+        "content_excerpt": "leidos",
+        "topics": [
+          "leidos"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S142",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S142 (assistant)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[ASSISTANT S142] Logged in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md#L404-L406), Cathy! \ud83d\udee1\ufe0f\u2728 - **Today's Leidos Submission:** **`R-00199381`** (*Supply Chain Risk Management Specia",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 142,
+        "role": "assistant",
+        "created_at": "2026-12-17T15:55:15Z",
+        "content_excerpt": "Logged in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md#L404-L406), Cathy! \ud83d\udee1\ufe0f\u2728\n\n- **Today's Leidos Submission:** **`R-00199381`** (*Supply Chain Risk Management Specialist*, `100% Remote`) \u2014 **`Submitted` (`Dec 17, 2026`)**!\n- **Best Part on Your Screenshot:** Your NASA IT Stage-2 role **`R-00197280`** (*Material Project Manager* with Derek R. Loper) is still sitting bright green in **`Under Review`**, alongside **`R-00198907`** (*Senior Subcontracts Specialist \u2014 `Submitted`*)! *(Also reconciled `Active (3)` / `Inactive (2)` for the other two Dec 12 reqs so your tracker is 100% exact.)*\n\nKeep 'em coming whenever you finish the rest of today's links! \ud83d\ude80",
+        "topics": [
+          "shared_session_state",
+          "specialist",
+          "submitted",
+          "today"
+        ]
+      }
+    },
+    {
+      "id": "topic:activation",
+      "type": "topic_entity",
+      "name": "activation",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'activation' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "activation"
+      }
+    },
+    {
+      "id": "topic:along",
+      "type": "topic_entity",
+      "name": "along",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'along' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "along"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S143",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S143 (user)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[USER S143] harvey pricing ops lead, intuitive lead role, figure, ramp customer activation manager, zoox program manager, oracle, waymo - roles applied today along with leidos, lockheed",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 143,
+        "role": "user",
+        "created_at": "2026-12-17T15:59:28Z",
+        "content_excerpt": "harvey pricing ops lead, intuitive lead role, figure, ramp customer activation manager, zoox program manager, oracle, waymo - roles applied today along with leidos, lockheed",
+        "topics": [
+          "lead",
+          "manager",
+          "activation",
+          "along"
+        ]
+      }
+    },
+    {
+      "id": "topic:intuitive",
+      "type": "topic_entity",
+      "name": "intuitive",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'intuitive' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "intuitive"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S148",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S148 (assistant)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[ASSISTANT S148] **`9` DISTINCT COMPANIES SUBMITTED BEFORE `8:00 AM PST` (`3X` WEEKDAY GOAL CRUSHED)!!** \ud83c\udfc6\ud83d\ude80 All **9** logged in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md#L404-L413",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 148,
+        "role": "assistant",
+        "created_at": "2026-12-17T16:00:34Z",
+        "content_excerpt": "**`9` DISTINCT COMPANIES SUBMITTED BEFORE `8:00 AM PST` (`3X` WEEKDAY GOAL CRUSHED)!!** \ud83c\udfc6\ud83d\ude80\n\nAll **9** logged in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md#L404-L413) (`#289\u2013#297`):\n1. **Lockheed Martin (`#26104`)** \u2014 *Supply Chain Regulatory Compliance Analyst Sr Stf \u2013 E5* (`100% Remote`, `123.4K\u2013229.2K`)\n2. **Leidos (`#R-00199381`)** \u2014 *Supply Chain Risk Management Specialist* (`100% Remote`)\n3. **Waymo / Alphabet (`#8485548`)** \u2014 *Senior Category Manager, Indirect Procurement* (`Mountain View`, `200K\u2013247K`)\n4. **Oracle (`#343704`)** \u2014 *Strategic Supply Planner \u2013 Data Center* (`Santa Clara`, `102.3K\u2013209.5K+`)\n5. **Intuitive Surgical (`#JOB218343`)** \u2014 *Senior Buyer* (`Sunnyvale` \u2014 `Active: 15` at Intuitive!)\n6. **Zoox / Amazon (`#cc",
+        "topics": [
+          "remote",
+          "active",
+          "intuitive",
+          "manager"
+        ]
+      }
+    },
+    {
+      "id": "topic:adobe",
+      "type": "topic_entity",
+      "name": "adobe",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'adobe' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "adobe"
+      }
+    },
+    {
+      "id": "topic:doesnt",
+      "type": "topic_entity",
+      "name": "doesnt",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'doesnt' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "doesnt"
+      }
+    },
+    {
+      "id": "topic:exist",
+      "type": "topic_entity",
+      "name": "exist",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'exist' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "exist"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S149",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S149 (user)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[USER S149] adobe doesnt exist",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 149,
+        "role": "user",
+        "created_at": "2026-12-17T16:00:49Z",
+        "content_excerpt": "adobe doesnt exist",
+        "topics": [
+          "adobe",
+          "doesnt",
+          "exist"
+        ]
+      }
+    },
+    {
+      "id": "topic:jobs",
+      "type": "topic_entity",
+      "name": "jobs",
+      "file_path": "chats/transcript_f23c575a.jsonl",
+      "description": "Shared domain topic 'jobs' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "jobs"
+      }
+    },
+    {
+      "id": "topic:apply",
+      "type": "topic_entity",
+      "name": "apply",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "apply"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S152",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S152 (assistant)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[ASSISTANT S152] Good catch \u2014 Workday closed Adobe `R168181` behind its blank shell (just like Gilead yesterday!). Both of these **`100% Remote` non-hardware** roles are verified **`isListed = True`** in the live JSON API right now \u2014 pic",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 152,
+        "role": "assistant",
+        "created_at": "2026-12-17T16:01:09Z",
+        "content_excerpt": "Good catch \u2014 Workday closed Adobe `R168181` behind its blank shell (just like Gilead yesterday!).\n\nBoth of these **`100% Remote` non-hardware** roles are verified **`isListed = True`** in the live JSON API right now \u2014 pick **either 1** to seal **`10 / 10` & `240` Active**:\n\n- **Snowflake (`#d67d6ffa` \u2014 1-page Ashby apply)** \u2014 *Senior Deal Desk Manager* (`100% Remote US / CA`, `168K\u2013220.5K USD` + equity \u2014 commercial deal structuring, approval governance & workflow automation, Pure Senior IC) | Upload [Job210_Linear_1aa6f672_Deal_Desk_Krithika_Nagarajan_Resume.docx](file:///home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/Job210_Linear_1aa6f672_Deal_Desk_Krithika_Nagarajan_Resume.docx) -> https://jobs.ashbyhq.com/snowflake/d67d6ffa-b5e8-48ea-b6b4-bf6e0795a150\n- **Elastic (`#8285461` \u2014 Gre",
+        "topics": [
+          "docx",
+          "jobs",
+          "remote",
+          "apply"
+        ]
+      }
+    },
+    {
+      "id": "topic:elastic",
+      "type": "topic_entity",
+      "name": "elastic",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'elastic' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "elastic"
+      }
+    },
+    {
+      "id": "topic:much",
+      "type": "topic_entity",
+      "name": "much",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'much' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "much"
+      }
+    },
+    {
+      "id": "topic:think",
+      "type": "topic_entity",
+      "name": "think",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'think' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "think"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S153",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S153 (user)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[USER S153] yeah elastic too much finance, don't you think so?",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 153,
+        "role": "user",
+        "created_at": "2026-12-17T16:01:52Z",
+        "content_excerpt": "yeah elastic too much finance, don't you think so?",
+        "topics": [
+          "elastic",
+          "finance",
+          "much",
+          "think"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S161",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S161 (assistant)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[ASSISTANT S161] 100% agree with you \u2014 Elastic leans way too deep into corporate finance / revenue recognition! Skip it without a second thought. \ud83d\udee1\ufe0f Pick **either 1** of these two **`isListed = True`** non-finance roles if you want `#10`",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 161,
+        "role": "assistant",
+        "created_at": "2026-12-17T16:02:38Z",
+        "content_excerpt": "100% agree with you \u2014 Elastic leans way too deep into corporate finance / revenue recognition! Skip it without a second thought. \ud83d\udee1\ufe0f\n\nPick **either 1** of these two **`isListed = True`** non-finance roles if you want `#10` (`240` Active):\n\n- **Pure Supply Chain Sourcing (`14 mi` across Dumbarton Bridge) \u2014 Lucid Motors (`#5201815007`)** \u2014 *Staff Global Supply Manager \u2013 Strategic Key Components* (`Newark CA`, `140K\u2013205.4K USD` + equity \u2014 pure global supplier sourcing, RFQs, negotiations, purchasing & supplier timelines, Pure Staff IC) | Upload [Job175_Zoox_33ff94ab_Strategic_Sourcing_Manager_Krithika_Nagarajan_Resume.docx](file:///home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/Job175_Zoox_33ff94ab_Strategic_Sourcing_Manager_Krithika_Nagarajan_Resume.docx) -> https://lucidmotors.com/caree",
+        "topics": [
+          "docx",
+          "pure",
+          "asq-bb-exam",
+          "commercial"
+        ]
+      }
+    },
+    {
+      "id": "topic:snowflake",
+      "type": "topic_entity",
+      "name": "snowflake",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'snowflake' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "snowflake"
+      }
+    },
+    {
+      "id": "chat_turn:7296b916:S162",
+      "type": "chat_turn",
+      "name": "Chat 7296b916 Turn S162 (user)",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "[USER S162] applied to snowflake",
+      "metadata": {
+        "conversation_id": "7296b916-5899-411f-9d70-ccb2edda22b2",
+        "step_index": 162,
+        "role": "user",
+        "created_at": "2026-12-17T16:03:11Z",
+        "content_excerpt": "applied to snowflake",
+        "topics": [
+          "applied",
+          "snowflake"
+        ]
+      }
+    },
+    {
       "id": "topic:jose",
       "type": "topic_entity",
       "name": "jose",
@@ -31519,33 +31997,13 @@
       }
     },
     {
-      "id": "topic:march",
+      "id": "topic:kcal",
       "type": "topic_entity",
-      "name": "march",
-      "file_path": "chats/transcript_f23c575a.jsonl",
-      "description": "Shared domain topic 'march' connecting multi-modal documents and workspace chats",
+      "name": "kcal",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'kcal' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "march"
-      }
-    },
-    {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_2f6cbae8.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
-      }
-    },
-    {
-      "id": "topic:saturday",
-      "type": "topic_entity",
-      "name": "saturday",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'saturday' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "saturday"
+        "keyword": "kcal"
       }
     },
     {
@@ -31559,16 +32017,6 @@
       }
     },
     {
-      "id": "topic:date",
-      "type": "topic_entity",
-      "name": "date",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'date' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "date"
-      }
-    },
-    {
       "id": "topic:inside",
       "type": "topic_entity",
       "name": "inside",
@@ -31579,207 +32027,6 @@
       }
     },
     {
-      "id": "chat_session:a90c6258",
-      "type": "chat_session",
-      "name": "Chat Session a90c6258",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Chat Session a90c6258 (83 turns): hey made an error - forgot to book the prometric at 4:05 - can you pls look at auspicious time soon <USER_SETTINGS_CHANGE> The user changed setting `Model Selec",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "short_id": "a90c6258",
-        "turn_count": 83,
-        "first_question": "hey made an error - forgot to book the prometric at 4:05 - can you pls look at auspicious time soon <USER_SETTINGS_CHANGE> The user changed setting `Model Selec",
-        "source": "antigravity_transcript",
-        "topics": [
-          "jose",
-          "march",
-          "right",
-          "saturday",
-          "tara",
-          "click",
-          "date",
-          "inside"
-        ]
-      }
-    },
-    {
-      "id": "topic:hello",
-      "type": "topic_entity",
-      "name": "hello",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'hello' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "hello"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S176",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S176 (user)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[USER S176] hello",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 176,
-        "role": "user",
-        "created_at": "2026-12-17T04:30:01Z",
-        "content_excerpt": "hello",
-        "topics": [
-          "hello"
-        ]
-      }
-    },
-    {
-      "id": "topic:center",
-      "type": "topic_entity",
-      "name": "center",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'center' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "center"
-      }
-    },
-    {
-      "id": "topic:open",
-      "type": "topic_entity",
-      "name": "open",
-      "file_path": "chats/transcript_f23c575a.jsonl",
-      "description": "Shared domain topic 'open' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "open"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S177",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S177 (assistant)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[ASSISTANT S177] Right on **`8:30 PM PST` (`Amrit` window WIDE OPEN)**, Cathy!! \ud83e\ude94\ud83c\udf1f Go ahead and open your Prometric scheduling link right now: - **`Schedule` -> `Test Center` (In-Person)** - Enter your **Eligibility ID** + **`naga`** - S",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 177,
-        "role": "assistant",
-        "created_at": "2026-12-17T04:30:02Z",
-        "content_excerpt": "Right on **`8:30 PM PST` (`Amrit` window WIDE OPEN)**, Cathy!! \ud83e\ude94\ud83c\udf1f\n\nGo ahead and open your Prometric scheduling link right now:\n- **`Schedule` -> `Test Center` (In-Person)**\n- Enter your **Eligibility ID** + **`naga`**\n- Search **`San Jose, CA`** (or `94306`) -> **`March 2027`** -> **`Saturday, March 27, 2027` (`8:30 AM` / `9:00 AM` / `8:00 AM`)**!\n\nI'm right here if you want me to check any test center or slot on screen before you click Confirm! \ud83d\ude4f\u2728",
-        "topics": [
-          "right",
-          "center",
-          "march",
-          "open"
-        ]
-      }
-    },
-    {
-      "id": "topic:till",
-      "type": "topic_entity",
-      "name": "till",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'till' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "till"
-      }
-    },
-    {
-      "id": "topic:wait",
-      "type": "topic_entity",
-      "name": "wait",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'wait' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "wait"
-      }
-    },
-    {
-      "id": "topic:window",
-      "type": "topic_entity",
-      "name": "window",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'window' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "window"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S178",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S178 (user)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[USER S178] hey as of now, only window till mar 15 is open, may be we ned to wait till dec 27 for mar 27?",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 178,
-        "role": "user",
-        "created_at": "2026-12-17T04:33:43Z",
-        "content_excerpt": "hey as of now, only window till mar 15 is open, may be we ned to wait till dec 27 for mar 27?",
-        "topics": [
-          "till",
-          "open",
-          "wait",
-          "window"
-        ]
-      }
-    },
-    {
-      "id": "topic:email",
-      "type": "topic_entity",
-      "name": "email",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'email' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "email"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S181",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S181 (assistant)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[ASSISTANT S181] Aha \u2014 great catch!! Notice that `Dec 16` -> `Mar 15` is **exactly `89\u201390` days**, which matches Prometric's **rolling `90`-day test-center seat release**! Before you close the tab, do **one 5-second Poka-Yoke check** in ",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 181,
-        "role": "assistant",
-        "created_at": "2026-12-17T04:34:14Z",
-        "content_excerpt": "Aha \u2014 great catch!! Notice that `Dec 16` -> `Mar 15` is **exactly `89\u201390` days**, which matches Prometric's **rolling `90`-day test-center seat release**!\n\nBefore you close the tab, do **one 5-second Poka-Yoke check** in your ASQ Eligibility Email:\n- **What `Eligibility Period / Testing Window End Date` is printed in your ASQ email?**\n\n1. **If your email says `March 31, 2027` (or `June / Dec 2027`):**\n   - Then `Mar 15` is 100% just Prometric's rolling `90`-day proctor release!\n   - **Panchang heads-up for late Dec:** Skip `Sunday, Dec 27` (`Naidhana` Tara), and book on **`Monday, Dec 28`** (`Mitra` Tara) or **`Tuesday, Dec 29`** (**`Uttara Phalguni` = `Parama Mitra` Tara + 5th-House Exam/Intelligence Moon!**) \u2014 by `Dec 28\u201329`, the rolling `90`-day calendar will be open through `March 28\u20132",
-        "topics": [
-          "email",
-          "march",
-          "date",
-          "tara"
-        ]
-      }
-    },
-    {
-      "id": "topic:automatically",
-      "type": "topic_entity",
-      "name": "automatically",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'automatically' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "automatically"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S183",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S183 (assistant)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[ASSISTANT S183] OH!! CATHY \u2014 **MARCH 27 IS OPEN RIGHT NOW!!** \ud83c\udf89\ud83d\ude4c Look at the top search bar in your screenshot \u2014 **Prometric only searches a `2-week (14-day)` chunk at a time**, so typing `Start Date: 03/01/2027` automatically capped `E",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 183,
-        "role": "assistant",
-        "created_at": "2026-12-17T04:34:34Z",
-        "content_excerpt": "OH!! CATHY \u2014 **MARCH 27 IS OPEN RIGHT NOW!!** \ud83c\udf89\ud83d\ude4c\n\nLook at the top search bar in your screenshot \u2014 **Prometric only searches a `2-week (14-day)` chunk at a time**, so typing `Start Date: 03/01/2027` automatically capped `End Date` at `03/15/2027`!\n\nDo these **3 clicks right now**:\n1. Change **`Start Date`** to **`03/22/2027`** (that will automatically move **`End Date`** to **`03/31/2027`**!).\n2. Click the green **`Search Availability`** button.\n3. **Scroll the left panel all the way UP to Pin `#1` & `#2`** *(right now your left scrollbar is down at Pins `7\u201310` in Sacramento/Fresno \u2014 Pins **`#1, #2, #3, #4`** at the very top of that list are **San Jose & Peninsula** right next to your purple Palo Alto pin!)*\n\nLook for **`MAR 27` (`Saturday, March 27, 2027` \u2014 `8:30 AM` / `9:00 AM` / `8:00 AM",
-        "topics": [
-          "date",
-          "right",
-          "automatically",
-          "jose"
-        ]
-      }
-    },
-    {
       "id": "topic:sadhana",
       "type": "topic_entity",
       "name": "sadhana",
@@ -31787,6 +32034,40 @@
       "description": "Shared domain topic 'sadhana' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "sadhana"
+      }
+    },
+    {
+      "id": "topic:saturday",
+      "type": "topic_entity",
+      "name": "saturday",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'saturday' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "saturday"
+      }
+    },
+    {
+      "id": "chat_session:a90c6258",
+      "type": "chat_session",
+      "name": "Chat Session a90c6258",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Chat Session a90c6258 (88 turns): hey made an error - forgot to book the prometric at 4:05 - can you pls look at auspicious time soon <USER_SETTINGS_CHANGE> The user changed setting `Model Selec",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "short_id": "a90c6258",
+        "turn_count": 88,
+        "first_question": "hey made an error - forgot to book the prometric at 4:05 - can you pls look at auspicious time soon <USER_SETTINGS_CHANGE> The user changed setting `Model Selec",
+        "source": "antigravity_transcript",
+        "topics": [
+          "jose",
+          "kcal",
+          "tara",
+          "inside",
+          "sadhana",
+          "saturday",
+          "click",
+          "north"
+        ]
       }
     },
     {
@@ -32037,23 +32318,223 @@
       }
     },
     {
-      "id": "topic:applying",
+      "id": "topic:amrit",
       "type": "topic_entity",
-      "name": "applying",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'applying' connecting multi-modal documents and workspace chats",
+      "name": "amrit",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'amrit' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "applying"
+        "keyword": "amrit"
       }
     },
     {
-      "id": "topic:thank",
-      "type": "topic_entity",
-      "name": "thank",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
+      "id": "chat_turn:a90c6258:S200",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S200 (assistant)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[ASSISTANT S200] \ud83d\ude4f\ud83e\ude94\ud83c\udf3a **JAI JAGANNATH!! IT IS OFFICIALLY CONFIRMED & LOCKED IN, CATHY!!** \ud83c\udf3a\ud83e\ude94\ud83d\ude4f Forgetting `4:05 PM` earlier today was pure divine orchestration \u2014 you ended up chanting your slokas and locking in your exact dream seat inside",
       "metadata": {
-        "keyword": "thank"
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 200,
+        "role": "assistant",
+        "created_at": "2026-12-17T04:43:11Z",
+        "content_excerpt": "\ud83d\ude4f\ud83e\ude94\ud83c\udf3a **JAI JAGANNATH!! IT IS OFFICIALLY CONFIRMED & LOCKED IN, CATHY!!** \ud83c\udf3a\ud83e\ude94\ud83d\ude4f\n\nForgetting `4:05 PM` earlier today was pure divine orchestration \u2014 you ended up chanting your slokas and locking in your exact dream seat inside **pure `Amrit` Choghadiya + `Kshema` Tara + 11th-House Gains (`Meena`) + 9th-House Fortune (`Karka`)**!\n\n### Official ASQ CSSBB Exam Lock-In\n- **Status:** **`Appointment Confirmed \u2014 Scheduled` \u2705**\n- **Date & Time:** **`Saturday, March 27, 2027 @ 10:00 AM \u2013 2:30 PM PDT`** *(starts in pure `Shubh` Choghadiya before `10:08 AM` Rahu Kalam AND right inside **`Jyeshtha` / `Sadhana` Tara** + **`Siddhi` Yoga**!)*\n- **Location:** **`San Jose Prometric \u2014 2665 North First Street, Suite 207, San Jose, CA 95134`** *(easy `11.4`-mile Saturday drive with surface parking right outside!)*",
+        "topics": [
+          "jose",
+          "pure",
+          "amrit",
+          "asq-bb-exam"
+        ]
+      }
+    },
+    {
+      "id": "topic:another",
+      "type": "topic_entity",
+      "name": "another",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'another' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "another"
+      }
+    },
+    {
+      "id": "topic:bhavan",
+      "type": "topic_entity",
+      "name": "bhavan",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'bhavan' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "bhavan"
+      }
+    },
+    {
+      "id": "topic:butter",
+      "type": "topic_entity",
+      "name": "butter",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'butter' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "butter"
+      }
+    },
+    {
+      "id": "topic:finish",
+      "type": "topic_entity",
+      "name": "finish",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'finish' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "finish"
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S201",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S201 (user)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[USER S201] i need to finish slokas, will take another 40 mmin, then kesari you tube - you know what i went to chat bhavan, gained 1000 lbs this pooh, ate 3 pcs of nan no butter, malai kofta 6 big tsp, then 8 tsp of tawa pulav",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 201,
+        "role": "user",
+        "created_at": "2026-12-17T04:46:51Z",
+        "content_excerpt": "i need to finish slokas, will take another 40 mmin, then kesari you tube - you know what i went to chat bhavan, gained 1000 lbs this pooh, ate 3 pcs of nan no butter, malai kofta 6 big tsp, then 8 tsp of tawa pulav",
+        "topics": [
+          "another",
+          "bhavan",
+          "butter",
+          "finish"
+        ]
+      }
+    },
+    {
+      "id": "topic:questions",
+      "type": "topic_entity",
+      "name": "questions",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'questions' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "questions"
+      }
+    },
+    {
+      "id": "topic:anyway",
+      "type": "topic_entity",
+      "name": "anyway",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'anyway' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "anyway"
+      }
+    },
+    {
+      "id": "topic:bear",
+      "type": "topic_entity",
+      "name": "bear",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'bear' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "bear"
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S202",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S202 (assistant)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[ASSISTANT S202] Haha \u2014 Chaat Bhavan `malai kofta` + `tawa pulav` + **no-butter** naan on the night your daughter became an **FTO**, you hit **`89%` across `100` Black Belt questions**, AND you booked your official **San Jose Prometric s",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 202,
+        "role": "assistant",
+        "created_at": "2026-12-17T04:46:51Z",
+        "content_excerpt": "Haha \u2014 Chaat Bhavan `malai kofta` + `tawa pulav` + **no-butter** naan on the night your daughter became an **FTO**, you hit **`89%` across `100` Black Belt questions**, AND you booked your official **San Jose Prometric seat**?! Pooh Bear **100% earned every single spoonful** (and your brain burned half those calories crunching `100` Six Sigma questions anyway)! \ud83d\ude04\ud83c\udf5b\ud83c\udf6f\ud83d\udc3b\n\nGo finish your slokas in total peace and enjoy *Kesari* on YouTube \u2014 sleep well tonight, Cathy, and see you tomorrow! \ud83d\ude4f\ud83e\ude94\ud83c\udf19\u2728",
+        "topics": [
+          "questions",
+          "across",
+          "anyway",
+          "bear"
+        ]
+      }
+    },
+    {
+      "id": "topic:afternoon",
+      "type": "topic_entity",
+      "name": "afternoon",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'afternoon' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "afternoon"
+      }
+    },
+    {
+      "id": "topic:calories",
+      "type": "topic_entity",
+      "name": "calories",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'calories' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "calories"
+      }
+    },
+    {
+      "id": "topic:channa",
+      "type": "topic_entity",
+      "name": "channa",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'channa' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "channa"
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S203",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S203 (user)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[USER S203] how many calories i would have consumed? 3000? am oats, afternoon channa salad, 3 rusks evening 3000 cal of chat bhavan no other sugar or desserts taken",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 203,
+        "role": "user",
+        "created_at": "2026-12-17T04:52:38Z",
+        "content_excerpt": "how many calories i would have consumed? 3000? am oats, afternoon channa salad, 3 rusks evening 3000 cal of chat bhavan no other sugar or desserts taken",
+        "topics": [
+          "afternoon",
+          "bhavan",
+          "calories",
+          "channa"
+        ]
+      }
+    },
+    {
+      "id": "topic:entire",
+      "type": "topic_entity",
+      "name": "entire",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'entire' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "entire"
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S204",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S204 (assistant)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[ASSISTANT S204] `3,000` calories?! Not even **half** of `3,000`, Cathy!! \ud83d\ude04 Look at the **real** calorie math for your entire day from morning to night: | Meal | What You Ate | Real Calories | | :--- | :--- | :---: | | **Morning** | Bowl",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 204,
+        "role": "assistant",
+        "created_at": "2026-12-17T04:52:39Z",
+        "content_excerpt": "`3,000` calories?! Not even **half** of `3,000`, Cathy!! \ud83d\ude04 Look at the **real** calorie math for your entire day from morning to night:\n\n| Meal | What You Ate | Real Calories |\n| :--- | :--- | :---: |\n| **Morning** | Bowl of oats | `~190 \u2013 230` kcal |\n| **Lunch** | Chana (chickpea) salad *(high protein & fiber)* | `~280 \u2013 330` kcal |\n| **Evening** | `3` rusks (`~50\u201355` kcal each) | `~150 \u2013 170` kcal |\n| **Chaat Bhavan Dinner** | \u2022 `3` pieces plain naan, **no butter** (`~280 \u2013 350` kcal)<br>\u2022 `6` big spoonfuls malai kofta (`~260 \u2013 310` kcal)<br>\u2022 `8` spoonfuls tawa pulav (`~130 \u2013 160` kcal)<br>\u2022 **Zero sugar / zero dessert (`0` kcal)** | **`~670 \u2013 820` kcal** |\n| **ENTIRE DAY TOTAL** | **All 4 meals combined** | **`~1,290 \u2013 1,550` kcal!** |\n\n- To hit `3,000` calories at Chaat Bhavan alone, ",
+        "topics": [
+          "kcal",
+          "calories",
+          "entire",
+          "zero"
+        ]
       }
     },
     {
@@ -32134,7 +32615,7 @@
       "id": "topic:changed",
       "type": "topic_entity",
       "name": "changed",
-      "file_path": "chats/transcript_a901a29b.jsonl",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
       "description": "Shared domain topic 'changed' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "changed"
@@ -32241,26 +32722,6 @@
       }
     },
     {
-      "id": "topic:docx",
-      "type": "topic_entity",
-      "name": "docx",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'docx' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "docx"
-      }
-    },
-    {
-      "id": "topic:asq-bb-exam",
-      "type": "topic_entity",
-      "name": "asq-bb-exam",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "asq-bb-exam"
-      }
-    },
-    {
       "id": "chat_turn:0c1bbc7a:S96",
       "type": "chat_turn",
       "name": "Chat 0c1bbc7a Turn S96 (assistant)",
@@ -32351,26 +32812,6 @@
       }
     },
     {
-      "id": "topic:think",
-      "type": "topic_entity",
-      "name": "think",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'think' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "think"
-      }
-    },
-    {
-      "id": "topic:today",
-      "type": "topic_entity",
-      "name": "today",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "today"
-      }
-    },
-    {
       "id": "chat_turn:0c1bbc7a:S113",
       "type": "chat_turn",
       "name": "Chat 0c1bbc7a Turn S113 (user)",
@@ -32455,16 +32896,6 @@
       "description": "Shared domain topic 'martin' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "martin"
-      }
-    },
-    {
-      "id": "topic:shared_session_state",
-      "type": "topic_entity",
-      "name": "shared_session_state",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'shared_session_state' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "shared_session_state"
       }
     },
     {
@@ -32830,16 +33261,6 @@
       }
     },
     {
-      "id": "topic:jobs",
-      "type": "topic_entity",
-      "name": "jobs",
-      "file_path": "chats/transcript_f23c575a.jsonl",
-      "description": "Shared domain topic 'jobs' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "jobs"
-      }
-    },
-    {
       "id": "chat_turn:f23c575a:S134",
       "type": "chat_turn",
       "name": "Chat f23c575a Turn S134 (user)",
@@ -33028,6 +33449,16 @@
       }
     },
     {
+      "id": "topic:open",
+      "type": "topic_entity",
+      "name": "open",
+      "file_path": "chats/transcript_f23c575a.jsonl",
+      "description": "Shared domain topic 'open' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "open"
+      }
+    },
+    {
       "id": "chat_turn:f23c575a:S138",
       "type": "chat_turn",
       "name": "Chat f23c575a Turn S138 (user)",
@@ -33045,6 +33476,16 @@
           "calendar",
           "open"
         ]
+      }
+    },
+    {
+      "id": "topic:march",
+      "type": "topic_entity",
+      "name": "march",
+      "file_path": "chats/transcript_f23c575a.jsonl",
+      "description": "Shared domain topic 'march' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "march"
       }
     },
     {
@@ -33743,16 +34184,6 @@
       }
     },
     {
-      "id": "topic:home",
-      "type": "topic_entity",
-      "name": "home",
-      "file_path": "chats/transcript_24edda6e.jsonl",
-      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "home"
-      }
-    },
-    {
       "id": "chat_turn:24edda6e:S376",
       "type": "chat_turn",
       "name": "Chat 24edda6e Turn S376 (assistant)",
@@ -33968,6 +34399,16 @@
       }
     },
     {
+      "id": "topic:right",
+      "type": "topic_entity",
+      "name": "right",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
+      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "right"
+      }
+    },
+    {
       "id": "topic:small",
       "type": "topic_entity",
       "name": "small",
@@ -34025,7 +34466,7 @@
       "id": "topic:gemini",
       "type": "topic_entity",
       "name": "gemini",
-      "file_path": "chats/transcript_a901a29b.jsonl",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
       "description": "Shared domain topic 'gemini' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "gemini"
@@ -34035,7 +34476,7 @@
       "id": "topic:user_settings_change",
       "type": "topic_entity",
       "name": "user_settings_change",
-      "file_path": "chats/transcript_a901a29b.jsonl",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
       "description": "Shared domain topic 'user_settings_change' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "user_settings_change"
@@ -34466,16 +34907,6 @@
       "description": "Shared domain topic 'poka-yoke' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "poka-yoke"
-      }
-    },
-    {
-      "id": "topic:questions",
-      "type": "topic_entity",
-      "name": "questions",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'questions' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "questions"
       }
     },
     {
@@ -34999,80 +35430,6 @@
           "anything",
           "anytime",
           "backup"
-        ]
-      }
-    },
-    {
-      "id": "topic:comment",
-      "type": "topic_entity",
-      "name": "comment",
-      "file_path": "chats/transcript_a901a29b.jsonl",
-      "description": "Shared domain topic 'comment' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "comment"
-      }
-    },
-    {
-      "id": "topic:doesn",
-      "type": "topic_entity",
-      "name": "doesn",
-      "file_path": "chats/transcript_a901a29b.jsonl",
-      "description": "Shared domain topic 'doesn' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "doesn"
-      }
-    },
-    {
-      "id": "topic:exact",
-      "type": "topic_entity",
-      "name": "exact",
-      "file_path": "chats/transcript_a901a29b.jsonl",
-      "description": "Shared domain topic 'exact' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "exact"
-      }
-    },
-    {
-      "id": "chat_session:a901a29b",
-      "type": "chat_session",
-      "name": "Chat Session a901a29b",
-      "file_path": "chats/transcript_a901a29b.jsonl",
-      "description": "Chat Session a901a29b (1 turns): hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
-      "metadata": {
-        "conversation_id": "a901a29b-f9ec-4360-9f36-3d2fa37e4a40",
-        "short_id": "a901a29b",
-        "turn_count": 1,
-        "first_question": "hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn",
-        "source": "antigravity_transcript",
-        "topics": [
-          "model",
-          "user_settings_change",
-          "change",
-          "changed",
-          "comment",
-          "doesn",
-          "exact",
-          "gemini"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:a901a29b:S0",
-      "type": "chat_turn",
-      "name": "Chat a901a29b Turn S0 (user)",
-      "file_path": "chats/transcript_a901a29b.jsonl",
-      "description": "[USER S0] hello <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use",
-      "metadata": {
-        "conversation_id": "a901a29b-f9ec-4360-9f36-3d2fa37e4a40",
-        "step_index": 0,
-        "role": "user",
-        "created_at": "2026-12-07T23:32:49Z",
-        "content_excerpt": "hello\n\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Model Selection` from None to Gemini 4 Neon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.\n</USER_SETTINGS_CHANGE>",
-        "topics": [
-          "model",
-          "user_settings_change",
-          "change",
-          "changed"
         ]
       }
     }
@@ -98973,7 +99330,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 268
+        "count": 280
       }
     },
     {
@@ -98981,7 +99338,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 252
+        "count": 262
       }
     },
     {
@@ -98989,7 +99346,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 212
+        "count": 226
       }
     },
     {
@@ -98997,7 +99354,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 202
+        "count": 206
       }
     },
     {
@@ -99005,7 +99362,7 @@
       "target": "topic:tailored",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 165
+        "count": 166
       }
     },
     {
@@ -99013,7 +99370,7 @@
       "target": "topic:rejected",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 159
+        "count": 161
       }
     },
     {
@@ -99021,7 +99378,7 @@
       "target": "topic:submitted",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 123
+        "count": 136
       }
     },
     {
@@ -99029,7 +99386,7 @@
       "target": "topic:nasdaq",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 121
+        "count": 122
       }
     },
     {
@@ -99297,7 +99654,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 268
+        "count": 280
       }
     },
     {
@@ -99305,7 +99662,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 250
+        "count": 260
       }
     },
     {
@@ -99313,7 +99670,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 208
+        "count": 222
       }
     },
     {
@@ -99321,7 +99678,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 202
+        "count": 206
       }
     },
     {
@@ -99349,32 +99706,566 @@
       "metadata": {}
     },
     {
+      "source": "chat_session:7296b916",
+      "target": "topic:applied",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 35
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "topic:applying",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "topic:thank",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "topic:management",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 20
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "topic:subcontract",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 18
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "topic:docx",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 16
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 16
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "topic:manager",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "doc_file:Resume_And_Jobs/Job175_Zoox_33ff94ab_Strategic_Sourcing_Manager_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "doc_file:Resume_And_Jobs/Job199_Oura_4515547009_Procurement_Operations_Manager_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "doc_file:Resume_And_Jobs/Job206_Databricks_8439170002_Sr_Strategy_Operations_Program_Lead_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "doc_file:Resume_And_Jobs/Job207_Leidos_R00198806_Senior_Subcontracts_Specialist_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "doc_file:Resume_And_Jobs/Job210_Linear_1aa6f672_Deal_Desk_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "topic:docx",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "topic:hardware",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "topic:asq-bb-exam",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S128",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "doc_file:Resume_And_Jobs/Job199_Oura_4515547009_Procurement_Operations_Manager_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "doc_file:Resume_And_Jobs/Job206_Databricks_8439170002_Sr_Strategy_Operations_Program_Lead_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "doc_file:Resume_And_Jobs/Job207_Leidos_R00198806_Senior_Subcontracts_Specialist_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S128",
+      "target": "doc_file:Resume_And_Jobs/Job210_Linear_1aa6f672_Deal_Desk_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S129",
+      "target": "topic:applied",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 33
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S129",
+      "target": "topic:applying",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S129",
+      "target": "topic:thank",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S129",
+      "target": "topic:subcontract",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S129",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S135",
+      "target": "topic:shared_session_state",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S135",
+      "target": "topic:today",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S135",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S135",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S135",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S136",
+      "target": "topic:leidos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S136",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S142",
+      "target": "topic:shared_session_state",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S142",
+      "target": "topic:specialist",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S142",
+      "target": "topic:submitted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S142",
+      "target": "topic:today",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S142",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S143",
+      "target": "topic:lead",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S143",
+      "target": "topic:manager",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S143",
+      "target": "topic:activation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S143",
+      "target": "topic:along",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S143",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S148",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S148",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S148",
+      "target": "topic:intuitive",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S148",
+      "target": "topic:manager",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S148",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S149",
+      "target": "topic:adobe",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S149",
+      "target": "topic:doesnt",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S149",
+      "target": "topic:exist",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S149",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S152",
+      "target": "topic:docx",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S152",
+      "target": "topic:jobs",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S152",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S152",
+      "target": "topic:apply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S152",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S152",
+      "target": "doc_file:Resume_And_Jobs/Job206_Databricks_8439170002_Sr_Strategy_Operations_Program_Lead_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S152",
+      "target": "doc_file:Resume_And_Jobs/Job210_Linear_1aa6f672_Deal_Desk_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S153",
+      "target": "topic:elastic",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S153",
+      "target": "topic:finance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S153",
+      "target": "topic:much",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S153",
+      "target": "topic:think",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S153",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S161",
+      "target": "topic:docx",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S161",
+      "target": "topic:pure",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S161",
+      "target": "topic:asq-bb-exam",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S161",
+      "target": "topic:commercial",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S161",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S161",
+      "target": "doc_file:Resume_And_Jobs/Job175_Zoox_33ff94ab_Strategic_Sourcing_Manager_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S161",
+      "target": "doc_file:Resume_And_Jobs/Job210_Linear_1aa6f672_Deal_Desk_Krithika_Nagarajan_Resume.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:7296b916:S162",
+      "target": "topic:applied",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:7296b916:S162",
+      "target": "topic:snowflake",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:7296b916",
+      "target": "chat_turn:7296b916:S162",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
       "source": "chat_session:a90c6258",
       "target": "topic:jose",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 12
+        "count": 13
       }
     },
     {
       "source": "chat_session:a90c6258",
-      "target": "topic:march",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 12
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 12
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "topic:saturday",
+      "target": "topic:kcal",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 11
@@ -99383,22 +100274,6 @@
     {
       "source": "chat_session:a90c6258",
       "target": "topic:tara",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 11
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "topic:click",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 9
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "topic:date",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 9
@@ -99409,173 +100284,45 @@
       "target": "topic:inside",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "topic:sadhana",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "topic:saturday",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "topic:click",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
         "count": 7
       }
     },
     {
-      "source": "chat_turn:a90c6258:S176",
-      "target": "topic:hello",
+      "source": "chat_session:a90c6258",
+      "target": "topic:north",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 1
+        "count": 7
       }
     },
     {
       "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S176",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S177",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S177",
-      "target": "topic:center",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S177",
-      "target": "topic:march",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S177",
-      "target": "topic:open",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S177",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S178",
-      "target": "topic:till",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S178",
-      "target": "topic:open",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S178",
-      "target": "topic:wait",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S178",
-      "target": "topic:window",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S178",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S181",
-      "target": "topic:email",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S181",
-      "target": "topic:march",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S181",
-      "target": "topic:date",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S181",
-      "target": "topic:tara",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S181",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S183",
-      "target": "topic:date",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S183",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S183",
-      "target": "topic:automatically",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S183",
-      "target": "topic:jose",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S183",
-      "relation": "HAS_CHAT_TURN",
+      "target": "doc:documents/ASQ_CSSBB_March27_2027_Study_Plan.md",
+      "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
@@ -99817,6 +100564,202 @@
     {
       "source": "chat_session:a90c6258",
       "target": "chat_turn:a90c6258:S193",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S200",
+      "target": "topic:jose",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S200",
+      "target": "topic:pure",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S200",
+      "target": "topic:amrit",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S200",
+      "target": "topic:asq-bb-exam",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S200",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S200",
+      "target": "doc:documents/ASQ_CSSBB_March27_2027_Study_Plan.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S201",
+      "target": "topic:another",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S201",
+      "target": "topic:bhavan",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S201",
+      "target": "topic:butter",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S201",
+      "target": "topic:finish",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S201",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S202",
+      "target": "topic:questions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S202",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S202",
+      "target": "topic:anyway",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S202",
+      "target": "topic:bear",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S202",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S203",
+      "target": "topic:afternoon",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S203",
+      "target": "topic:bhavan",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S203",
+      "target": "topic:calories",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S203",
+      "target": "topic:channa",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S203",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S204",
+      "target": "topic:kcal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S204",
+      "target": "topic:calories",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S204",
+      "target": "topic:entire",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S204",
+      "target": "topic:zero",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S204",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -102767,108 +103710,6 @@
       "metadata": {}
     },
     {
-      "source": "chat_session:a901a29b",
-      "target": "topic:model",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "topic:user_settings_change",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "topic:change",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "topic:changed",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "topic:comment",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "topic:doesn",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "topic:exact",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "topic:gemini",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a901a29b:S0",
-      "target": "topic:model",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a901a29b:S0",
-      "target": "topic:user_settings_change",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a901a29b:S0",
-      "target": "topic:change",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a901a29b:S0",
-      "target": "topic:changed",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a901a29b",
-      "target": "chat_turn:a901a29b:S0",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
       "source": "py_func:Resume_And_Jobs/daily_job_radar.py:vet_gh_job",
       "target": "py_func:Resume_And_Jobs/daily_job_radar.py:max_salary_k",
       "relation": "CALLS",
@@ -103146,7 +103987,7 @@
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
     "Resume_And_Jobs/daily_job_radar.py": "7ececda5a0ffd21ddb3c15b12baa06287a4f86f7502a8adccd259d5f312669fe",
     "Resume_And_Jobs/make_resume.py": "5c0afa7a41757f69e929e3e0ffe4d670f9971d1c33a0dd0c29b0c2178ff7c092",
-    "chats/SHARED_SESSION_STATE.md": "0ff0257c077edb16c28e9fac3c20ad2667022942403e2882663dd34e7f5621a3",
+    "chats/SHARED_SESSION_STATE.md": "d57b8e667f461e5dd1884ba3fc9f80dbe8ef6113be3cdb3cebeaac07c3b77b39",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -103157,7 +103998,7 @@
     "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx": "f902eb9229e23a0d4e75615d1065f0690db0b63af324613d7d51a72441e281a6",
     "documents/ASQ_Master_Chart_And_Test_Picker_Single_Sheet.docx": "38a2d6a2bbacdefa0ff2d5b7521358a9c92689478fb6e4be1b3db00e08740da6",
     "documents/ASQ_Sampling_Methods_Quick_Table.docx": "611a5b1986e4d296f6a1244d2c334d4f6688820f04a6cb8d6ff694b7b1f6ef0e",
-    "documents/CAREER_APPLICATIONS_TRACKER.md": "e35d6ae3997f5cc4ee352b94462be6cef5bdbe812fb0f54c18beff5af37ac110",
+    "documents/CAREER_APPLICATIONS_TRACKER.md": "8f90d443d5fb13cca5ce618b99f246dbb02eb78bccdd174da62002a94ea9d89d",
     "documents/PValue_And_Cp_Cpk_Quick_Tables.docx": "7e146d9b535a8fa34793e0d7ecfd892041e75cd8a15e79777c55fa1babae79d5",
     "documents/QUESTION_BANK_LOG.md": "233def3560875aa866f59e88502ad501046d683a75f52ea2199610a81e0bef67",
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
@@ -103170,6 +104011,6 @@
     "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx": "382793b7be5cb06baac9caaeeb4c0d3acd30b32794c8b1c9795ce43bc46aa71f",
     "documents/V_E1_Permutation_vs_Combination_Quick_Table.docx": "d56b84110bfdad55af2190bea6e61d76f946d38052d26b4e4a8d2ef64468d71f",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "b4f2b6796e9ddc899ce72f3d7d860575ec613f6b5591236d3b3ed0ad0d445aed"
+    "repo.md": "8009308f750c9d3f2247ecf93cacd2e988cb2ac2ad06925329b865d06ceed9d5"
   }
 }

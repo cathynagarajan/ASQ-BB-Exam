@@ -116,8 +116,8 @@
   - `Job ID 16519` — *Subcontract Administration Sr - E3* (Huntsville AL +1, applied 2026-11-01)
   - `Job ID 17417` — *Subcontract Management Stf - E4* (Huntsville AL +2, applied 2026-10-30)
   - `Job ID 11141` — *Manufacturing Support Team Member / ATLS Planner - Level 3* (Sunnyvale CA +1, applied 2026-10-30)
-  - `Job ID 9581` — *Subcontract Management Sr - E3* (Arlington TX, applied 2026-10-19)
-  - `Job ID 13924` — *Program Management Asc Mgr* (Sunnyvale CA +2, applied 2026-10-19)
+  - `Job ID 9581` — *Subcontract Management Sr - E3* (Arlington TX, applied 2026-10-19) — **REJECTED (2026-12-04)**
+  - `Job ID 13924` — *Program Management Asc Mgr* (Sunnyvale CA +2, applied 2026-10-19) — **CLOSED OUT / REJECTED (portal 2026-12-14 / closeout email 2026-12-17)**
   - `Job ID 16508` — *Senior Global Supply Chain Training Lead* (Fort Worth TX, applied 2026-10-19)
   - `Job ID 13178` — *Subcontract Management Sr - E3* (Littleton CO +2, applied 2026-10-19)
   - `Job ID 20038` — *Procurement Rep Sr - E3* (Virtual Two NJ / Remote +3, applied 2026-10-19)
