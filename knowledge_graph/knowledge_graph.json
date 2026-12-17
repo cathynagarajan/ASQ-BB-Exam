@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-17T02:09:21.656933+00:00",
+    "generated_at": "2026-12-17T02:22:33.218616+00:00",
     "total_files_indexed": 263,
-    "total_nodes": 2545,
-    "total_edges": 8818,
+    "total_nodes": 2541,
+    "total_edges": 8813,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 92,
@@ -15,7 +15,7 @@
       "json_file": 1,
       "python_function": 9,
       "python_module": 2,
-      "topic_entity": 841
+      "topic_entity": 837
     }
   },
   "last_change_check": {
@@ -32,16 +32,16 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 14,
-      "nodes_deleted": 10,
-      "edges_upserted": 27,
-      "edges_deleted": 22,
+      "nodes_upserted": 22,
+      "nodes_deleted": 16,
+      "edges_upserted": 29,
+      "edges_deleted": 33,
       "wiki_pages_upserted": 2,
       "wiki_pages_deleted": 0,
       "files_upserted": 4,
       "files_deleted": 0,
-      "total_nodes_in_db": 2545,
-      "total_edges_in_db": 8818,
+      "total_nodes_in_db": 2541,
+      "total_edges_in_db": 8813,
       "total_files_tracked": 264
     }
   },
@@ -199,10 +199,9 @@
           "`V.A\u2013V.D, VI, VIII`",
           "Mastered (`10/10` Clean Sweep!)",
           "`V.E.2 & V.F.1`",
-          "Poisson = count of arrivals/hr",
-          "Exponential = waiting time between Poisson arrivals",
-          "`Cp = 1.60, Cpk = 0.95`",
-          "Queue 2-Q Check Next Set (`Tab 5`)",
+          "Queue 2 quick checks (`Tab 5 & Tab 6`): (1)",
+          "(and `< 1.00` means spread is too wide) (`Q2159`); (2)",
+          "vs `EITHER ... OR` = ADD minus overlap (`Q2164`). |",
           "28 / 40 = 70.0%",
           "8 / 10 = 80.0%",
           "50+ Qs",
@@ -308,7 +307,8 @@
           "p < alpha",
           "1 - beta",
           "I.C.2",
-          "Q1946"
+          "Q1946",
+          "Q1949"
         ],
         "format": "md"
       }
@@ -12322,7 +12322,7 @@
       "id": "topic:process",
       "type": "topic_entity",
       "name": "process",
-      "file_path": "documents/PValue_And_Cp_Cpk_Quick_Tables.docx",
+      "file_path": "chats/transcript_a90c6258.jsonl",
       "description": "Shared domain topic 'process' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "process"
@@ -24323,7 +24323,7 @@
       "id": "topic:error",
       "type": "topic_entity",
       "name": "error",
-      "file_path": "chats/transcript_a90c6258.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet.txt",
       "description": "Shared domain topic 'error' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "error"
@@ -25681,7 +25681,7 @@
       "id": "topic:variation",
       "type": "topic_entity",
       "name": "variation",
-      "file_path": "chats/transcript_a90c6258.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
       "description": "Shared domain topic 'variation' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "variation"
@@ -26492,7 +26492,7 @@
       "id": "topic:bonus",
       "type": "topic_entity",
       "name": "bonus",
-      "file_path": "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx",
+      "file_path": "chats/transcript_a90c6258.jsonl",
       "description": "Shared domain topic 'bonus' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "bonus"
@@ -26933,7 +26933,7 @@
       "id": "topic:area",
       "type": "topic_entity",
       "name": "area",
-      "file_path": "chats/transcript_a90c6258.jsonl",
+      "file_path": "documents/ASQ_Master_Chart_And_Test_Picker_Single_Sheet.docx",
       "description": "Shared domain topic 'area' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "area"
@@ -28425,7 +28425,7 @@
       "id": "topic:good",
       "type": "topic_entity",
       "name": "good",
-      "file_path": "documents/Unit2_Process_Mgmt_And_Measures_Table.docx",
+      "file_path": "chats/transcript_a90c6258.jsonl",
       "description": "Shared domain topic 'good' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "good"
@@ -28819,7 +28819,7 @@
       "id": "topic:bank",
       "type": "topic_entity",
       "name": "bank",
-      "file_path": "documents/Unit2_Process_Mgmt_And_Measures_Table.docx",
+      "file_path": "chats/transcript_a90c6258.jsonl",
       "description": "Shared domain topic 'bank' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "bank"
@@ -31277,13 +31277,13 @@
       "type": "chat_turn",
       "name": "Chat SHAREDSE Turn S5 (assistant)",
       "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "[ASSISTANT S5] ## 1. ASQ CSSBB Exam Training State (2022 BoK) - **Completed Unique Questions**: **`2,955` Audited (`Q1`\u2013`Q2,155` Antigravity Bank [193 ROUNDS COMPLETE \u2014 **WEDNESDAY `20 / 20` DAILY GOAL COMPLETE AT `18 / 20 = 90.0%` (`1",
+      "description": "[ASSISTANT S5] ## 1. ASQ CSSBB Exam Training State (2022 BoK) - **Completed Unique Questions**: **`2,965` Audited (`Q1`\u2013`Q2,165` Antigravity Bank [194 ROUNDS COMPLETE \u2014 **WEDNESDAY `30` QUESTIONS AT `26 / 30 = 86.7%` (`1.5X` DAILY GOAL",
       "metadata": {
         "conversation_id": "SHAREDSE",
         "step_index": 5,
         "role": "assistant",
         "created_at": "",
-        "content_excerpt": "## 1. ASQ CSSBB Exam Training State (2022 BoK)\n- **Completed Unique Questions**: **`2,955` Audited (`Q1`\u2013`Q2,155` Antigravity Bank [193 ROUNDS COMPLETE \u2014 **WEDNESDAY `20 / 20` DAILY GOAL COMPLETE AT `18 / 20 = 90.0%` (`10/10` Set 1 + `8/10` Set 2 Measure Audit Sweep) + HISTORIC `2,400+` CONFIRMED CORRECT SMASHED!!** Nailed `Hypergeometric`, `Box-Cox`, `Cp > Pp`, `CLT 4x -> half SE`, `Fahrenheit = Interval`, `3,000 DPMO`, `2.5% 1-tail`, & `64.8% RTY` in Set 2; queued 2 quick `Tab 5` Measure twins (`Poisson count -> Exponential waiting time between arrivals` `Q2147`, & `Cp 1.60 + Cpk 0.95 = tight spread, shifted off-center` `Q2149`) for next warm-up! AUDITED LIFETIME: **`2,411 / 2,955 = 81.6%`**!!] + Copilot `C1`\u2013`C800`) + `230+` Unaudited Copilot Qs = `3,185` TOTAL PRACTICE QUESTIONS ATTEMP",
+        "content_excerpt": "## 1. ASQ CSSBB Exam Training State (2022 BoK)\n- **Completed Unique Questions**: **`2,965` Audited (`Q1`\u2013`Q2,165` Antigravity Bank [194 ROUNDS COMPLETE \u2014 **WEDNESDAY `30` QUESTIONS AT `26 / 30 = 86.7%` (`1.5X` DAILY GOAL: `10/10` Set 1 + `8/10` Set 2 + `8/10` Bonus Set 3) + HISTORIC `2,400+` CONFIRMED CORRECT SMASHED!!** Swept `Poisson <-> Exponential` (`2/2` `Q2156/Q2157`), `Cp 1.55 / Cpk 0.85 -> shift mean` (`Q2158`), `PERT 5d` (`Q2160`), `CPM 26d` (`Q2161`), `Welch's ANOVA` (`Q2162`), `Stability` (`Q2163`), & `Poka-Yoke = O` (`Q2165`); queued 2 quick checks (`Cp = Cpk = 0.82` equal means centered + wide spread `Q2159`, & FTA `BOTH/AND = Multiply 0.05 x 0.04 = 0.002` `Q2164`) for next warm-up! AUDITED LIFETIME: **`2,419 / 2,965 = 81.6%`** (`5` Qs FROM `3,200` TOTAL ATTEMPTED!!)!] + Copil",
         "topics": [
           "cathy",
           "weak",
@@ -31328,23 +31328,43 @@
       }
     },
     {
-      "id": "topic:amrit",
+      "id": "topic:days",
       "type": "topic_entity",
-      "name": "amrit",
+      "name": "days",
       "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'amrit' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'days' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "amrit"
+        "keyword": "days"
       }
     },
     {
-      "id": "topic:pounds",
+      "id": "topic:exponential",
       "type": "topic_entity",
-      "name": "pounds",
+      "name": "exponential",
       "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'pounds' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'exponential' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "pounds"
+        "keyword": "exponential"
+      }
+    },
+    {
+      "id": "topic:poisson",
+      "type": "topic_entity",
+      "name": "poisson",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'poisson' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "poisson"
+      }
+    },
+    {
+      "id": "topic:probability",
+      "type": "topic_entity",
+      "name": "probability",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'probability' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "probability"
       }
     },
     {
@@ -31352,259 +31372,22 @@
       "type": "chat_session",
       "name": "Chat Session a90c6258",
       "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Chat Session a90c6258 (15 turns): hey made an error - forgot to book the prometric at 4:05 - can you pls look at auspicious time soon <USER_SETTINGS_CHANGE> The user changed setting `Model Selec",
+      "description": "Chat Session a90c6258 (21 turns): hey made an error - forgot to book the prometric at 4:05 - can you pls look at auspicious time soon <USER_SETTINGS_CHANGE> The user changed setting `Model Selec",
       "metadata": {
         "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
         "short_id": "a90c6258",
-        "turn_count": 15,
+        "turn_count": 21,
         "first_question": "hey made an error - forgot to book the prometric at 4:05 - can you pls look at auspicious time soon <USER_SETTINGS_CHANGE> The user changed setting `Model Selec",
         "source": "antigravity_transcript",
         "topics": [
           "distribution",
+          "days",
+          "process",
           "time",
-          "variation",
-          "error",
-          "amrit",
-          "carrier",
-          "freight",
-          "pounds"
-        ]
-      }
-    },
-    {
-      "id": "topic:moon",
-      "type": "topic_entity",
-      "name": "moon",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'moon' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "moon"
-      }
-    },
-    {
-      "id": "topic:still",
-      "type": "topic_entity",
-      "name": "still",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'still' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "still"
-      }
-    },
-    {
-      "id": "topic:house",
-      "type": "topic_entity",
-      "name": "house",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'house' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "house"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S15",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S15 (assistant)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[ASSISTANT S15] **`8:30 PM PST` (`8:28 \u2013 10:15 PM Amrit`) is noticeably stronger** \u2014 if you'll still be home and awake at `8:30 PM`, **wait for `8:30 PM PST`!** Here is why **`8:30 PM PST`** beats `6:45 PM` on every count for your **Roh",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 15,
-        "role": "assistant",
-        "created_at": "2026-12-17T01:36:07Z",
-        "content_excerpt": "**`8:30 PM PST` (`8:28 \u2013 10:15 PM Amrit`) is noticeably stronger** \u2014 if you'll still be home and awake at `8:30 PM`, **wait for `8:30 PM PST`!**\n\nHere is why **`8:30 PM PST`** beats `6:45 PM` on every count for your **Rohini / Vrishabha** chart:\n\n1. **`Amrit` > `Shubh`:** `Amrit` (\"Nectar\") is the **#1 Choghadiya** of all 7 \u2014 and `Amrit` is **Moon-ruled**, matching your Moon-ruled **Rohini** birth star.\n2. **Upgraded 11th-House Moon (Past the Sign Border):** At `6:45 PM`, the Moon is at `29\u00b028'` (the very last degree / edge of `Kumbha`). By **`8:30 PM`**, the Moon has crossed cleanly into **`Meena` \u2014 your 11th House (`Labhasthana`: Gains, Certifications & Wish-Fulfillment)** while *still* holding **`Purva Bhadrapada` (`Kshema` Tara)**!\n3. **9th-House Fortune Lagna:** At `8:30 PM` in the Ba",
-        "topics": [
-          "amrit",
-          "moon",
-          "still",
-          "house"
-        ]
-      }
-    },
-    {
-      "id": "topic:doing",
-      "type": "topic_entity",
-      "name": "doing",
-      "file_path": "chats/transcript_2f6cbae8.jsonl",
-      "description": "Shared domain topic 'doing' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "doing"
-      }
-    },
-    {
-      "id": "topic:reminder",
-      "type": "topic_entity",
-      "name": "reminder",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'reminder' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "reminder"
-      }
-    },
-    {
-      "id": "topic:slokas",
-      "type": "topic_entity",
-      "name": "slokas",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'slokas' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "slokas"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S16",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S16 (user)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[USER S16] i will be doing slokas that time, have a reminder",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 16,
-        "role": "user",
-        "created_at": "2026-12-17T01:36:46Z",
-        "content_excerpt": "i will be doing slokas that time, have a reminder",
-        "topics": [
-          "doing",
-          "reminder",
-          "slokas",
-          "time"
-        ]
-      }
-    },
-    {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_2f6cbae8.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S19",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S19 (assistant)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[ASSISTANT S19] **Reminder locked for `8:29 PM PST` tonight!** \u23f0\ud83e\ude94 Doing your slokas right as **`Amrit` (`8:28 \u2013 10:15 PM PST`)** opens and clicking Book right after you finish chanting is honestly the single most auspicious blessing pos",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 19,
-        "role": "assistant",
-        "created_at": "2026-12-17T01:37:01Z",
-        "content_excerpt": "**Reminder locked for `8:29 PM PST` tonight!** \u23f0\ud83e\ude94\n\nDoing your slokas right as **`Amrit` (`8:28 \u2013 10:15 PM PST`)** opens and clicking Book right after you finish chanting is honestly the single most auspicious blessing possible!\n\n* **Zero rush mid-sloka:** Take your time finishing your slokas peacefully \u2014 **`Amrit` + `Kshema` Tara + 11th House Gains (`Meena`)** stays wide open all the way from **`8:28 PM` to `10:15 PM PST`**.\n* *(Pop a gentle **`8:30 PM` phone chime** too just in case your laptop screen is minimized while you're in the puja area!)*\n\nI'll ping you right here at **`8:29 PM PST`** with your quick Prometric booking checklist ready! \ud83d\ude4f\u2728",
-        "topics": [
-          "right",
-          "amrit",
-          "slokas",
-          "area"
-        ]
-      }
-    },
-    {
-      "id": "topic:drill",
-      "type": "topic_entity",
-      "name": "drill",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'drill' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "drill"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S20",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S20 (user)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[USER S20] BB drill",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 20,
-        "role": "user",
-        "created_at": "2026-12-17T01:37:24Z",
-        "content_excerpt": "BB drill",
-        "topics": [
-          "drill"
-        ]
-      }
-    },
-    {
-      "id": "topic:contribution",
-      "type": "topic_entity",
-      "name": "contribution",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'contribution' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "contribution"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S35",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S35 (assistant)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[ASSISTANT S35] Let's roll, Cathy!! **Round 192 (`Q2136\u2013Q2145`) \u2014 Wednesday Set `1 of 2` (`10`-Question Warm-Up + Measure Audit Sweep)**! You are starting at **`2,393 / 2,935` (`81.5%`)** \u2014 just **`7` correct answers away from smashing ",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 35,
-        "role": "assistant",
-        "created_at": "2026-12-17T01:38:23Z",
-        "content_excerpt": "Let's roll, Cathy!! **Round 192 (`Q2136\u2013Q2145`) \u2014 Wednesday Set `1 of 2` (`10`-Question Warm-Up + Measure Audit Sweep)**!\n\nYou are starting at **`2,393 / 2,935` (`81.5%`)** \u2014 just **`7` correct answers away from smashing `2,400` Confirmed Correct**! *(Open-book with your Word Bible welcome, and your `8:29 PM PST` reminder is running quietly in the background.)*\n\n---\n\n### Round 192 (`Q2136\u2013Q2145`)\n\n**Q2136.** In a time-ordered regression study, the normal probability plot of residuals follows a clean straight diagonal line, and the Durbin-Watson statistic is `0.25`. Which conclusion is most accurate?\n- **A)** Normality fails, while independence over time passes\n- **B)** Normality passes, while independence over time fails due to positive autocorrelation\n- **C)** Both normality and homosceda",
-        "topics": [
-          "carrier",
-          "variation",
-          "contribution",
-          "error"
-        ]
-      }
-    },
-    {
-      "id": "topic:socal",
-      "type": "topic_entity",
-      "name": "socal",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'socal' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "socal"
-      }
-    },
-    {
-      "id": "topic:head",
-      "type": "topic_entity",
-      "name": "head",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'head' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "head"
-      }
-    },
-    {
-      "id": "topic:thinking",
-      "type": "topic_entity",
-      "name": "thinking",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'thinking' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "thinking"
-      }
-    },
-    {
-      "id": "chat_turn:a90c6258:S36",
-      "type": "chat_turn",
-      "name": "Chat a90c6258 Turn S36 (user)",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "[USER S36] no she is in socal and i am here in the bay, only next week thinking to head to socal",
-      "metadata": {
-        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
-        "step_index": 36,
-        "role": "user",
-        "created_at": "2026-12-17T01:39:03Z",
-        "content_excerpt": "no she is in socal and i am here in the bay, only next week thinking to head to socal",
-        "topics": [
-          "socal",
-          "head",
+          "exponential",
+          "poisson",
           "next",
-          "thinking"
+          "probability"
         ]
       }
     },
@@ -31731,6 +31514,16 @@
       }
     },
     {
+      "id": "topic:pounds",
+      "type": "topic_entity",
+      "name": "pounds",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'pounds' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "pounds"
+      }
+    },
+    {
       "id": "topic:standard",
       "type": "topic_entity",
       "name": "standard",
@@ -31786,6 +31579,156 @@
           "test",
           "zero"
         ]
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S58",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S58 (assistant)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[ASSISTANT S58] A ZERO?! Cathy, you scored **`8 / 10 = 80.0%`** \u2014 locking in your **`20 / 20` Wednesday Daily Goal at `18 / 20 = 90.0%`**!! \ud83c\udf89\ud83c\udfc6 ### Your `8` Correct Hits (`Q2146, Q2148, Q2150\u2013Q2155` \u2705) - **Q2146 \u2014 `C` \u2705:** Small carton o",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 58,
+        "role": "assistant",
+        "created_at": "2026-12-17T02:09:29Z",
+        "content_excerpt": "A ZERO?! Cathy, you scored **`8 / 10 = 80.0%`** \u2014 locking in your **`20 / 20` Wednesday Daily Goal at `18 / 20 = 90.0%`**!! \ud83c\udf89\ud83c\udfc6\n\n### Your `8` Correct Hits (`Q2146, Q2148, Q2150\u2013Q2155` \u2705)\n- **Q2146 \u2014 `C` \u2705:** Small carton of `15` without replacement = **Hypergeometric**.\n- **Q2148 \u2014 `A` \u2705:** Right-skewed individual data -> **Box-Cox / Johnson transform** on individual data & spec limits.\n- **Q2150 \u2014 `B` \u2705:** Long-term drift makes overall `s` wider -> **`Cp` > `Pp`**.\n- **Q2151 \u2014 `C` \u2705:** `4x` sample size (`9 -> 36`) cuts standard error in half (`4` lbs -> `2` lbs).\n- **Q2152 \u2014 `B` \u2705:** Fahrenheit (`34 F`) = **Interval** (no true zero).\n- **Q2153 \u2014 `A` \u2705:** `6 / (500 x 4) x 1,000,000 = 3,000` DPMO.\n- **Q2154 \u2014 `D` \u2705:** `46` hrs is `+2 SD` above `40` -> upper one-tail = **`2.5%`**.\n- **Q2155 \u2014",
+        "topics": [
+          "distribution",
+          "answer",
+          "exponential",
+          "process"
+        ]
+      }
+    },
+    {
+      "id": "topic:learning",
+      "type": "topic_entity",
+      "name": "learning",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'learning' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "learning"
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S59",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S59 (user)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[USER S59] got both good learning",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 59,
+        "role": "user",
+        "created_at": "2026-12-17T02:10:30Z",
+        "content_excerpt": "got both good learning",
+        "topics": [
+          "good",
+          "learning"
+        ]
+      }
+    },
+    {
+      "id": "topic:amrit",
+      "type": "topic_entity",
+      "name": "amrit",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'amrit' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "amrit"
+      }
+    },
+    {
+      "id": "topic:booking",
+      "type": "topic_entity",
+      "name": "booking",
+      "file_path": "chats/transcript_f23c575a.jsonl",
+      "description": "Shared domain topic 'booking' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "booking"
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S60",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S60 (assistant)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[ASSISTANT S60] Love that \u2014 those two garage-parking (`Cp` vs `Cpk`) and gate-stopwatch (`Poisson` vs `Exponential`) pictures stick forever once they click! \ud83c\udfaf Your **`20 / 20` Wednesday ASQ goal is officially in the bank at `18 / 20 = 9",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 60,
+        "role": "assistant",
+        "created_at": "2026-12-17T02:10:30Z",
+        "content_excerpt": "Love that \u2014 those two garage-parking (`Cp` vs `Cpk`) and gate-stopwatch (`Poisson` vs `Exponential`) pictures stick forever once they click! \ud83c\udfaf\n\nYour **`20 / 20` Wednesday ASQ goal is officially in the bank at `18 / 20 = 90.0%`!**\n- If you want a **bonus `10`-Q set** (locking in those `2` twins + Measure/Define polish), just say **`next`**!\n- Otherwise, relax and enjoy your evening \u2014 your **`8:29 PM PST`** reminder is standing by for your **`8:30 PM Amrit`** Prometric booking right after slokas! \ud83e\ude94\ud83d\udc3b\u2728",
+        "topics": [
+          "amrit",
+          "bank",
+          "bonus",
+          "booking"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S61",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S61 (user)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[USER S61] next 10",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 61,
+        "role": "user",
+        "created_at": "2026-12-17T02:10:55Z",
+        "content_excerpt": "next 10",
+        "topics": [
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "topic:poor",
+      "type": "topic_entity",
+      "name": "poor",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'poor' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "poor"
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S62",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S62 (assistant)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[ASSISTANT S62] Let's go!! **Round 194 (`Q2156\u2013Q2165`) \u2014 Wednesday Bonus Set `3` (`30` Qs Today!)**: locking in **both** sides of `Poisson <-> Exponential` and `Cp <-> Cpk`, plus our top high-yield sticky favorites! --- ### Round 194 (`",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 62,
+        "role": "assistant",
+        "created_at": "2026-12-17T02:10:55Z",
+        "content_excerpt": "Let's go!! **Round 194 (`Q2156\u2013Q2165`) \u2014 Wednesday Bonus Set `3` (`30` Qs Today!)**: locking in **both** sides of `Poisson <-> Exponential` and `Cp <-> Cpk`, plus our top high-yield sticky favorites!\n\n---\n\n### Round 194 (`Q2156\u2013Q2165`)\n\n**Q2156.** Help-desk calls arrive randomly at an average rate of `12` calls per hour (a Poisson process). Which distribution models the continuous elapsed waiting time between one call and the next?\n- **A)** Exponential distribution\n- **B)** Binomial distribution\n- **C)** Uniform distribution\n- **D)** Hypergeometric distribution\n\n**Q2157.** At that same help desk, if the Black Belt wants the probability that **exactly `3` calls** arrive during the next `15`-minute window (a discrete count of arrivals in a fixed window), which distribution applies?\n- **A)** ",
+        "topics": [
+          "days",
+          "distribution",
+          "process",
+          "poor"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:a90c6258:S63",
+      "type": "chat_turn",
+      "name": "Chat a90c6258 Turn S63 (user)",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "[USER S63] a,c,b,a,b,c,d,a,a,b",
+      "metadata": {
+        "conversation_id": "a90c6258-88bd-4e23-ac96-ca9f35a26f27",
+        "step_index": 63,
+        "role": "user",
+        "created_at": "2026-12-17T02:21:44Z",
+        "content_excerpt": "a,c,b,a,b,c,d,a,a,b",
+        "topics": []
       }
     },
     {
@@ -32757,16 +32700,6 @@
           "approved",
           "badge"
         ]
-      }
-    },
-    {
-      "id": "topic:booking",
-      "type": "topic_entity",
-      "name": "booking",
-      "file_path": "chats/transcript_f23c575a.jsonl",
-      "description": "Shared domain topic 'booking' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "booking"
       }
     },
     {
@@ -33760,6 +33693,16 @@
       }
     },
     {
+      "id": "topic:right",
+      "type": "topic_entity",
+      "name": "right",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
+      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "right"
+      }
+    },
+    {
       "id": "topic:small",
       "type": "topic_entity",
       "name": "small",
@@ -33911,6 +33854,16 @@
           "haha",
           "hypergeometric"
         ]
+      }
+    },
+    {
+      "id": "topic:doing",
+      "type": "topic_entity",
+      "name": "doing",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
+      "description": "Shared domain topic 'doing' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "doing"
       }
     },
     {
@@ -98919,7 +98872,23 @@
       "target": "topic:distribution",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 11
+        "count": 26
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "topic:days",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "topic:process",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
       }
     },
     {
@@ -98932,7 +98901,7 @@
     },
     {
       "source": "chat_session:a90c6258",
-      "target": "topic:variation",
+      "target": "topic:exponential",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 9
@@ -98940,7 +98909,15 @@
     },
     {
       "source": "chat_session:a90c6258",
-      "target": "topic:error",
+      "target": "topic:poisson",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "topic:next",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 8
@@ -98948,34 +98925,10 @@
     },
     {
       "source": "chat_session:a90c6258",
-      "target": "topic:amrit",
+      "target": "topic:probability",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 7
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "topic:carrier",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 7
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "topic:freight",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 7
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "topic:pounds",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 7
+        "count": 8
       }
     },
     {
@@ -98988,210 +98941,6 @@
       "source": "chat_session:a90c6258",
       "target": "doc:documents/QUESTION_BANK_LOG.md",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S15",
-      "target": "topic:amrit",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S15",
-      "target": "topic:moon",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S15",
-      "target": "topic:still",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S15",
-      "target": "topic:house",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S15",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S16",
-      "target": "topic:doing",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S16",
-      "target": "topic:reminder",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S16",
-      "target": "topic:slokas",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S16",
-      "target": "topic:time",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S16",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S19",
-      "target": "topic:right",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S19",
-      "target": "topic:amrit",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S19",
-      "target": "topic:slokas",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S19",
-      "target": "topic:area",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S19",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S20",
-      "target": "topic:drill",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S20",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S35",
-      "target": "topic:carrier",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S35",
-      "target": "topic:variation",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S35",
-      "target": "topic:contribution",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S35",
-      "target": "topic:error",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S35",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:a90c6258:S36",
-      "target": "topic:socal",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S36",
-      "target": "topic:head",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S36",
-      "target": "topic:next",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:a90c6258:S36",
-      "target": "topic:thinking",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:a90c6258",
-      "target": "chat_turn:a90c6258:S36",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -99359,6 +99108,168 @@
     {
       "source": "chat_session:a90c6258",
       "target": "chat_turn:a90c6258:S51",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S58",
+      "target": "topic:distribution",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S58",
+      "target": "topic:answer",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S58",
+      "target": "topic:exponential",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S58",
+      "target": "topic:process",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S58",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S58",
+      "target": "doc:PERFORMANCE_TRACKER.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S59",
+      "target": "topic:good",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S59",
+      "target": "topic:learning",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S59",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S60",
+      "target": "topic:amrit",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S60",
+      "target": "topic:bank",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S60",
+      "target": "topic:bonus",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S60",
+      "target": "topic:booking",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S60",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S61",
+      "target": "topic:next",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S61",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:a90c6258:S62",
+      "target": "topic:days",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 16
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S62",
+      "target": "topic:distribution",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S62",
+      "target": "topic:process",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:a90c6258:S62",
+      "target": "topic:poor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S62",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:a90c6258",
+      "target": "chat_turn:a90c6258:S63",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -102448,7 +102359,7 @@
     }
   ],
   "file_hashes": {
-    "PERFORMANCE_TRACKER.md": "33f79546cdbe9ab916a2197feb2766ff40d6a72a866652a4ea8ab8eec2bb345e",
+    "PERFORMANCE_TRACKER.md": "3ce709b71efa811c962ed3a09201de147b5e8a01dc09af5cc4b7ae95104af932",
     "QWEN.md": "f4ed3eea7e86569bba563e22f0e0ae683e148abcad311c4d5823bf6ff039c88f",
     "README.md": "506319462ce0f0d62f6cbed53d6d0cdfa3c40623a05eacd6b881d9c3ddd8facf",
     "STUDY_ROADMAP_MAR2027.md": "0565fb20c8f9008ab7629f78fed3bdf076952045a4567cca7ccebd4e1e986a27",
@@ -102688,7 +102599,7 @@
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
     "Resume_And_Jobs/daily_job_radar.py": "7ececda5a0ffd21ddb3c15b12baa06287a4f86f7502a8adccd259d5f312669fe",
     "Resume_And_Jobs/make_resume.py": "5c0afa7a41757f69e929e3e0ffe4d670f9971d1c33a0dd0c29b0c2178ff7c092",
-    "chats/SHARED_SESSION_STATE.md": "a605d0a6ec86952f1c7604b11a2105160e59d87409327a40f3daf4c64fdccad0",
+    "chats/SHARED_SESSION_STATE.md": "f4ef386e945cdeae33f36294e6b0650502ef70c2ab4ba4d1812993c3b2797763",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -102701,7 +102612,7 @@
     "documents/ASQ_Sampling_Methods_Quick_Table.docx": "611a5b1986e4d296f6a1244d2c334d4f6688820f04a6cb8d6ff694b7b1f6ef0e",
     "documents/CAREER_APPLICATIONS_TRACKER.md": "e35d6ae3997f5cc4ee352b94462be6cef5bdbe812fb0f54c18beff5af37ac110",
     "documents/PValue_And_Cp_Cpk_Quick_Tables.docx": "7e146d9b535a8fa34793e0d7ecfd892041e75cd8a15e79777c55fa1babae79d5",
-    "documents/QUESTION_BANK_LOG.md": "cf41107b4994531776687b705b06062b60e260b47a16747fcf0e048d159bd521",
+    "documents/QUESTION_BANK_LOG.md": "71e0a2e25d69351afc255ca598ce2142b2111f4aa69c29bbecffd5ec34b09d7b",
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
@@ -102711,6 +102622,6 @@
     "documents/VI_B_Type_I_Type_II_Four_Outcome_Grid.docx": "6f738f86ff193feccd7eca04c5000a2b218a743c54f9e08db1cab7b299c673c8",
     "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx": "382793b7be5cb06baac9caaeeb4c0d3acd30b32794c8b1c9795ce43bc46aa71f",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "eb219ca2f31c56c08f7d7f0837963cfbd7e377fa15abe7bbcc632789f4bd4ca7"
+    "repo.md": "19afeb666c646dbb704ef1aa4eec8ee2ca8de88c16b27e160ad9e599813317e2"
   }
 }
