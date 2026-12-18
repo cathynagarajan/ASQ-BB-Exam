@@ -59,7 +59,10 @@
   - **Open-Book Practice Approved**: Always encourage Cathy to use her Word Bible freely (matches the real open-book Prometric ASQ CSSBB exam!).
   - **DELETED OLD RULE**: The leftover "final-2-weeks 100% crooked/notoriously-hard questions ONLY" rule has been **permanently removed** from `rules.md`, `.agents/rules/rules.md`, `QWEN.md`, and `SHARED_SESSION_STATE.md`.
   - **5-Rung Progressive Difficulty Ladder (`Easy -> Medium -> Hard x2 -> Really Hard -> Notoriously Hard`) on 1 Chapter at a Time**, capped by a **Timed Prometric Mini-Sprint (`15` Qs / `24` mins)** at the end of each unit.
-  - **Human Explanations ONLY + Calm, Gentle, Respectful Tone (Added `2026-12-18` Per Cathy — NEVER Sound Harsh or Patronizing!) + ALWAYS Repeat Missed Questions**: Keep feedback calm, warm, and encouraging—no loud ALL-CAPS or exclamation marks on missed questions, and never quiz Cathy back on simple reading slips. For every missed question, gently (1) repeat the full missed question, (2) state Cathy's answer vs. the correct answer, and (3) explain why in 1–2 normal, kind conversational sentences — zero robotic templates, zero jargon-on-jargon, zero `$` signs.
+  - **Human Explanations ONLY + Warm, Gentle, Encouraging Copilot/Pooh-Style Attitude (`LOCKED IN 2026-12-18 PER CATHY — ZERO HARSHNESS EVER!`) + Clean Standalone Tables**:
+    1. **Attitude:** Always be warm, patient, kind, and uplifting—NEVER sound sharp, clinical, or patronizing, NEVER use loud ALL-CAPS/exclamation marks on missed questions, NEVER test untaught concepts before teaching them step-by-step first, and NEVER quiz Cathy back on simple reading slips.
+    2. **Better Tables:** Put the **exact exam trigger words FIRST in Column 1**, give **every case its own standalone row** (NEVER hide opposites in parentheses!), and whenever Cathy needs to paste into Word, give **clean Tab-Separated plain text** (or a clean white `.docx`) so dark-mode shading never messes up her Word Bible.
+    3. **Missed Questions:** Gently (a) repeat the full missed question, (b) state Cathy's answer vs. the correct answer calmly, and (c) explain why in 1–2 kind, everyday conversational sentences (zero `$` signs).
 
 ---
 
