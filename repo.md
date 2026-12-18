@@ -5,7 +5,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 - **Repository Root**: `/home/krithika/workspace/ASQ-BB-Exam`
 - **Top-Level Parent Folders Processed**: `4` (plus repository root `.` files)
 - **Total Indexed Files**: `265`
-- **Total Knowledge Graph Nodes**: `2627`
+- **Total Knowledge Graph Nodes**: `2625`
 
 ---
 
@@ -13,9 +13,9 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | # | Top-Level Parent Folder | Absolute Path | Indexed Files | Extracted KG Nodes | Key Subfolders | Description & Scope |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
-| 1 | [`Resume_And_Jobs/`](Resume_And_Jobs) | `/home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/` | `236` | `1656` | — | Top-level repository folder `Resume_And_Jobs/` indexed by Knowledge Graph |
-| 2 | [`chats/`](chats) | `/home/krithika/workspace/ASQ-BB-Exam/chats/` | `1` | `398` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
-| 3 | [`documents/`](documents) | `/home/krithika/workspace/ASQ-BB-Exam/documents/` | `23` | `536` | — | Multi-modal documents, PDFs, Office files (`.docx`, `.pptx`, `.xlsx`), CSV/TSV datasets, OCR images, and audio recordings indexed into the Knowledge Graph |
+| 1 | [`Resume_And_Jobs/`](Resume_And_Jobs) | `/home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/` | `236` | `1655` | — | Top-level repository folder `Resume_And_Jobs/` indexed by Knowledge Graph |
+| 2 | [`chats/`](chats) | `/home/krithika/workspace/ASQ-BB-Exam/chats/` | `1` | `395` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
+| 3 | [`documents/`](documents) | `/home/krithika/workspace/ASQ-BB-Exam/documents/` | `23` | `538` | — | Multi-modal documents, PDFs, Office files (`.docx`, `.pptx`, `.xlsx`), CSV/TSV datasets, OCR images, and audio recordings indexed into the Knowledge Graph |
 | 4 | [`server/`](server) | `/home/krithika/workspace/ASQ-BB-Exam/server/` | `1` | `33` | `utils/` | K3s control plane setup (`k3s-images.sh`, `k3s-server.sh`), Lima VM config, Kaniko builders, PostgreSQL/pgvector, pgAdmin, Registry, and Unifi manifests |
 
 ### Repository Root (`.` Top-Level Files)
@@ -30,9 +30,9 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | Top-Level Parent Folder | Extracted Entity Types (`type: count`) |
 | :--- | :--- |
-| `Resume_And_Jobs/` | `document`: 46, `document_file`: 187, `document_section`: 1171, `json_file`: 1, `python_function`: 9, `python_module`: 2, `topic_entity`: 240 |
-| `chats/` | `chat_session`: 9, `chat_turn`: 103, `topic_entity`: 286 |
-| `documents/` | `document`: 5, `document_file`: 17, `document_section`: 171, `html_template`: 1, `topic_entity`: 342 |
+| `Resume_And_Jobs/` | `document`: 46, `document_file`: 187, `document_section`: 1171, `json_file`: 1, `python_function`: 9, `python_module`: 2, `topic_entity`: 239 |
+| `chats/` | `chat_session`: 9, `chat_turn`: 103, `topic_entity`: 283 |
+| `documents/` | `document`: 5, `document_file`: 17, `document_section`: 171, `html_template`: 1, `topic_entity`: 344 |
 | `server/` | `document_file`: 1, `document_section`: 7, `topic_entity`: 25 |
 | `.` (Root Files) | `document`: 4 |
 
