@@ -1,47 +1,46 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-19T19:47:36.834153+00:00",
-    "total_files_indexed": 268,
-    "total_nodes": 2671,
-    "total_edges": 9147,
+    "generated_at": "2026-12-19T19:49:57.781279+00:00",
+    "total_files_indexed": 269,
+    "total_nodes": 2697,
+    "total_edges": 9230,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 103,
       "document": 55,
-      "document_file": 208,
-      "document_section": 1377,
+      "document_file": 209,
+      "document_section": 1392,
       "html_template": 1,
       "json_file": 1,
       "python_function": 9,
       "python_module": 2,
-      "topic_entity": 906
+      "topic_entity": 916
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [],
-    "modified": [
-      "chats/SHARED_SESSION_STATE.md",
-      "documents/QUESTION_BANK_LOG.md"
+    "added": [
+      "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx"
     ],
+    "modified": [],
     "removed": [],
     "files_parsed": 1,
-    "files_cached_reused": 266,
+    "files_cached_reused": 267,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 17,
-      "nodes_deleted": 12,
-      "edges_upserted": 27,
-      "edges_deleted": 23,
-      "wiki_pages_upserted": 1,
+      "nodes_upserted": 41,
+      "nodes_deleted": 7,
+      "edges_upserted": 99,
+      "edges_deleted": 13,
+      "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 3,
+      "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2671,
-      "total_edges_in_db": 9147,
-      "total_files_tracked": 269
+      "total_nodes_in_db": 2697,
+      "total_edges_in_db": 9230,
+      "total_files_tracked": 270
     }
   },
   "nodes": [
@@ -24089,7 +24088,7 @@
       "id": "topic:time",
       "type": "topic_entity",
       "name": "time",
-      "file_path": "chats/transcript_8f41423a.jsonl",
+      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
       "description": "Shared domain topic 'time' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "time"
@@ -24174,7 +24173,7 @@
       "id": "topic:anova",
       "type": "topic_entity",
       "name": "anova",
-      "file_path": "chats/transcript_8f41423a.jsonl",
+      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
       "description": "Shared domain topic 'anova' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "anova"
@@ -24217,7 +24216,7 @@
       "id": "topic:chi-square",
       "type": "topic_entity",
       "name": "chi-square",
-      "file_path": "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx",
+      "file_path": "chats/transcript_8f41423a.jsonl",
       "description": "Shared domain topic 'chi-square' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "chi-square"
@@ -25552,7 +25551,7 @@
       "id": "topic:cause",
       "type": "topic_entity",
       "name": "cause",
-      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
       "description": "Shared domain topic 'cause' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "cause"
@@ -29913,6 +29912,16 @@
       }
     },
     {
+      "id": "topic:fitted",
+      "type": "topic_entity",
+      "name": "fitted",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'fitted' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "fitted"
+      }
+    },
+    {
       "id": "topic:plot",
       "type": "topic_entity",
       "name": "plot",
@@ -29920,26 +29929,6 @@
       "description": "Shared domain topic 'plot' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "plot"
-      }
-    },
-    {
-      "id": "topic:independence",
-      "type": "topic_entity",
-      "name": "independence",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'independence' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "independence"
-      }
-    },
-    {
-      "id": "topic:normality",
-      "type": "topic_entity",
-      "name": "normality",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'normality' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "normality"
       }
     },
     {
@@ -29953,6 +29942,200 @@
       }
     },
     {
+      "id": "topic:r-squared",
+      "type": "topic_entity",
+      "name": "r-squared",
+      "file_path": "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'r-squared' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "r-squared"
+      }
+    },
+    {
+      "id": "topic:independence",
+      "type": "topic_entity",
+      "name": "independence",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'independence' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "independence"
+      }
+    },
+    {
+      "id": "topic:exact",
+      "type": "topic_entity",
+      "name": "exact",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'exact' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "exact"
+      }
+    },
+    {
+      "id": "topic:normality",
+      "type": "topic_entity",
+      "name": "normality",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'normality' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "normality"
+      }
+    },
+    {
+      "id": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "type": "document_file",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Document VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx (15 section(s)): ASQ CSSBB Exhaustive Master Sheet \u2014 Regression, Durbin-Watson, Heteroscedasticity, All Combos & Remedies Tab 6 (Analyze \u2014 BoK VI.A.1 & VI.A.2): 29 Standalone Trigger-Phrase Rows | ",
+      "metadata": {
+        "format": "docx",
+        "section_count": 15,
+        "size_bytes": 6154,
+        "topics": [
+          "failed",
+          "fitted",
+          "plot",
+          "passed",
+          "r-squared",
+          "independence",
+          "exact",
+          "normality"
+        ]
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:1",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 1]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 1 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: ASQ CSSBB Exhaustive Master Sheet \u2014 Regression, Durbin-Watson, Heteroscedasticity, All Combos & Remedies Tab 6 (Analyze \u2014 BoK VI.A.1 & VI.A.2): 29 Standalone Trigger-Phrase Rows | Zero Hidden Opposites | Exact Causes & R",
+      "metadata": {
+        "section_index": 1,
+        "section_type": "section",
+        "text_excerpt": "ASQ CSSBB Exhaustive Master Sheet \u2014 Regression, Durbin-Watson, Heteroscedasticity, All Combos & Remedies\nTab 6 (Analyze \u2014 BoK VI.A.1 & VI.A.2): 29 Standalone Trigger-Phrase Rows | Zero Hidden Opposites | Exact Causes & Remedies\nTable 1: Complete Residual, Durbin-Watson, Heteroscedasticity, Linearity & VIF Decoder (10 Standalone Rows)\nExact Trigger Phrases Printed in Question\nWhat It Checks\nStatus\nWhy It Happens in Real Life\nExact ASQ Remedy to Pick",
+        "char_count": 452
+      }
+    },
+    {
+      "id": "topic:durbin-watson",
+      "type": "topic_entity",
+      "name": "durbin-watson",
+      "file_path": "chats/transcript_24edda6e.jsonl",
+      "description": "Shared domain topic 'durbin-watson' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "durbin-watson"
+      }
+    },
+    {
+      "id": "topic:heteroscedasticity",
+      "type": "topic_entity",
+      "name": "heteroscedasticity",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'heteroscedasticity' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "heteroscedasticity"
+      }
+    },
+    {
+      "id": "topic:remedies",
+      "type": "topic_entity",
+      "name": "remedies",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'remedies' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "remedies"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:2",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 2]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 2 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Durbin-Watson = 1.5 to 2.5 (e.g., DW = 1.97, 2.00, 2.03 \u2014 near 2.0) Independence of residuals (Time Order) PASSED DW is a 0-to-4 ruler (NOT a p-value!). Sitting near 2.0 means zero time drift. No fix needed for Independe",
+      "metadata": {
+        "section_index": 2,
+        "section_type": "section",
+        "text_excerpt": "Durbin-Watson = 1.5 to 2.5 (e.g., DW = 1.97, 2.00, 2.03 \u2014 near 2.0)\nIndependence of residuals (Time Order)\nPASSED\nDW is a 0-to-4 ruler (NOT a p-value!). Sitting near 2.0 means zero time drift.\nNo fix needed for Independence \u2014 check Shapiro, Fitted Plot, or VIF instead!\nDurbin-Watson < 1.5 / near 0 (e.g., DW = 0.21) OR \"Long runs of + then - residuals over time\"\nIndependence (Positive Autocorrelation)\nFAILED",
+        "char_count": 410
+      }
+    },
+    {
+      "id": "topic:near",
+      "type": "topic_entity",
+      "name": "near",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'near' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "near"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:3",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 3]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 3 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Gradual tool wear, room-temperature drift, warm-up, or batch carryover from item to item. Add the missing time / run-order / lag variable into the model, or use ARIMA / time-series. Durbin-Watson > 2.5 / near 4 (e.g., DW",
+      "metadata": {
+        "section_index": 3,
+        "section_type": "section",
+        "text_excerpt": "Gradual tool wear, room-temperature drift, warm-up, or batch carryover from item to item.\nAdd the missing time / run-order / lag variable into the model, or use ARIMA / time-series.\nDurbin-Watson > 2.5 / near 4 (e.g., DW = 3.82) OR \"Rapid sawtooth alternating +/- zig-zag\"\nIndependence (Negative Autocorrelation)\nFAILED\nOperator over-adjusting (tampering) after every piece, or alternating Left/Right mold cavities.\nStop operator over-adjustment (tampering) or separate/stratify alternating cavities.\nShapiro-Wilk p >= 0.05 (e.g., 0.48, 0.61) OR \"Points hug straight diagonal line on Normal Plot\"",
+        "char_count": 596
+      }
+    },
+    {
+      "id": "topic:alternating",
+      "type": "topic_entity",
+      "name": "alternating",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'alternating' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "alternating"
+      }
+    },
+    {
+      "id": "topic:cavities",
+      "type": "topic_entity",
+      "name": "cavities",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'cavities' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cavities"
+      }
+    },
+    {
+      "id": "topic:item",
+      "type": "topic_entity",
+      "name": "item",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'item' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "item"
+      }
+    },
+    {
+      "id": "topic:operator",
+      "type": "topic_entity",
+      "name": "operator",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'operator' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "operator"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:4",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 4]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 4 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Normality of residuals PASSED Errors follow a clean, symmetric bell curve around the regression line. No fix needed for Normality \u2014 check DW, Fitted Plot, or VIF instead! Shapiro-Wilk p < 0.05 (e.g., 0.003) OR \"S-curve /",
+      "metadata": {
+        "section_index": 4,
+        "section_type": "section",
+        "text_excerpt": "Normality of residuals\nPASSED\nErrors follow a clean, symmetric bell curve around the regression line.\nNo fix needed for Normality \u2014 check DW, Fitted Plot, or VIF instead!\nShapiro-Wilk p < 0.05 (e.g., 0.003) OR \"S-curve / Banana bow / heavy tails on Normal Plot\"\nNormality of residuals\nFAILED\nSkewed response data, extreme outlier, or 2 unseparated machines/suppliers mixed together.",
+        "char_count": 382
+      }
+    },
+    {
       "id": "topic:residuals",
       "type": "topic_entity",
       "name": "residuals",
@@ -29960,6 +30143,309 @@
       "description": "Shared domain topic 'residuals' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "residuals"
+      }
+    },
+    {
+      "id": "topic:around",
+      "type": "topic_entity",
+      "name": "around",
+      "file_path": "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'around' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "around"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:5",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 5]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 5 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Stratify mixed machines/batches, investigate special-cause outliers, or Box-Cox / Johnson on Y. \"Random horizontal band / structureless cloud around 0\" on Residuals vs. Fitted Plot Linearity & Constant Variance (Homosced",
+      "metadata": {
+        "section_index": 5,
+        "section_type": "section",
+        "text_excerpt": "Stratify mixed machines/batches, investigate special-cause outliers, or Box-Cox / Johnson on Y.\n\"Random horizontal band / structureless cloud around 0\" on Residuals vs. Fitted Plot\nLinearity & Constant Variance (Homoscedasticity)\nPASSED\nStraight-line model fits evenly across low, medium, and high predicted values.\nNo fix needed \u2014 healthy homoscedastic linear fit.\n\"Widening Funnel / Cone / Megaphone\" OR \"residual spread increases as fitted Y increases\"\nConstant Variance (Heteroscedasticity)",
+        "char_count": 494
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:6",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 6]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 6 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: FAILED Large shipments/orders/parts naturally fluctuate by bigger amounts than small ones. Apply variance-stabilizing Box-Cox transformation (log Y or sqrt Y) or Weighted Least Squares (WLS). \"Narrowing Reverse-Funnel\" (",
+      "metadata": {
+        "section_index": 6,
+        "section_type": "section",
+        "text_excerpt": "FAILED\nLarge shipments/orders/parts naturally fluctuate by bigger amounts than small ones.\nApply variance-stabilizing Box-Cox transformation (log Y or sqrt Y) or Weighted Least Squares (WLS).\n\"Narrowing Reverse-Funnel\" (\"residual spread shrinks at high fitted Y\")\nConstant Variance (Heteroscedasticity)\nFAILED\nHard upper cap / 100% ceiling squeezes variation at the high end.\nApply variance-stabilizing transformation (e.g., arcsine/logit for proportions, Box-Cox) or WLS.",
+        "char_count": 472
+      }
+    },
+    {
+      "id": "topic:apply",
+      "type": "topic_entity",
+      "name": "apply",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "apply"
+      }
+    },
+    {
+      "id": "topic:box-cox",
+      "type": "topic_entity",
+      "name": "box-cox",
+      "file_path": "documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'box-cox' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "box-cox"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:7",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 7]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 7 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: \"U-Shape / Inverted-U Arch / Bowl / Parabola\" on Residuals vs. Fitted Plot Linearity (Model Form) FAILED True physical relationship is curved (e.g., yield peaks at 180 C then drops), straight line missed it. Add a quadra",
+      "metadata": {
+        "section_index": 7,
+        "section_type": "section",
+        "text_excerpt": "\"U-Shape / Inverted-U Arch / Bowl / Parabola\" on Residuals vs. Fitted Plot\nLinearity (Model Form)\nFAILED\nTrue physical relationship is curved (e.g., yield peaks at 180 C then drops), straight line missed it.\nAdd a quadratic / polynomial curved term (X-squared) to the regression equation.\nVIF > 5 or > 10 OR \"High R-sq (95%) & overall F p < 0.001, yet individual X p-values > 0.05\"\nNo Multicollinearity (Predictor Table)\nFAILED",
+        "char_count": 427
+      }
+    },
+    {
+      "id": "topic:curved",
+      "type": "topic_entity",
+      "name": "curved",
+      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'curved' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "curved"
+      }
+    },
+    {
+      "id": "topic:arch",
+      "type": "topic_entity",
+      "name": "arch",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'arch' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "arch"
+      }
+    },
+    {
+      "id": "topic:bowl",
+      "type": "topic_entity",
+      "name": "bowl",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'bowl' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "bowl"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:8",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 8]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 8 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Two X predictors are clones measuring the exact same thing (e.g., Temp in C and Temp in F). Drop/remove the redundant X predictor, combine X's via PCA, or use Ridge Regression. Table 2: All 10 Prometric Multi-Clue Combo ",
+      "metadata": {
+        "section_index": 8,
+        "section_type": "section",
+        "text_excerpt": "Two X predictors are clones measuring the exact same thing (e.g., Temp in C and Temp in F).\nDrop/remove the redundant X predictor, combine X's via PCA, or use Ridge Regression.\nTable 2: All 10 Prometric Multi-Clue Combo Traps (Decoy Pass vs. Real Failure + Exact Remedy)\nAll 10 Multi-Clue Exam Combos (Exact Clues Paired Together)\nDecoy Clue(s) That PASSED\nReal Issue That FAILED (Pick This!)\nExact ASQ Action / Remedy\nDW = 2.03 + Shapiro p = 0.003 (S-Curve Normal Plot) + Random Fitted Band",
+        "char_count": 491
+      }
+    },
+    {
+      "id": "topic:decoy",
+      "type": "topic_entity",
+      "name": "decoy",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'decoy' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "decoy"
+      }
+    },
+    {
+      "id": "topic:multi-clue",
+      "type": "topic_entity",
+      "name": "multi-clue",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'multi-clue' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "multi-clue"
+      }
+    },
+    {
+      "id": "topic:real",
+      "type": "topic_entity",
+      "name": "real",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'real' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "real"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:9",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 9]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 9 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Independence (DW near 2) & Constant Variance passed FAILED: Normality of residuals Stratify mixed batches/machines, check outliers, or Box-Cox on Y DW = 0.21 + Shapiro p = 0.61 (Straight Normal Plot) + Random Fitted Band",
+      "metadata": {
+        "section_index": 9,
+        "section_type": "section",
+        "text_excerpt": "Independence (DW near 2) & Constant Variance passed\nFAILED: Normality of residuals\nStratify mixed batches/machines, check outliers, or Box-Cox on Y\nDW = 0.21 + Shapiro p = 0.61 (Straight Normal Plot) + Random Fitted Band\nNormality & Constant Variance passed\nFAILED: Independence (Positive Autocorrelation)\nAdd missing time / lag variable to model or use ARIMA\nDW = 3.82 + Shapiro p = 0.58 (Straight Normal Plot) + Random Fitted Band",
+        "char_count": 432
+      }
+    },
+    {
+      "id": "topic:band",
+      "type": "topic_entity",
+      "name": "band",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'band' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "band"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:10",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 10]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 10 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Normality & Constant Variance passed FAILED: Independence (Negative Autocorrelation) Stop operator over-adjustment (tampering) / separate alternating cavities DW = 1.98 + Shapiro p = 0.54 (Straight Normal) + Widening Fun",
+      "metadata": {
+        "section_index": 10,
+        "section_type": "section",
+        "text_excerpt": "Normality & Constant Variance passed\nFAILED: Independence (Negative Autocorrelation)\nStop operator over-adjustment (tampering) / separate alternating cavities\nDW = 1.98 + Shapiro p = 0.54 (Straight Normal) + Widening Funnel / Megaphone\nIndependence & Normality both passed\nFAILED: Heteroscedasticity (Non-Constant Variance)\nVariance-stabilizing Box-Cox (log Y or sqrt Y) or Weighted Least Squares (WLS)\nDW = 2.01 + Shapiro p = 0.49 (Straight Normal) + U-Shape / Arch on Fitted Plot",
+        "char_count": 481
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:11",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 11]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 11 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Independence & Normality both passed FAILED: Linearity (Curved relationship missed) Add quadratic / polynomial curved term (X-squared) to model DW = 2.00 + Shapiro p = 0.55 + Random Fitted Band + VIF = 16.4 ALL residual ",
+      "metadata": {
+        "section_index": 11,
+        "section_type": "section",
+        "text_excerpt": "Independence & Normality both passed\nFAILED: Linearity (Curved relationship missed)\nAdd quadratic / polynomial curved term (X-squared) to model\nDW = 2.00 + Shapiro p = 0.55 + Random Fitted Band + VIF = 16.4\nALL residual plots passed (VIF hides in table!)\nFAILED: Multicollinearity (Correlated twin X's)\nDrop redundant X predictor, combine X's via PCA, or use Ridge Regression\nWidening Funnel on Fitted Plot + Right-Skewed / S-Curve Normal Plot TOGETHER",
+        "char_count": 452
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:12",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 12]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 12 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Independence passed FAILED: Both Heteroscedasticity & Skewed Normality Box-Cox transformation on Y (log Y or sqrt Y) fixes BOTH funnel & skew at once! R-squared = 96% (looks great!) + Clear U-Shape Arch on Residuals vs. ",
+      "metadata": {
+        "section_index": 12,
+        "section_type": "section",
+        "text_excerpt": "Independence passed\nFAILED: Both Heteroscedasticity & Skewed Normality\nBox-Cox transformation on Y (log Y or sqrt Y) fixes BOTH funnel & skew at once!\nR-squared = 96% (looks great!) + Clear U-Shape Arch on Residuals vs. Fitted Plot\nHigh R-squared is a DECOY trap!\nFAILED: Linearity (never trust R-sq without residuals)\nDo NOT accept straight line \u2014 add quadratic X-squared term!\nAdding X4 nudges R-squared UP (82.0% -> 82.3%) while Adjusted R-squared DROPS (80% -> 78%)",
+        "char_count": 469
+      }
+    },
+    {
+      "id": "topic:accept",
+      "type": "topic_entity",
+      "name": "accept",
+      "file_path": "documents/VI_B_Type_I_Type_II_Four_Outcome_Grid.docx",
+      "description": "Shared domain topic 'accept' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "accept"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:13",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 13]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 13 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Raw R-squared always rises (decoy!) FAILED: Overfitting with a useless junk predictor X4 Rely on Adjusted R-squared (or Mallows' Cp near p) and DROP useless X4! 1 extreme point far out in X (High Leverage) with Cook's Di",
+      "metadata": {
+        "section_index": 13,
+        "section_type": "section",
+        "text_excerpt": "Raw R-squared always rises (decoy!)\nFAILED: Overfitting with a useless junk predictor X4\nRely on Adjusted R-squared (or Mallows' Cp near p) and DROP useless X4!\n1 extreme point far out in X (High Leverage) with Cook's Distance > 1 pulling the slope\nBulk of points fit cleanly\nFAILED: Influential / High-Leverage Outlier\nInvestigate special cause / typo FIRST; never delete blind without root cause!\nTable 3: Complete Regression Models, Equations, Logistic, Adjusted R-sq & CI vs. PI Rules (9 Standalone Rows)",
+        "char_count": 508
+      }
+    },
+    {
+      "id": "topic:adjusted",
+      "type": "topic_entity",
+      "name": "adjusted",
+      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'adjusted' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "adjusted"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:14",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 14]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 14 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: Exact Regression Model / Equation Trigger Phrase Concept / Tool Name Simple Plain-English Rule Exact Exam Formula / Pick \"Correlation r = -0.90 -> what % of variation in Y is explained by X?\" Coefficient of Determination",
+      "metadata": {
+        "section_index": 14,
+        "section_type": "section",
+        "text_excerpt": "Exact Regression Model / Equation Trigger Phrase\nConcept / Tool Name\nSimple Plain-English Rule\nExact Exam Formula / Pick\n\"Correlation r = -0.90 -> what % of variation in Y is explained by X?\"\nCoefficient of Determination (R-squared)\nSquare r (minus sign vanishes!) and convert to %.\n(-0.90) x (-0.90) = 0.81 = 81% explained (19% unexplained noise)",
+        "char_count": 347
+      }
+    },
+    {
+      "id": "topic:explained",
+      "type": "topic_entity",
+      "name": "explained",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'explained' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "explained"
+      }
+    },
+    {
+      "id": "topic:coefficient",
+      "type": "topic_entity",
+      "name": "coefficient",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'coefficient' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "coefficient"
+      }
+    },
+    {
+      "id": "topic:concept",
+      "type": "topic_entity",
+      "name": "concept",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Shared domain topic 'concept' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "concept"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:15",
+      "type": "document_section",
+      "name": "VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx [Section 15]",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "description": "Section 15 of VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx: \"Strong correlation r = +0.94 observed -> does X cause Y?\" Correlation vs. Causation Observational regression NEVER proves cause-and-effect (lurking variable could drive both). Pick: Correlation shows linear association ",
+      "metadata": {
+        "section_index": 15,
+        "section_type": "section",
+        "text_excerpt": "\"Strong correlation r = +0.94 observed -> does X cause Y?\"\nCorrelation vs. Causation\nObservational regression NEVER proves cause-and-effect (lurking variable could drive both).\nPick: Correlation shows linear association ONLY; run a controlled DOE to prove causation.\n\"Compare Model A (2 predictors) vs. Model B (5 predictors)\"\nAdjusted R-squared (and Mallows' Cp)\nRaw R-squared never drops when adding X's; Adjusted R-squared penalizes junk X's.\nPick Adjusted R-squared (highest) or Mallows' Cp closest to number of parameters p.",
+        "char_count": 529
+      }
+    },
+    {
+      "id": "topic:causation",
+      "type": "topic_entity",
+      "name": "causation",
+      "file_path": "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'causation' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "causation"
       }
     },
     {
@@ -29995,16 +30481,6 @@
         "section_type": "section",
         "text_excerpt": "TAB 6 \u2014 ANALYZE PHASE (ASQ 2022 BoK VI.A.2 & VI.A.3)\nRegression Diagnostics, Durbin-Watson, Residual Shapes & VIF Master Cheat Sheet\nDurbin-Watson 0-to-4 Ruler  |  Normal Plot (Straight / S-Curve / Banana)  |  Residuals vs. Fitted (U-Shape / Funnel)  |  VIF  |  Prometric Combo Traps & Remedies\nGOLDEN POKA-YOKE #1: NEVER EXPECT DURBIN-WATSON TO BE 2.0000 ON THE NOSE!\n1.50 to 2.50 = SAFE GREEN ZONE (Independence PASSED 100%)! Numbers like 1.97, 2.00, 2.01, or 2.05 mean ZERO autocorrelation \u2014 just natural random bounce around 2.0!\nBelow 1.5 (near 0, like 0.19 or 0.25) = Positive Autocorrelation (Independence FAILED). Above 2.5 (near 4, like 3.70 or 3.85) = Negative / Alternating Autocorrelation (Independence FAILED).\n1. The Durbin-Watson (DW) 0.0 to 4.0 Ruler \u2014 Tests INDEPENDENCE Over Time\nDW",
         "char_count": 811
-      }
-    },
-    {
-      "id": "topic:durbin-watson",
-      "type": "topic_entity",
-      "name": "durbin-watson",
-      "file_path": "chats/transcript_24edda6e.jsonl",
-      "description": "Shared domain topic 'durbin-watson' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "durbin-watson"
       }
     },
     {
@@ -30061,16 +30537,6 @@
       }
     },
     {
-      "id": "topic:exact",
-      "type": "topic_entity",
-      "name": "exact",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'exact' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "exact"
-      }
-    },
-    {
       "id": "doc_sec:documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx:3",
       "type": "document_section",
       "name": "VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx [Section 3]",
@@ -30081,16 +30547,6 @@
         "section_type": "section",
         "text_excerpt": "\u2022 Random scatter around 0 in time order\u2022 No runs, no sawtooth zig-zag\nNOTHING FAILED HERE!Independence PASSED 100%\nNo independence fix needed \u2014 check Shapiro-Wilk / Normal Plot, Funnel, U-Shape, or VIF to find what actually failed!\nDW > 2.5(Near 4: e.g., 3.70, 3.85)\n\u2022 Alternating zig-zag (+, -, +, -)\u2022 Sawtooth up-down-up-down pattern\u2022 Operator over-adjusting / tampering\nINDEPENDENCE FAILED(Negative Autocorrelation)\nStop operator over-adjustment (tampering), check alternating 2-cavity / 2-spindle sampling order, or alternating batches.\n2. Plot Shape Decoder \u2014 Check WHICH Plot Name Is Printed + VIF!",
         "char_count": 604
-      }
-    },
-    {
-      "id": "topic:alternating",
-      "type": "topic_entity",
-      "name": "alternating",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'alternating' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "alternating"
       }
     },
     {
@@ -30143,26 +30599,6 @@
       }
     },
     {
-      "id": "topic:curved",
-      "type": "topic_entity",
-      "name": "curved",
-      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'curved' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "curved"
-      }
-    },
-    {
-      "id": "topic:fitted",
-      "type": "topic_entity",
-      "name": "fitted",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'fitted' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "fitted"
-      }
-    },
-    {
       "id": "doc_sec:documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx:7",
       "type": "document_section",
       "name": "VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx [Section 7]",
@@ -30183,16 +30619,6 @@
       "description": "Shared domain topic 'correlated' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "correlated"
-      }
-    },
-    {
-      "id": "topic:box-cox",
-      "type": "topic_entity",
-      "name": "box-cox",
-      "file_path": "documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'box-cox' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "box-cox"
       }
     },
     {
@@ -30294,7 +30720,7 @@
       "id": "topic:printed",
       "type": "topic_entity",
       "name": "printed",
-      "file_path": "chats/transcript_8f41423a.jsonl",
+      "file_path": "documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx",
       "description": "Shared domain topic 'printed' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "printed"
@@ -30405,16 +30831,6 @@
       }
     },
     {
-      "id": "topic:near",
-      "type": "topic_entity",
-      "name": "near",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'near' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "near"
-      }
-    },
-    {
       "id": "topic:batches",
       "type": "topic_entity",
       "name": "batches",
@@ -30474,16 +30890,6 @@
       }
     },
     {
-      "id": "topic:arch",
-      "type": "topic_entity",
-      "name": "arch",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'arch' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "arch"
-      }
-    },
-    {
       "id": "doc_sec:documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx:7",
       "type": "document_section",
       "name": "VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx [Section 7]",
@@ -30494,16 +30900,6 @@
         "section_type": "section",
         "text_excerpt": "VIF > 5 or > 10 (OR \"High R-sq 94%, but individual X p-values > 0.05\")\nNo Multicollinearity (X predictors)\nFAILED\nTwo X's are redundant clones measuring the same thing (e.g., Temp C and Temp F).\nDrop the redundant X predictor, combine X's with PCA, or use Ridge Regression.\n2. All 6 Multi-Clue Exam Combos (Spotting the Decoy Pass vs. the Real Failure)\nAll-Combos Exam Question Clues\nDecoy Clue That PASSED",
         "char_count": 406
-      }
-    },
-    {
-      "id": "topic:decoy",
-      "type": "topic_entity",
-      "name": "decoy",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'decoy' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "decoy"
       }
     },
     {
@@ -30520,7 +30916,7 @@
       "id": "topic:temp",
       "type": "topic_entity",
       "name": "temp",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "file_path": "chats/transcript_8f41423a.jsonl",
       "description": "Shared domain topic 'temp' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "temp"
@@ -30649,16 +31045,6 @@
       }
     },
     {
-      "id": "topic:adjusted",
-      "type": "topic_entity",
-      "name": "adjusted",
-      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'adjusted' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "adjusted"
-      }
-    },
-    {
       "id": "doc_file:documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
       "type": "document_file",
       "name": "VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
@@ -30783,16 +31169,6 @@
       }
     },
     {
-      "id": "topic:r-squared",
-      "type": "topic_entity",
-      "name": "r-squared",
-      "file_path": "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'r-squared' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "r-squared"
-      }
-    },
-    {
       "id": "doc_sec:documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx:5",
       "type": "document_section",
       "name": "VI_A_Regression_Complete_Master_Cheat_Sheet.docx [Section 5]",
@@ -30819,7 +31195,7 @@
       "id": "topic:multicollinearity",
       "type": "topic_entity",
       "name": "multicollinearity",
-      "file_path": "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
+      "file_path": "chats/transcript_8f41423a.jsonl",
       "description": "Shared domain topic 'multicollinearity' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "multicollinearity"
@@ -30895,16 +31271,6 @@
         "section_type": "section",
         "text_excerpt": "Drop one of the redundant correlated X variables and re-run.\nPredicting OUTSIDE collected X range (e.g., 650 F from 300-400 F data)\nExtrapolation!\nUnreliable / risky prediction \u2014 never trust the line outside your observed range.\n'High r proves X causes Y'\nCorrelation != Causation trap!\nFALSE! Only a controlled experiment (DOE) proves causation.",
         "char_count": 346
-      }
-    },
-    {
-      "id": "topic:causation",
-      "type": "topic_entity",
-      "name": "causation",
-      "file_path": "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'causation' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "causation"
       }
     },
     {
@@ -31033,16 +31399,6 @@
       "description": "Shared domain topic 'single' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "single"
-      }
-    },
-    {
-      "id": "topic:around",
-      "type": "topic_entity",
-      "name": "around",
-      "file_path": "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'around' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "around"
       }
     },
     {
@@ -31191,16 +31547,6 @@
       }
     },
     {
-      "id": "topic:real",
-      "type": "topic_entity",
-      "name": "real",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'real' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "real"
-      }
-    },
-    {
       "id": "doc_file:documents/VI_B_Type_I_Type_II_Four_Outcome_Grid.docx",
       "type": "document_file",
       "name": "VI_B_Type_I_Type_II_Four_Outcome_Grid.docx",
@@ -31259,16 +31605,6 @@
         "section_type": "section",
         "text_excerpt": "The false-alarm risk you ACCEPT (usually 0.05)\nChosen BEFORE the test\nBeta\nThe missed-catch risk\nRelated to sample size and effect size\nPower\nChance of catching a REAL change (1 minus beta)\nHigher is better (aim 0.80 or more)",
         "char_count": 225
-      }
-    },
-    {
-      "id": "topic:accept",
-      "type": "topic_entity",
-      "name": "accept",
-      "file_path": "documents/VI_B_Type_I_Type_II_Four_Outcome_Grid.docx",
-      "description": "Shared domain topic 'accept' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "accept"
       }
     },
     {
@@ -32600,116 +32936,26 @@
       }
     },
     {
-      "id": "topic:manova",
-      "type": "topic_entity",
-      "name": "manova",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'manova' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "manova"
-      }
-    },
-    {
       "id": "chat_session:8f41423a",
       "type": "chat_session",
       "name": "Chat Session 8f41423a",
       "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Chat Session 8f41423a (102 turns): Good Morning <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the use",
+      "description": "Chat Session 8f41423a (104 turns): Good Morning <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the use",
       "metadata": {
         "conversation_id": "8f41423a-317b-4fe3-ad4b-095907580293",
         "short_id": "8f41423a",
-        "turn_count": 102,
+        "turn_count": 104,
         "first_question": "Good Morning <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the use",
         "source": "antigravity_transcript",
         "topics": [
           "failed",
-          "average",
           "independence",
-          "durbin-watson",
-          "manova",
-          "plot",
-          "time",
-          "anova"
-        ]
-      }
-    },
-    {
-      "id": "topic:next",
-      "type": "topic_entity",
-      "name": "next",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'next' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "next"
-      }
-    },
-    {
-      "id": "chat_turn:8f41423a:S287",
-      "type": "chat_turn",
-      "name": "Chat 8f41423a Turn S287 (assistant)",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "[ASSISTANT S287] Haha, I knew it the second I saw `B` \u2014 that exact same sneaky twin (`\"On-Time vs. Late\"`, `\"Damaged vs. Undamaged\"`, `\"Pass vs. Fail\"`) tries to disguise 1 coin flip as 2 things! \ud83d\ude04 Here is your 3-second trap-buster for n",
-      "metadata": {
-        "conversation_id": "8f41423a-317b-4fe3-ad4b-095907580293",
-        "step_index": 287,
-        "role": "assistant",
-        "created_at": "2026-12-19T19:30:10Z",
-        "content_excerpt": "Haha, I knew it the second I saw `B` \u2014 that exact same sneaky twin (`\"On-Time vs. Late\"`, `\"Damaged vs. Undamaged\"`, `\"Pass vs. Fail\"`) tries to disguise 1 coin flip as 2 things! \ud83d\ude04\n\nHere is your 3-second trap-buster for next time:\n- **No word `\"average\"` printed in the sentence** -> **NEVER `ANOVA` or `MANOVA` \u2014 automatic `Chi-Square`!**\n- **Two `\"averages\"` printed** (*\"average hours **AND** average cost\"*) -> **`MANOVA`** (**M** = **M**ultiple **A**verages!).\n\nWe'll toss 2 fun twin checks on that into our next set when you're back so you get to crush it! Have a safe drive out! \ud83d\udc99\u2728",
-        "topics": [
           "average",
-          "manova",
-          "next",
-          "printed"
-        ]
-      }
-    },
-    {
-      "id": "topic:short",
-      "type": "topic_entity",
-      "name": "short",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'short' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "short"
-      }
-    },
-    {
-      "id": "topic:sweet",
-      "type": "topic_entity",
-      "name": "sweet",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'sweet' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "sweet"
-      }
-    },
-    {
-      "id": "topic:trickly",
-      "type": "topic_entity",
-      "name": "trickly",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'trickly' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "trickly"
-      }
-    },
-    {
-      "id": "chat_turn:8f41423a:S288",
-      "type": "chat_turn",
-      "name": "Chat 8f41423a Turn S288 (user)",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "[USER S288] may be give me a short and sweet table with trickly words",
-      "metadata": {
-        "conversation_id": "8f41423a-317b-4fe3-ad4b-095907580293",
-        "step_index": 288,
-        "role": "user",
-        "created_at": "2026-12-19T19:30:24Z",
-        "content_excerpt": "may be give me a short and sweet table with trickly words",
-        "topics": [
-          "give",
-          "short",
-          "sweet",
-          "trickly"
+          "durbin-watson",
+          "regression",
+          "plot",
+          "chi-square",
+          "exact"
         ]
       }
     },
@@ -33117,6 +33363,76 @@
           "heterodes",
           "know",
           "pooh"
+        ]
+      }
+    },
+    {
+      "id": "topic:predictor",
+      "type": "topic_entity",
+      "name": "predictor",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'predictor' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "predictor"
+      }
+    },
+    {
+      "id": "chat_turn:8f41423a:S323",
+      "type": "chat_turn",
+      "name": "Chat 8f41423a Turn S323 (assistant)",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "[ASSISTANT S323] Haha, best part of Prometric: 100% multiple-choice, so Pooh never has to spell `\"heteroscedasticity\"` \u2014 recognizing `\"heterodes\"` is a 100% pass! \ud83d\ude04\ud83c\udf6f\ud83d\udc3b **`4 / 5 = 80.0%`** \u2014 which locks in your full **`20`-question Saturda",
+      "metadata": {
+        "conversation_id": "8f41423a-317b-4fe3-ad4b-095907580293",
+        "step_index": 323,
+        "role": "assistant",
+        "created_at": "2026-12-19T19:47:44Z",
+        "content_excerpt": "Haha, best part of Prometric: 100% multiple-choice, so Pooh never has to spell `\"heteroscedasticity\"` \u2014 recognizing `\"heterodes\"` is a 100% pass! \ud83d\ude04\ud83c\udf6f\ud83d\udc3b\n\n**`4 / 5 = 80.0%`** \u2014 which locks in your full **`20`-question Saturday daily goal before noon at `18 / 20 = 90.0%`** (`2,684 / 3,262 = 82.3%` lifetime, `3,495` total attempted)!\n\nYou nailed **`Q2461` (`B`)**, **`Q2462` (`C`)**, **`Q2463` (`A`)**, and **`Q2465` (`B` \u2014 second straight `Chi-Square` coin-flip trap nailed!)**.\n\n---\n\n### \ud83c\udf3f Gentle Review on the 1 Slip (`Q2464`)\n> **Q2464.** A multiple regression model has **`R-squared = 95%`**, clean residual plots (`DW = 2.00`, straight Normal Plot, random band), and **`VIF = 16.4`** between two predictors (*Oven Temp in Celsius* and *Oven Temp in Fahrenheit*). What issue is present, and how shou",
+        "topics": [
+          "temp",
+          "heteroscedasticity",
+          "multicollinearity",
+          "predictor"
+        ]
+      }
+    },
+    {
+      "id": "topic:exhaustive",
+      "type": "topic_entity",
+      "name": "exhaustive",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'exhaustive' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "exhaustive"
+      }
+    },
+    {
+      "id": "topic:hetere",
+      "type": "topic_entity",
+      "name": "hetere",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'hetere' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "hetere"
+      }
+    },
+    {
+      "id": "chat_turn:8f41423a:S324",
+      "type": "chat_turn",
+      "name": "Chat 8f41423a Turn S324 (user)",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "[USER S324] ok, may be give me like an exhaustive sheet with Watson, all combos with hetere, regression, how to remedy it, trigger phrases",
+      "metadata": {
+        "conversation_id": "8f41423a-317b-4fe3-ad4b-095907580293",
+        "step_index": 324,
+        "role": "user",
+        "created_at": "2026-12-19T19:48:50Z",
+        "content_excerpt": "ok, may be give me like an exhaustive sheet with Watson, all combos with hetere, regression, how to remedy it, trigger phrases",
+        "topics": [
+          "combos",
+          "exhaustive",
+          "give",
+          "hetere"
         ]
       }
     },
@@ -98713,6 +99029,640 @@
       }
     },
     {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 18
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:fitted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 13
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:plot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 13
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:passed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:r-squared",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:independence",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "topic:normality",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:1",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:1",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:1",
+      "target": "topic:durbin-watson",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:1",
+      "target": "topic:heteroscedasticity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:1",
+      "target": "topic:remedies",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:2",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:2",
+      "target": "topic:independence",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:2",
+      "target": "topic:near",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:2",
+      "target": "topic:time",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:2",
+      "target": "topic:durbin-watson",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:3",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:3",
+      "target": "topic:alternating",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:3",
+      "target": "topic:cavities",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:3",
+      "target": "topic:item",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:3",
+      "target": "topic:operator",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:4",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:4",
+      "target": "topic:normality",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:4",
+      "target": "topic:plot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:4",
+      "target": "topic:residuals",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:4",
+      "target": "topic:around",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:5",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:5",
+      "target": "topic:constant",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:5",
+      "target": "topic:fitted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:5",
+      "target": "topic:increases",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:5",
+      "target": "topic:variance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:6",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:6",
+      "target": "topic:apply",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:6",
+      "target": "topic:box-cox",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:6",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:6",
+      "target": "topic:high",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:7",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:7",
+      "target": "topic:curved",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:7",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:7",
+      "target": "topic:arch",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:7",
+      "target": "topic:bowl",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:8",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:8",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:8",
+      "target": "topic:decoy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:8",
+      "target": "topic:multi-clue",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:8",
+      "target": "topic:real",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:9",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:9",
+      "target": "topic:band",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:9",
+      "target": "topic:constant",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:9",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:9",
+      "target": "topic:fitted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:10",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:10",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:10",
+      "target": "topic:independence",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:10",
+      "target": "topic:normal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:10",
+      "target": "topic:normality",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:11",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:11",
+      "target": "topic:curved",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:11",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:11",
+      "target": "topic:fitted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:11",
+      "target": "topic:passed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:12",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:12",
+      "target": "topic:r-squared",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:12",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:12",
+      "target": "topic:residuals",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:12",
+      "target": "topic:accept",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:13",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:13",
+      "target": "topic:adjusted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:13",
+      "target": "topic:cause",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:13",
+      "target": "topic:failed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:13",
+      "target": "topic:r-squared",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:14",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:14",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:14",
+      "target": "topic:explained",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:14",
+      "target": "topic:coefficient",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:14",
+      "target": "topic:concept",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
+      "target": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:15",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:15",
+      "target": "topic:r-squared",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:15",
+      "target": "topic:adjusted",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:15",
+      "target": "topic:correlation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx:15",
+      "target": "topic:causation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
       "source": "doc_file:documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx",
       "target": "topic:failed",
       "relation": "MENTIONS_TOPIC",
@@ -102559,15 +103509,7 @@
       "target": "topic:failed",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 17
-      }
-    },
-    {
-      "source": "chat_session:8f41423a",
-      "target": "topic:average",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 16
+        "count": 18
       }
     },
     {
@@ -102580,6 +103522,14 @@
     },
     {
       "source": "chat_session:8f41423a",
+      "target": "topic:average",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 13
+      }
+    },
+    {
+      "source": "chat_session:8f41423a",
       "target": "topic:durbin-watson",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -102588,10 +103538,10 @@
     },
     {
       "source": "chat_session:8f41423a",
-      "target": "topic:manova",
+      "target": "topic:regression",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
+        "count": 12
       }
     },
     {
@@ -102599,20 +103549,20 @@
       "target": "topic:plot",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
+        "count": 11
       }
     },
     {
       "source": "chat_session:8f41423a",
-      "target": "topic:time",
+      "target": "topic:chi-square",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
+        "count": 9
       }
     },
     {
       "source": "chat_session:8f41423a",
-      "target": "topic:anova",
+      "target": "topic:exact",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 9
@@ -102622,82 +103572,6 @@
       "source": "chat_session:8f41423a",
       "target": "doc_file:documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:8f41423a:S287",
-      "target": "topic:average",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:8f41423a:S287",
-      "target": "topic:manova",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:8f41423a:S287",
-      "target": "topic:next",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:8f41423a:S287",
-      "target": "topic:printed",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:8f41423a",
-      "target": "chat_turn:8f41423a:S287",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:8f41423a:S288",
-      "target": "topic:give",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:8f41423a:S288",
-      "target": "topic:short",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:8f41423a:S288",
-      "target": "topic:sweet",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:8f41423a:S288",
-      "target": "topic:trickly",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:8f41423a",
-      "target": "chat_turn:8f41423a:S288",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -103059,6 +103933,82 @@
     {
       "source": "chat_session:8f41423a",
       "target": "chat_turn:8f41423a:S319",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:8f41423a:S323",
+      "target": "topic:temp",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:8f41423a:S323",
+      "target": "topic:heteroscedasticity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:8f41423a:S323",
+      "target": "topic:multicollinearity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:8f41423a:S323",
+      "target": "topic:predictor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:8f41423a",
+      "target": "chat_turn:8f41423a:S323",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:8f41423a:S324",
+      "target": "topic:combos",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:8f41423a:S324",
+      "target": "topic:exhaustive",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:8f41423a:S324",
+      "target": "topic:give",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:8f41423a:S324",
+      "target": "topic:hetere",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:8f41423a",
+      "target": "chat_turn:8f41423a:S324",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -106785,6 +107735,7 @@
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
     "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx": "4b9223d49b82f91b7e2f24b1741b3905d2d66390eba3c4ffc72d0abdefc64bc7",
+    "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx": "161b02a1c9b02877be90917501a85fde88a167ec3f4eae83487cf97cf08d34e2",
     "documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx": "d38947df4576d38c3a417583e291bda6fdcf43e3bac50d18e0de07d1cf892ea2",
     "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx": "1f8d083fe58927e927638cc055ca78df84b87834a0c773bf760312ab68c4fc3d",
     "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx": "aba59668fd2175bba19235072c9f92192ace087b5fcf4fb3af344db919413aa3",
@@ -106794,6 +107745,6 @@
     "documents/V_E1_Permutation_vs_Combination_Quick_Table.docx": "d56b84110bfdad55af2190bea6e61d76f946d38052d26b4e4a8d2ef64468d71f",
     "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx": "67ae907204c155ea98f2036196b6edd75417b1e0d4a65f510487c5bc6f04bb72",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "3c908bd56e638631df241c45787d88ff063206e846e393d39eb138c14d52c403"
+    "repo.md": "80b0b35e14e269fee013ec2516dbcfd0257d6e8b8afb8a5f83f098b0584580e5"
   }
 }
