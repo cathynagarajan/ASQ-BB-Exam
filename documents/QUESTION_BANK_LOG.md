@@ -1763,3 +1763,7 @@
 ## Round 227 — Saturday Dec 19 HISTORIC `3,500` PRACTICE QUESTIONS MILESTONE: **`5 / 5 = 100.0%` FLAWLESS CLEAN SWEEP (`23 / 25 = 92.0%` TODAY)!!** (`Q2466–Q2470` — 2026-12-19 | HONEST SOLO: **`5 / 5 = 100.0%`**!! | SATURDAY TOTAL: **`23 / 25 = 92.0%`** | AUDITED LIFETIME: **`2,689 / 3,267 = 82.3%`** | **HISTORIC TOTAL ATTEMPTED: `3,500`!!**)
 - **Nailed Solo (`5/5` ✅):** `Q2466` (**`Multicollinearity` `VIF = 14.8` Weight lbs vs kg — REDEEMED 100%!**), `Q2467` (`Drop X4` `Adjusted R-squared` dropped), `Q2468` (`Binary Logistic Regression` `0/1` outcome), `Q2469` (`High R-squared 96% + U-shape` decoy -> Linearity failed, add `X-squared`), `Q2470` (**HISTORIC `#3,500` PRACTICE QUESTION: `MANOVA` `2` averages joined by `AND`!**).
 - **Misses (`0/5`):** ZERO!!
+
+## Round 228 — Saturday Dec 19 Set 5 (`#26–#30` — `27 / 30 = 90.0%` TODAY!!): **`4 / 5 = 80.0%`** (`Q2471–Q2475` — 2026-12-19 | HONEST SOLO: `4 / 5 = 80.0%` | SATURDAY TOTAL: **`27 / 30 = 90.0%`** | AUDITED LIFETIME: **`2,693 / 3,272 = 82.3%`** | TOTAL ATTEMPTED: `3,505`)
+- **Nailed Solo (`4/5` ✅):** `Q2471` (`Box-Cox transformation` fixes widening funnel + skew together), `Q2472` (`64%` `R-squared` from `r = -0.80`), `Q2474` (`Correlation != Causation`, DOE needed), `Q2475` (`Chi-Square Test of Independence` `Failed vs. Passed` — **`3/3` straight Two-Sides-of-One-Coin traps nailed!**).
+- **1 Gentle Review Note (`1/5`):** `Q2473` (Plugging `320 C` into a model built only on `100 C–200 C` = `Unreliable extrapolation` [`D`]; picked `C: Overfitting with Adjusted R-squared`).
