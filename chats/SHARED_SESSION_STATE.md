@@ -3,7 +3,8 @@
 > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_asq_bb_exam`). Both agents MUST update this file whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose a single detail.
 
 - **Candidate Preferred Name**: **Cathy**
-- **Last Synced**: `2026-12-19`
+- **Last Synced**: `2026-12-20`
+- **LIVE SUNDAY `2026-12-20` HANDOFF FOR NEW CHAT:** Knee pain is far better! Cathy is **leaving for SoCal tomorrow (`Monday, Dec 21` — Winter Solstice) around `3:00 PM PST`** (`10`-Q/day minimum travel floor; NO Pocket Prep; skim `5–8` pages/day of physical ASQ book to place sticky tabs; ZERO timers through Jan 31; never spoil final numbers when nudging!). **Ready in new chat for:** (1) Cathy's question, (2) **Sunday `10`-Job Sprint (`#319–#328`)** (`348` Tracked = `254` Active [`73.0%`], `94` Closed; Next Resume: `Job212`), and (3) **Sunday ASQ Practice (`Round 247: Q2601+`)** starting with **2 promised single-digit `%` Sample-Size checks** (`tap x / 100 =` on calculator, zero hints) + `Analyze` polish before launching **`Improve (Domain VII — DOE)`** tomorrow (`Mon, Dec 21`)!
 
 ---
 
