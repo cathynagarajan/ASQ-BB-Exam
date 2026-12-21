@@ -2,8 +2,8 @@
 
 - **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
 - **Current Roadmap Stage:** **`100%` of `Fundamentals + Define + Measure + Analyze` (`Domains I–VI`) Swept & Verified!** Ready for gentle 1-piece-at-a-time launch of **`Domain VII: Improve (DOE)`**!
-- **Latest Batch Score (`Round 259: Q2711–Q2720` Monday `2026-12-21` `20`-Q Pre-SoCal-Drive Sweep):** **`9 / 10` (`90.0%` — `3 / 3` Round 258 slips redeemed solo [`Combination 4`, `DW 2.18 + Shapiro 0.36 Green Light`, `Tighter Spec Limits -> Cp/Cpk decrease`] + `MANOVA`, `np-chart`, `Heteroscedasticity`, `5-sigma`! Monday `20`-Q Goal Complete at `16 / 20 = 80.0%`! Keep `PERT: Add variances FIRST (36+64=100), then ONE sqrt at the end (10)` in tomorrow's warm-up!)**
-- **Overall Cumulative Score (`Q1`–`Q2,720` + `C1`–`C800` = `3,517` Audited / `3,750` Total Attempted):** **`2,904 / 3,517` (`82.6%` All-Time High Held — Historic `2,900+` Correct Milestone!)**
+- **Latest Batch Score (`Round 260: Q2721–Q2730` Monday `2026-12-21` `30`-Q Pre-SoCal-Drive Sweep):** **`8 / 10` (`80.0%` — `17 / 20 = 85.0%` over last 20 Qs & `24 / 30 = 80.0%` [`1.5X` daily goal] before 400-mi drive! Nailed `DW 0.38` + `U-Shape X-squared` from new Tab 6 table, `CPM MAX(18,20)`, `MSA Linearity`, `FTA AND 0.01`, `c-chart`, `1.5-sigma shift`, `2.5%` tail! Keep `PERT 3-4-5 Triangle Rule: ONE big roof sqrt(9+16)=5 (never 3+4=7)` & `Validate Gage=Measure vs Verify Root Causes (ANOVA)=Analyze` in tomorrow's warm-up!)**
+- **Overall Cumulative Score (`Q1`–`Q2,730` + `C1`–`C800` = `3,527` Audited / `3,760` Total Attempted):** **`2,912 / 3,527` (`82.6%` All-Time High Held!)**
 
 ---
 
