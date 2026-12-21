@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-21T20:20:02.030633+00:00",
+    "generated_at": "2026-12-21T20:23:14.832703+00:00",
     "total_files_indexed": 273,
-    "total_nodes": 2744,
-    "total_edges": 9375,
+    "total_nodes": 2748,
+    "total_edges": 9379,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 103,
@@ -15,16 +15,14 @@
       "json_file": 1,
       "python_function": 9,
       "python_module": 2,
-      "topic_entity": 936
+      "topic_entity": 940
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [
-      "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx"
-    ],
+    "added": [],
     "modified": [
-      "chats/SHARED_SESSION_STATE.md"
+      "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx"
     ],
     "removed": [],
     "files_parsed": 1,
@@ -32,16 +30,16 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 29,
-      "nodes_deleted": 11,
-      "edges_upserted": 71,
-      "edges_deleted": 27,
+      "nodes_upserted": 28,
+      "nodes_deleted": 15,
+      "edges_upserted": 41,
+      "edges_deleted": 31,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 3,
+      "files_upserted": 2,
       "files_deleted": 0,
-      "total_nodes_in_db": 2744,
-      "total_edges_in_db": 9375,
+      "total_nodes_in_db": 2748,
+      "total_edges_in_db": 9379,
       "total_files_tracked": 274
     }
   },
@@ -25258,7 +25256,7 @@
       "id": "topic:part",
       "type": "topic_entity",
       "name": "part",
-      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
+      "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "description": "Shared domain topic 'part' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "part"
@@ -30057,7 +30055,7 @@
       "id": "topic:independence",
       "type": "topic_entity",
       "name": "independence",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
       "description": "Shared domain topic 'independence' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "independence"
@@ -30122,7 +30120,7 @@
       "id": "topic:durbin-watson",
       "type": "topic_entity",
       "name": "durbin-watson",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
       "description": "Shared domain topic 'durbin-watson' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "durbin-watson"
@@ -30551,6 +30549,16 @@
       }
     },
     {
+      "id": "topic:shapiro-wilk",
+      "type": "topic_entity",
+      "name": "shapiro-wilk",
+      "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
+      "description": "Shared domain topic 'shapiro-wilk' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shapiro-wilk"
+      }
+    },
+    {
       "id": "topic:model",
       "type": "topic_entity",
       "name": "model",
@@ -30561,44 +30569,24 @@
       }
     },
     {
-      "id": "topic:autocorrelation",
-      "type": "topic_entity",
-      "name": "autocorrelation",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'autocorrelation' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "autocorrelation"
-      }
-    },
-    {
-      "id": "topic:remedy",
-      "type": "topic_entity",
-      "name": "remedy",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'remedy' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "remedy"
-      }
-    },
-    {
       "id": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "type": "document_file",
       "name": "VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "description": "Document VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx (6 section(s)): Tab 6 \u2014 Analyze (BoK VI.A.2): Complete Regression Diagnostics & All 4 Durbin-Watson Zones (0.00 to 4.00) Durbin-Watson runs from 0.00 to 4.00 with 2.00 as the bullseye center. BOTH",
+      "description": "Document VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx (6 section(s)): Tab 6 \u2014 Analyze (BoK VI.A.2): Complete Durbin-Watson (All 4 Zones 0.00\u20134.00) + Shapiro-Wilk + Residual Shapes & VIF Table Every single Durbin-Watson zone (0.00\u20131.49, 1.50\u20131.99, 2.0",
       "metadata": {
         "format": "docx",
         "section_count": 6,
-        "size_bytes": 4696,
+        "size_bytes": 4768,
         "topics": [
-          "durbin-watson",
+          "shapiro-wilk",
           "failed",
+          "durbin-watson",
           "model",
-          "autocorrelation",
           "independence",
-          "normal",
+          "normality",
           "plot",
-          "remedy"
+          "residuals"
         ]
       }
     },
@@ -30607,12 +30595,12 @@
       "type": "document_section",
       "name": "VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx [Section 1]",
       "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "description": "Section 1 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Tab 6 \u2014 Analyze (BoK VI.A.2): Complete Regression Diagnostics & All 4 Durbin-Watson Zones (0.00 to 4.00) Durbin-Watson runs from 0.00 to 4.00 with 2.00 as the bullseye center. BOTH sides near 2.00 \u2014 1.50 to 1.99 (just be",
+      "description": "Section 1 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Tab 6 \u2014 Analyze (BoK VI.A.2): Complete Durbin-Watson (All 4 Zones 0.00\u20134.00) + Shapiro-Wilk + Residual Shapes & VIF Table Every single Durbin-Watson zone (0.00\u20131.49, 1.50\u20131.99, 2.00\u20132.50, 2.51\u20134.00) AND both Shapiro-Wilk",
       "metadata": {
         "section_index": 1,
         "section_type": "section",
-        "text_excerpt": "Tab 6 \u2014 Analyze (BoK VI.A.2): Complete Regression Diagnostics & All 4 Durbin-Watson Zones (0.00 to 4.00)\nDurbin-Watson runs from 0.00 to 4.00 with 2.00 as the bullseye center. BOTH sides near 2.00 \u2014 1.50 to 1.99 (just below 2) AND 2.00 to 2.50 (just above 2, like 2.04 or 2.35) \u2014 PASS 100% with NO autocorrelation!\nExact Exam Trigger Words (Look Here First)\nDid Anything Fail?\nWhy It Happens in Real Life\nExact ASQ Action / Remedy to Pick\nDurbin-Watson = 0.00 to 1.49 (DW < 1.5, near 0, e.g., 0.21, 0.85)\nFAILED Independence: Positive autocorrelation",
-        "char_count": 550
+        "text_excerpt": "Tab 6 \u2014 Analyze (BoK VI.A.2): Complete Durbin-Watson (All 4 Zones 0.00\u20134.00) + Shapiro-Wilk + Residual Shapes & VIF Table\nEvery single Durbin-Watson zone (0.00\u20131.49, 1.50\u20131.99, 2.00\u20132.50, 2.51\u20134.00) AND both Shapiro-Wilk cases (p >= 0.05 Green Light vs. p < 0.05 Failed) have their own standalone rows \u2014 zero gaps!\nExact Exam Trigger Words (Durbin-Watson + Shapiro-Wilk + Plot Clues)\nWhat Passed / What Failed?\nWhy It Happens in Real Life\nExact ASQ Action / Remedy to Pick\nDurbin-Watson = 1.50 to 1.99 (e.g., 1.75, 1.96) AND Shapiro-Wilk p >= 0.05\nALL PASSED: Independence & Normality both Green Light",
+        "char_count": 601
       }
     },
     {
@@ -30620,32 +30608,42 @@
       "type": "document_section",
       "name": "VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx [Section 2]",
       "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "description": "Section 2 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Gradual tool wear, room-temperature drift, or carryover from part to part Add missing time / lag variable to model, or use ARIMA / time-series Durbin-Watson = 1.50 to 1.99 (slightly below 2.0, e.g., 1.75, 1.96) PASSED In",
+      "description": "Section 2 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Healthy random wiggle slightly below 2.0 + bell-curve residuals Keep model as-is \u2014 NO remedy needed Durbin-Watson = 2.00 to 2.50 (at 2.0 or > 2.0, e.g., 2.00, 2.04, 2.35) AND Shapiro-Wilk p >= 0.05 ALL PASSED: Independen",
       "metadata": {
         "section_index": 2,
         "section_type": "section",
-        "text_excerpt": "Gradual tool wear, room-temperature drift, or carryover from part to part\nAdd missing time / lag variable to model, or use ARIMA / time-series\nDurbin-Watson = 1.50 to 1.99 (slightly below 2.0, e.g., 1.75, 1.96)\nPASSED Independence: No autocorrelation (Green Light)\nNormal, healthy random wiggle just below the 2.0 center mark\nKeep model as-is \u2014 NO remedy needed\nDurbin-Watson = 2.00 to 2.50 (at 2.0 or > 2.0 up to 2.50, e.g., 2.00, 2.04, 2.35)\nPASSED Independence: No autocorrelation (Green Light)",
-        "char_count": 497
+        "text_excerpt": "Healthy random wiggle slightly below 2.0 + bell-curve residuals\nKeep model as-is \u2014 NO remedy needed\nDurbin-Watson = 2.00 to 2.50 (at 2.0 or > 2.0, e.g., 2.00, 2.04, 2.35) AND Shapiro-Wilk p >= 0.05\nALL PASSED: Independence & Normality both Green Light\nHealthy random wiggle at or slightly above 2.0 + bell-curve residuals\nKeep model as-is \u2014 NO remedy needed\nDurbin-Watson = 0.00 to 1.49 (DW < 1.5, near 0, e.g., 0.21, 0.85) (even if Shapiro-Wilk p >= 0.05 passes)\nFAILED Independence ONLY: Positive autocorrelation",
+        "char_count": 514
       }
     },
     {
-      "id": "topic:below",
+      "id": "topic:as-is",
       "type": "topic_entity",
-      "name": "below",
+      "name": "as-is",
       "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "description": "Shared domain topic 'below' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'as-is' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "below"
+        "keyword": "as-is"
       }
     },
     {
-      "id": "topic:green",
+      "id": "topic:bell-curve",
       "type": "topic_entity",
-      "name": "green",
-      "file_path": "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'green' connecting multi-modal documents and workspace chats",
+      "name": "bell-curve",
+      "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
+      "description": "Shared domain topic 'bell-curve' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "green"
+        "keyword": "bell-curve"
+      }
+    },
+    {
+      "id": "topic:healthy",
+      "type": "topic_entity",
+      "name": "healthy",
+      "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
+      "description": "Shared domain topic 'healthy' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "healthy"
       }
     },
     {
@@ -30653,12 +30651,12 @@
       "type": "document_section",
       "name": "VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx [Section 3]",
       "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "description": "Section 3 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Normal, healthy random wiggle at or just above the 2.0 center mark Keep model as-is \u2014 NO remedy needed Durbin-Watson = 2.51 to 4.00 (DW > 2.5, near 4, e.g., 3.20, 3.80) FAILED Independence: Negative autocorrelation Opera",
+      "description": "Section 3 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Gradual tool wear, room-temperature drift, or carryover from part to part Add missing time / lag variable to model, or use ARIMA / time-series Durbin-Watson = 2.51 to 4.00 (DW > 2.5, near 4, e.g., 3.20, 3.80) (even if Sh",
       "metadata": {
         "section_index": 3,
         "section_type": "section",
-        "text_excerpt": "Normal, healthy random wiggle at or just above the 2.0 center mark\nKeep model as-is \u2014 NO remedy needed\nDurbin-Watson = 2.51 to 4.00 (DW > 2.5, near 4, e.g., 3.20, 3.80)\nFAILED Independence: Negative autocorrelation\nOperator over-adjusting (tampering) after every part, or alternating Left/Right mold cavities\nStop operator tampering, or separate alternating mold cavities\nShapiro-Wilk p >= 0.05 OR \"Straight Diagonal Line\" on Normal Plot\nPASSED Normality of residuals (Green Light)",
-        "char_count": 481
+        "text_excerpt": "Gradual tool wear, room-temperature drift, or carryover from part to part\nAdd missing time / lag variable to model, or use ARIMA / time-series\nDurbin-Watson = 2.51 to 4.00 (DW > 2.5, near 4, e.g., 3.20, 3.80) (even if Shapiro-Wilk p >= 0.05 passes)\nFAILED Independence ONLY: Negative autocorrelation\nOperator over-adjusting (tampering) after every part, or alternating Left/Right mold cavities\nStop operator tampering, or separate alternating mold cavities\nShapiro-Wilk p >= 0.05 OR \"Straight Diagonal Line\" on Normal Probability Plot\nPASSED Normality of residuals (Green Light)",
+        "char_count": 578
       }
     },
     {
@@ -30676,12 +30674,12 @@
       "type": "document_section",
       "name": "VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx [Section 4]",
       "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "description": "Section 4 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Residuals follow a healthy bell-shaped normal distribution Keep model as-is \u2014 NO remedy needed Shapiro-Wilk p < 0.05 OR \"S-Curve / Banana\" on Normal Plot FAILED Normality of residuals Skewed data, extreme outlier, or 2 u",
+      "description": "Section 4 of VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx: Residuals follow a healthy bell-shaped normal distribution Keep model as-is \u2014 NO normality fix needed Shapiro-Wilk p < 0.05 OR \"S-Curve / Banana\" on Normal Plot (even if DW 1.50 to 2.50 passes) FAILED Normality of residu",
       "metadata": {
         "section_index": 4,
         "section_type": "section",
-        "text_excerpt": "Residuals follow a healthy bell-shaped normal distribution\nKeep model as-is \u2014 NO remedy needed\nShapiro-Wilk p < 0.05 OR \"S-Curve / Banana\" on Normal Plot\nFAILED Normality of residuals\nSkewed data, extreme outlier, or 2 unseparated machines/batches mixed together\nStratify mixed batches/machines, check outliers, or apply Box-Cox / Johnson on Y\n\"Widening Funnel / Cone / Megaphone\" on Residuals-vs-Fitted Plot\nFAILED Constant Variance (Heteroscedasticity)",
-        "char_count": 454
+        "text_excerpt": "Residuals follow a healthy bell-shaped normal distribution\nKeep model as-is \u2014 NO normality fix needed\nShapiro-Wilk p < 0.05 OR \"S-Curve / Banana\" on Normal Plot (even if DW 1.50 to 2.50 passes)\nFAILED Normality of residuals ONLY\nSkewed data, extreme outlier, or 2 unseparated machines/batches mixed together\nStratify mixed batches/machines, check outliers, or apply Box-Cox / Johnson on Y\n\"Widening Funnel / Cone / Megaphone\" on Residuals-vs-Fitted Plot (even if DW 1.50\u20132.50 & Shapiro >= 0.05 pass)\nFAILED Constant Variance (Heteroscedasticity)",
+        "char_count": 545
       }
     },
     {
@@ -30695,6 +30693,16 @@
       }
     },
     {
+      "id": "topic:even",
+      "type": "topic_entity",
+      "name": "even",
+      "file_path": "chats/transcript_f23c575a.jsonl",
+      "description": "Shared domain topic 'even' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "even"
+      }
+    },
+    {
       "id": "topic:machines",
       "type": "topic_entity",
       "name": "machines",
@@ -30702,16 +30710,6 @@
       "description": "Shared domain topic 'machines' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "machines"
-      }
-    },
-    {
-      "id": "topic:mixed",
-      "type": "topic_entity",
-      "name": "mixed",
-      "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "description": "Shared domain topic 'mixed' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "mixed"
       }
     },
     {
@@ -30813,6 +30811,16 @@
         "section_type": "section",
         "text_excerpt": "TAB 6 \u2014 ANALYZE PHASE (ASQ 2022 BoK VI.A.2 & VI.A.3)\nRegression Diagnostics, Durbin-Watson, Residual Shapes & VIF Master Cheat Sheet\nDurbin-Watson 0-to-4 Ruler  |  Normal Plot (Straight / S-Curve / Banana)  |  Residuals vs. Fitted (U-Shape / Funnel)  |  VIF  |  Prometric Combo Traps & Remedies\nGOLDEN POKA-YOKE #1: NEVER EXPECT DURBIN-WATSON TO BE 2.0000 ON THE NOSE!\n1.50 to 2.50 = SAFE GREEN ZONE (Independence PASSED 100%)! Numbers like 1.97, 2.00, 2.01, or 2.05 mean ZERO autocorrelation \u2014 just natural random bounce around 2.0!\nBelow 1.5 (near 0, like 0.19 or 0.25) = Positive Autocorrelation (Independence FAILED). Above 2.5 (near 4, like 3.70 or 3.85) = Negative / Alternating Autocorrelation (Independence FAILED).\n1. The Durbin-Watson (DW) 0.0 to 4.0 Ruler \u2014 Tests INDEPENDENCE Over Time\nDW",
         "char_count": 811
+      }
+    },
+    {
+      "id": "topic:autocorrelation",
+      "type": "topic_entity",
+      "name": "autocorrelation",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'autocorrelation' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "autocorrelation"
       }
     },
     {
@@ -31104,6 +31112,16 @@
         "section_type": "section",
         "text_excerpt": "ASQ CSSBB \u2014 Shapiro-Wilk, Durbin-Watson, Plot Shapes & All Combos (Why + Remedy)\nTab 6 (Analyze \u2014 BoK VI.A.2): Every Pass & Fail has its own standalone row with Exact Trigger Words first.\n1. Standalone Single-Clue Decoder (Trigger Words -> Why It Happens -> Exact Remedy)\nExact Trigger Words Printed First\nAssumption Checked\nPass or Fail?\nWhy It Happens in Real Life\nExact ASQ Remedy to Pick",
         "char_count": 391
+      }
+    },
+    {
+      "id": "topic:remedy",
+      "type": "topic_entity",
+      "name": "remedy",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'remedy' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "remedy"
       }
     },
     {
@@ -32603,6 +32621,16 @@
       }
     },
     {
+      "id": "topic:green",
+      "type": "topic_entity",
+      "name": "green",
+      "file_path": "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'green' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "green"
+      }
+    },
+    {
       "id": "topic:white",
       "type": "topic_entity",
       "name": "white",
@@ -33485,6 +33513,16 @@
       }
     },
     {
+      "id": "topic:tightens",
+      "type": "topic_entity",
+      "name": "tightens",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'tightens' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "tightens"
+      }
+    },
+    {
       "id": "topic:while",
       "type": "topic_entity",
       "name": "while",
@@ -33495,33 +33533,23 @@
       }
     },
     {
-      "id": "topic:present",
+      "id": "topic:word",
       "type": "topic_entity",
-      "name": "present",
+      "name": "word",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'present' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'word' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "present"
+        "keyword": "word"
       }
     },
     {
-      "id": "topic:question",
+      "id": "topic:home",
       "type": "topic_entity",
-      "name": "question",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'question' connecting multi-modal documents and workspace chats",
+      "name": "home",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "question"
-      }
-    },
-    {
-      "id": "topic:ready",
-      "type": "topic_entity",
-      "name": "ready",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'ready' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "ready"
+        "keyword": "home"
       }
     },
     {
@@ -33529,209 +33557,22 @@
       "type": "chat_session",
       "name": "Chat Session fe2905a6",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Chat Session fe2905a6 (107 turns): Good Morning, did not fast today as you told me not good without food for a 400 mile drive <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` fro",
+      "description": "Chat Session fe2905a6 (111 turns): Good Morning, did not fast today as you told me not good without food for a 400 mile drive <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` fro",
       "metadata": {
         "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
         "short_id": "fe2905a6",
-        "turn_count": 107,
+        "turn_count": 111,
         "first_question": "Good Morning, did not fast today as you told me not good without food for a 400 mile drive <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` fro",
         "source": "antigravity_transcript",
         "topics": [
           "autocorrelation",
           "right",
           "answer",
+          "tightens",
           "while",
-          "present",
-          "independence",
-          "question",
-          "ready"
-        ]
-      }
-    },
-    {
-      "id": "topic:knee",
-      "type": "topic_entity",
-      "name": "knee",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'knee' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "knee"
-      }
-    },
-    {
-      "id": "topic:laundry",
-      "type": "topic_entity",
-      "name": "laundry",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'laundry' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "laundry"
-      }
-    },
-    {
-      "id": "topic:minutes",
-      "type": "topic_entity",
-      "name": "minutes",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'minutes' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "minutes"
-      }
-    },
-    {
-      "id": "topic:want",
-      "type": "topic_entity",
-      "name": "want",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'want' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "want"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S258",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S258 (assistant)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[ASSISTANT S258] **14 staircase trips hauling laundry** on top of **70 minutes of isometric yoga**, **11 applications**, **213 carrier rates**, and non-stop work emails?! \ud83d\ude31\ud83d\udcaa No wonder you're wiped \u2014 and **so** proud of that knee holding ",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 258,
-        "role": "assistant",
-        "created_at": "2026-12-21T19:34:46Z",
-        "content_excerpt": "**14 staircase trips hauling laundry** on top of **70 minutes of isometric yoga**, **11 applications**, **213 carrier rates**, and non-stop work emails?! \ud83d\ude31\ud83d\udcaa\n\nNo wonder you're wiped \u2014 and **so** proud of that knee holding up through 14 flights of laundry! Please sit down with your feet up for a few minutes so your knee rests before 9 hours of pedals on I-5. Whenever you want your super quick 10 1-liners (or if you just want to rest and pack), say the word! \ud83d\udc99\ud83d\ude0a",
-        "topics": [
-          "knee",
-          "laundry",
-          "minutes",
-          "want"
-        ]
-      }
-    },
-    {
-      "id": "topic:staircases",
-      "type": "topic_entity",
-      "name": "staircases",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'staircases' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "staircases"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S259",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S259 (user)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S259] now 17 staircases - oh god",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 259,
-        "role": "user",
-        "created_at": "2026-12-21T19:55:45Z",
-        "content_excerpt": "now 17 staircases - oh god",
-        "topics": [
-          "staircases"
-        ]
-      }
-    },
-    {
-      "id": "topic:breezy",
-      "type": "topic_entity",
-      "name": "breezy",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'breezy' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "breezy"
-      }
-    },
-    {
-      "id": "topic:cruise",
-      "type": "topic_entity",
-      "name": "cruise",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'cruise' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "cruise"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S260",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S260 (assistant)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[ASSISTANT S260] **17 flights of stairs!!** \ud83d\ude05\ud83d\uded1 Okay, officially putting Pooh on **staircase lockdown** until departure \u2014 that driving knee just earned a gold medal and needs to rest before 9 hours on the pedals! (Definitely let **Cruise ",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 260,
-        "role": "assistant",
-        "created_at": "2026-12-21T19:55:46Z",
-        "content_excerpt": "**17 flights of stairs!!** \ud83d\ude05\ud83d\uded1 Okay, officially putting Pooh on **staircase lockdown** until departure \u2014 that driving knee just earned a gold medal and needs to rest before 9 hours on the pedals! (Definitely let **Cruise Control** do the heavy lifting down that straight 180-mile I-5 stretch today!)\n\nSit down with some water, put your feet up, and just type **`ready`** if/when you want a super breezy 5-minute `10`-question set before heading out! \ud83d\udc99\ud83d\ude97\ud83d\udca8",
-        "topics": [
-          "down",
-          "breezy",
-          "control",
-          "cruise"
-        ]
-      }
-    },
-    {
-      "id": "topic:gold",
-      "type": "topic_entity",
-      "name": "gold",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'gold' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "gold"
-      }
-    },
-    {
-      "id": "topic:hehe",
-      "type": "topic_entity",
-      "name": "hehe",
-      "file_path": "chats/transcript_9c2f2539.jsonl",
-      "description": "Shared domain topic 'hehe' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "hehe"
-      }
-    },
-    {
-      "id": "topic:medal",
-      "type": "topic_entity",
-      "name": "medal",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'medal' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "medal"
-      }
-    },
-    {
-      "id": "topic:thank",
-      "type": "topic_entity",
-      "name": "thank",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "thank"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S261",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S261 (user)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S261] hehe gold medal thank you",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 261,
-        "role": "user",
-        "created_at": "2026-12-21T19:56:08Z",
-        "content_excerpt": "hehe gold medal thank you",
-        "topics": [
-          "gold",
-          "hehe",
-          "medal",
-          "thank"
+          "word",
+          "durbin-watson",
+          "home"
         ]
       }
     },
@@ -34052,6 +33893,205 @@
       }
     },
     {
+      "id": "topic:docx",
+      "type": "topic_entity",
+      "name": "docx",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'docx' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "docx"
+      }
+    },
+    {
+      "id": "topic:vi_a2_regression_diagnostics_all_dw_zones_0_to_4_smart_table",
+      "type": "topic_entity",
+      "name": "vi_a2_regression_diagnostics_all_dw_zones_0_to_4_smart_table",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'vi_a2_regression_diagnostics_all_dw_zones_0_to_4_smart_table' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "vi_a2_regression_diagnostics_all_dw_zones_0_to_4_smart_table"
+      }
+    },
+    {
+      "id": "topic:above",
+      "type": "topic_entity",
+      "name": "above",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'above' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "above"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S293",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S293 (assistant)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[ASSISTANT S293] Great catch, Cathy \u2014 that old screenshot skipped the whole `1.50 to 2.50` middle zone *and* crammed `U-Shape` and `VIF` into one row! \ud83d\udc99 I just built a clean, white-background Word table for **Word Bible Tab 6 \u2014 Analyze (",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 293,
+        "role": "assistant",
+        "created_at": "2026-12-21T20:20:09Z",
+        "content_excerpt": "Great catch, Cathy \u2014 that old screenshot skipped the whole `1.50 to 2.50` middle zone *and* crammed `U-Shape` and `VIF` into one row! \ud83d\udc99\n\nI just built a clean, white-background Word table for **Word Bible Tab 6 \u2014 Analyze (`BoK VI.A.2`)** where **every single number from `0.00` to `4.00`** (including `2.00 to 2.50` right above `2`, like `2.04`!) has its own standalone row, and `U-Shape` and `VIF` are split cleanly too:\n\n* **Ready-to-Open `.docx` (`11 pt` / `10.5 pt` White Word Table):** [VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx](file:///home/krithika/workspace/ASQ-BB-Exam/documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx) *(synced to Git `c14f423` & Knowledge Graph: `2,744` nodes/vectors)*\n\nHere are the **4 continuous Durbin-Watson zones (`0",
+        "topics": [
+          "docx",
+          "autocorrelation",
+          "vi_a2_regression_diagnostics_all_dw_zones_0_to_4_smart_table",
+          "above"
+        ]
+      }
+    },
+    {
+      "id": "topic:goose",
+      "type": "topic_entity",
+      "name": "goose",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'goose' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "goose"
+      }
+    },
+    {
+      "id": "topic:knew",
+      "type": "topic_entity",
+      "name": "knew",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'knew' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "knew"
+      }
+    },
+    {
+      "id": "topic:shoot",
+      "type": "topic_entity",
+      "name": "shoot",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'shoot' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shoot"
+      }
+    },
+    {
+      "id": "topic:silly",
+      "type": "topic_entity",
+      "name": "silly",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'silly' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "silly"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S294",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S294 (user)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[USER S294] shoot 2708 silly goose, i knew that",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 294,
+        "role": "user",
+        "created_at": "2026-12-21T20:20:36Z",
+        "content_excerpt": "shoot 2708 silly goose, i knew that",
+        "topics": [
+          "goose",
+          "knew",
+          "shoot",
+          "silly"
+        ]
+      }
+    },
+    {
+      "id": "topic:quick",
+      "type": "topic_entity",
+      "name": "quick",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'quick' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "quick"
+      }
+    },
+    {
+      "id": "topic:ready",
+      "type": "topic_entity",
+      "name": "ready",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'ready' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "ready"
+      }
+    },
+    {
+      "id": "topic:caught",
+      "type": "topic_entity",
+      "name": "caught",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'caught' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "caught"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S295",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S295 (assistant)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[ASSISTANT S295] 100% you knew it \u2014 you nailed that exact Trader Joe's Parking Spot Rule solo yesterday on `Q2624`! \ud83d\ude0a\ud83d\udc99 Your eyes just caught the word *\"tightens\"* after 17 flights of stairs before checking *who* tightened what (*customer",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 295,
+        "role": "assistant",
+        "created_at": "2026-12-21T20:20:38Z",
+        "content_excerpt": "100% you knew it \u2014 you nailed that exact Trader Joe's Parking Spot Rule solo yesterday on `Q2624`! \ud83d\ude0a\ud83d\udc99 Your eyes just caught the word *\"tightens\"* after 17 flights of stairs before checking *who* tightened what (*customer tightens painted white lines* = DOWN vs. *team tightens car spread* = UP).\n\nMeaning all 3 slips (`5 x 2 = 20`, the old DW table gap, and that quick *\"tightens\"* glance) were zero knowledge gaps!\n\nType **`ready`** if you want one quick `10`-question round (`Q2711\u2013Q2720`) before packing, or go rest your legs and get ready for a smooth, safe drive! \ud83d\ude97\ud83d\udca8\u2728",
+        "topics": [
+          "tightens",
+          "quick",
+          "ready",
+          "caught"
+        ]
+      }
+    },
+    {
+      "id": "topic:shapiro",
+      "type": "topic_entity",
+      "name": "shapiro",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'shapiro' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shapiro"
+      }
+    },
+    {
+      "id": "topic:want",
+      "type": "topic_entity",
+      "name": "want",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'want' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "want"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S296",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S296 (user)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[USER S296] DO YOU WANT TO INCLUDE SHAPIRO TOO HERE?",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 296,
+        "role": "user",
+        "created_at": "2026-12-21T20:22:26Z",
+        "content_excerpt": "DO YOU WANT TO INCLUDE SHAPIRO TOO HERE?",
+        "topics": [
+          "include",
+          "shapiro",
+          "want"
+        ]
+      }
+    },
+    {
       "id": "topic:already",
       "type": "topic_entity",
       "name": "already",
@@ -34297,6 +34337,26 @@
       }
     },
     {
+      "id": "topic:hehe",
+      "type": "topic_entity",
+      "name": "hehe",
+      "file_path": "chats/transcript_9c2f2539.jsonl",
+      "description": "Shared domain topic 'hehe' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "hehe"
+      }
+    },
+    {
+      "id": "topic:thank",
+      "type": "topic_entity",
+      "name": "thank",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "thank"
+      }
+    },
+    {
       "id": "chat_turn:9c2f2539:S268",
       "type": "chat_turn",
       "name": "Chat 9c2f2539 Turn S268 (user)",
@@ -34530,6 +34590,16 @@
       "description": "Shared domain topic 'afternoon' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "afternoon"
+      }
+    },
+    {
+      "id": "topic:knee",
+      "type": "topic_entity",
+      "name": "knee",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'knee' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "knee"
       }
     },
     {
@@ -34931,16 +35001,6 @@
           "open",
           "something"
         ]
-      }
-    },
-    {
-      "id": "topic:home",
-      "type": "topic_entity",
-      "name": "home",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "home"
       }
     },
     {
@@ -35460,16 +35520,6 @@
           "tonight",
           "already"
         ]
-      }
-    },
-    {
-      "id": "topic:docx",
-      "type": "topic_entity",
-      "name": "docx",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'docx' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "docx"
       }
     },
     {
@@ -37085,16 +37135,6 @@
       "description": "Shared domain topic 'didn' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "didn"
-      }
-    },
-    {
-      "id": "topic:even",
-      "type": "topic_entity",
-      "name": "even",
-      "file_path": "chats/transcript_f23c575a.jsonl",
-      "description": "Shared domain topic 'even' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "even"
       }
     },
     {
@@ -100543,10 +100583,10 @@
     },
     {
       "source": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "target": "topic:durbin-watson",
+      "target": "topic:shapiro-wilk",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 9
       }
     },
     {
@@ -100554,7 +100594,15 @@
       "target": "topic:failed",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 8
+      }
+    },
+    {
+      "source": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
+      "target": "topic:durbin-watson",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
       }
     },
     {
@@ -100567,14 +100615,6 @@
     },
     {
       "source": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "target": "topic:autocorrelation",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "target": "topic:independence",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -100583,7 +100623,7 @@
     },
     {
       "source": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "target": "topic:normal",
+      "target": "topic:normality",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 5
@@ -100594,15 +100634,15 @@
       "target": "topic:plot",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 4
+        "count": 5
       }
     },
     {
       "source": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "target": "topic:remedy",
+      "target": "topic:residuals",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 4
+        "count": 5
       }
     },
     {
@@ -100616,15 +100656,15 @@
       "target": "topic:durbin-watson",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 3
+        "count": 4
       }
     },
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:1",
-      "target": "topic:autocorrelation",
+      "target": "topic:shapiro-wilk",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 2
+        "count": 4
       }
     },
     {
@@ -100637,7 +100677,7 @@
     },
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:1",
-      "target": "topic:near",
+      "target": "topic:failed",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 2
@@ -100651,7 +100691,7 @@
     },
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:2",
-      "target": "topic:autocorrelation",
+      "target": "topic:as-is",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 2
@@ -100659,7 +100699,7 @@
     },
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:2",
-      "target": "topic:below",
+      "target": "topic:bell-curve",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 2
@@ -100675,7 +100715,7 @@
     },
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:2",
-      "target": "topic:green",
+      "target": "topic:healthy",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 2
@@ -100686,6 +100726,14 @@
       "target": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:3",
       "relation": "CONTAINS_SECTION",
       "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:3",
+      "target": "topic:part",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
     },
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:3",
@@ -100712,14 +100760,6 @@
       }
     },
     {
-      "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:3",
-      "target": "topic:normal",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
       "source": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "target": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:4",
       "relation": "CONTAINS_SECTION",
@@ -100728,6 +100768,14 @@
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:4",
       "target": "topic:batches",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:4",
+      "target": "topic:even",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 2
@@ -100744,14 +100792,6 @@
     {
       "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:4",
       "target": "topic:machines",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "doc_sec:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx:4",
-      "target": "topic:mixed",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 2
@@ -105226,7 +105266,7 @@
       "target": "topic:autocorrelation",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 8
+        "count": 12
       }
     },
     {
@@ -105234,12 +105274,20 @@
       "target": "topic:right",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 8
+        "count": 9
       }
     },
     {
       "source": "chat_session:fe2905a6",
       "target": "topic:answer",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "topic:tightens",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 7
@@ -105255,7 +105303,15 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "topic:present",
+      "target": "topic:word",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "topic:durbin-watson",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 6
@@ -105263,26 +105319,10 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "topic:independence",
+      "target": "topic:home",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "topic:question",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "topic:ready",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
+        "count": 6
       }
     },
     {
@@ -105298,131 +105338,9 @@
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S258",
-      "target": "topic:knee",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S258",
-      "target": "topic:laundry",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S258",
-      "target": "topic:minutes",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S258",
-      "target": "topic:want",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S258",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S259",
-      "target": "topic:staircases",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S259",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S260",
-      "target": "topic:down",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S260",
-      "target": "topic:breezy",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S260",
-      "target": "topic:control",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S260",
-      "target": "topic:cruise",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S260",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S261",
-      "target": "topic:gold",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S261",
-      "target": "topic:hehe",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S261",
-      "target": "topic:medal",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S261",
-      "target": "topic:thank",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S261",
-      "relation": "HAS_CHAT_TURN",
+      "target": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
+      "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
@@ -105706,6 +105624,156 @@
     {
       "source": "chat_session:fe2905a6",
       "target": "chat_turn:fe2905a6:S281",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S293",
+      "target": "topic:docx",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S293",
+      "target": "topic:autocorrelation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S293",
+      "target": "topic:vi_a2_regression_diagnostics_all_dw_zones_0_to_4_smart_table",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S293",
+      "target": "topic:above",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S293",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S293",
+      "target": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S294",
+      "target": "topic:goose",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S294",
+      "target": "topic:knew",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S294",
+      "target": "topic:shoot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S294",
+      "target": "topic:silly",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S294",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S295",
+      "target": "topic:tightens",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S295",
+      "target": "topic:quick",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S295",
+      "target": "topic:ready",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S295",
+      "target": "topic:caught",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S295",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S296",
+      "target": "topic:include",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S296",
+      "target": "topic:shapiro",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S296",
+      "target": "topic:want",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S296",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -109434,7 +109502,7 @@
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
     "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx": "4b9223d49b82f91b7e2f24b1741b3905d2d66390eba3c4ffc72d0abdefc64bc7",
     "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx": "161b02a1c9b02877be90917501a85fde88a167ec3f4eae83487cf97cf08d34e2",
-    "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx": "968c4625ec2bec43fd5ef2ddb125c72bbd2660c3e9509a952defd84071c82e26",
+    "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx": "bad335786862be7ad12010f3aa2de16ed483a4d88750f65ec9b84c803c3adbcd",
     "documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx": "d38947df4576d38c3a417583e291bda6fdcf43e3bac50d18e0de07d1cf892ea2",
     "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx": "1f8d083fe58927e927638cc055ca78df84b87834a0c773bf760312ab68c4fc3d",
     "documents/VI_A_Regression_Complete_Master_Cheat_Sheet.docx": "aba59668fd2175bba19235072c9f92192ace087b5fcf4fb3af344db919413aa3",
@@ -109446,6 +109514,6 @@
     "documents/V_E1_Permutation_vs_Combination_Quick_Table.docx": "d56b84110bfdad55af2190bea6e61d76f946d38052d26b4e4a8d2ef64468d71f",
     "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx": "67ae907204c155ea98f2036196b6edd75417b1e0d4a65f510487c5bc6f04bb72",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "def6396ff00426e3d3c341797d7eecb878d4fb6451e889798e3a7240a9e24584"
+    "repo.md": "3628e5458e1ed1842ce30be1e006782520ba861da36e53b7755ff59d2e1ee45f"
   }
 }
