@@ -2,8 +2,8 @@
 
 - **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
 - **Current Roadmap Stage:** **`100%` of `Fundamentals + Define + Measure + Analyze` (`Domains I–VI`) Swept & Verified!** Ready for gentle 1-piece-at-a-time launch of **`Domain VII: Improve (DOE)`**!
-- **Latest Batch Score (`Round 258: Q2701–Q2710` Monday `2026-12-21` Pre-SoCal-Drive Warm-Up):** **`7 / 10` (`70.0%` — `4` Sunday slips redeemed solo [`Appraisal` calibration, `MSA Bias`, `Control Chart Shift`, `Bayes 75%`] + `Chi-Square`, `Gage R&R 9%`, `Kruskal-Wallis`! Keep `Combination /(3x2x1)`, `Durbin-Watson 1.5–2.5 safe zone`, & `Tighter Spec Limits -> Cp/Cpk decrease` in tomorrow's warm-up!)**
-- **Overall Cumulative Score (`Q1`–`Q2,710` + `C1`–`C800` = `3,507` Audited / `3,740` Total Attempted):** **`2,895 / 3,507` (`82.6%` All-Time High Held!)**
+- **Latest Batch Score (`Round 259: Q2711–Q2720` Monday `2026-12-21` `20`-Q Pre-SoCal-Drive Sweep):** **`9 / 10` (`90.0%` — `3 / 3` Round 258 slips redeemed solo [`Combination 4`, `DW 2.18 + Shapiro 0.36 Green Light`, `Tighter Spec Limits -> Cp/Cpk decrease`] + `MANOVA`, `np-chart`, `Heteroscedasticity`, `5-sigma`! Monday `20`-Q Goal Complete at `16 / 20 = 80.0%`! Keep `PERT: Add variances FIRST (36+64=100), then ONE sqrt at the end (10)` in tomorrow's warm-up!)**
+- **Overall Cumulative Score (`Q1`–`Q2,720` + `C1`–`C800` = `3,517` Audited / `3,750` Total Attempted):** **`2,904 / 3,517` (`82.6%` All-Time High Held — Historic `2,900+` Correct Milestone!)**
 
 ---
 

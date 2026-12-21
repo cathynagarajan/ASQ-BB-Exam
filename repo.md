@@ -5,7 +5,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 - **Repository Root**: `/home/krithika/workspace/ASQ-BB-Exam`
 - **Top-Level Parent Folders Processed**: `4` (plus repository root `.` files)
 - **Total Indexed Files**: `273`
-- **Total Knowledge Graph Nodes**: `2748`
+- **Total Knowledge Graph Nodes**: `2741`
 
 ---
 
@@ -13,8 +13,8 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | # | Top-Level Parent Folder | Absolute Path | Indexed Files | Extracted KG Nodes | Key Subfolders | Description & Scope |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
-| 1 | [`Resume_And_Jobs/`](Resume_And_Jobs) | `/home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/` | `238` | `1674` | — | Top-level repository folder `Resume_And_Jobs/` indexed by Knowledge Graph |
-| 2 | [`chats/`](chats) | `/home/krithika/workspace/ASQ-BB-Exam/chats/` | `1` | `380` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
+| 1 | [`Resume_And_Jobs/`](Resume_And_Jobs) | `/home/krithika/workspace/ASQ-BB-Exam/Resume_And_Jobs/` | `238` | `1676` | — | Top-level repository folder `Resume_And_Jobs/` indexed by Knowledge Graph |
+| 2 | [`chats/`](chats) | `/home/krithika/workspace/ASQ-BB-Exam/chats/` | `1` | `371` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
 | 3 | [`documents/`](documents) | `/home/krithika/workspace/ASQ-BB-Exam/documents/` | `29` | `658` | — | Multi-modal documents, PDFs, Office files (`.docx`, `.pptx`, `.xlsx`), CSV/TSV datasets, OCR images, and audio recordings indexed into the Knowledge Graph |
 | 4 | [`server/`](server) | `/home/krithika/workspace/ASQ-BB-Exam/server/` | `1` | `32` | `utils/` | K3s control plane setup (`k3s-images.sh`, `k3s-server.sh`), Lima VM config, Kaniko builders, PostgreSQL/pgvector, pgAdmin, Registry, and Unifi manifests |
 
@@ -30,8 +30,8 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | Top-Level Parent Folder | Extracted Entity Types (`type: count`) |
 | :--- | :--- |
-| `Resume_And_Jobs/` | `document`: 46, `document_file`: 189, `document_section`: 1183, `json_file`: 1, `python_function`: 9, `python_module`: 2, `topic_entity`: 244 |
-| `chats/` | `chat_session`: 9, `chat_turn`: 103, `topic_entity`: 268 |
+| `Resume_And_Jobs/` | `document`: 46, `document_file`: 189, `document_section`: 1183, `json_file`: 1, `python_function`: 9, `python_module`: 2, `topic_entity`: 246 |
+| `chats/` | `chat_session`: 9, `chat_turn`: 103, `topic_entity`: 259 |
 | `documents/` | `document`: 5, `document_file`: 23, `document_section`: 225, `html_template`: 1, `topic_entity`: 404 |
 | `server/` | `document_file`: 1, `document_section`: 7, `topic_entity`: 24 |
 | `.` (Root Files) | `document`: 4 |
