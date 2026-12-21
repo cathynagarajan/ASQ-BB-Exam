@@ -54,6 +54,21 @@ TTY_FILE="/tmp/${MODE_NAME}_${USER_SAFE}.tty"
 
 # Non-status interactive runs replace only the same user+mode monitor instance
 if [ "$TARGET_ARG" != "--status" ] && [ "$TARGET_ARG" != "--once" ] && [ "$TARGET_ARG" != "--all" ] && [ "$SECOND_ARG" != "--status" ] && [ "$SECOND_ARG" != "--once" ] && [ "$SECOND_ARG" != "--all" ]; then
+    if [ "$MODE_NAME" = "zedCheck" ]; then
+        LEGACY_PID_FILE="/tmp/zedCheck.pid"
+        if [ -f "$LEGACY_PID_FILE" ]; then
+            OLD_PID="$(cat "$LEGACY_PID_FILE" 2>/dev/null || true)"
+            if [ -n "$OLD_PID" ] && [ "$OLD_PID" != "$$" ] && kill -0 "$OLD_PID" 2>/dev/null; then
+                CMDLINE="$(tr '\0' ' ' < "/proc/$OLD_PID/cmdline" 2>/dev/null || true)"
+                if printf '%s' "$CMDLINE" | grep -qE "zedCheck|watch-agent-activity\.sh" && ! printf '%s' "$CMDLINE" | grep -qE "zedSubagents|zedBg|watch-subagent|watch-bg|--subagents|--bg|--status|--once"; then
+                    if [ ! -t 0 ]; then
+                        exit 0
+                    fi
+                    kill "$OLD_PID" 2>/dev/null || true
+                fi
+            fi
+        fi
+    fi
     if [ -f "$PID_FILE" ]; then
         OLD_PID="$(cat "$PID_FILE" 2>/dev/null || true)"
         if [ -n "$OLD_PID" ] && [ "$OLD_PID" != "$$" ] && kill -0 "$OLD_PID" 2>/dev/null; then
@@ -65,7 +80,16 @@ if [ "$TARGET_ARG" != "--status" ] && [ "$TARGET_ARG" != "--once" ] && [ "$TARGE
     fi
     printf "\033]0;%s\007" "$MODE_NAME"
     echo "$$" > "$PID_FILE" 2>/dev/null || true
-    tty 2>/dev/null > "$TTY_FILE" || true
+    CUR_TTY="$(tty 2>/dev/null || true)"
+    if [ -n "$CUR_TTY" ] && [ "${CUR_TTY#/dev/}" != "$CUR_TTY" ]; then
+        printf '%s\n' "$CUR_TTY" > "$TTY_FILE" 2>/dev/null || true
+    fi
+    if [ "$MODE_NAME" = "zedCheck" ]; then
+        echo "$$" > "/tmp/zedCheck.pid" 2>/dev/null || true
+        if [ -n "$CUR_TTY" ] && [ "${CUR_TTY#/dev/}" != "$CUR_TTY" ]; then
+            printf '%s\n' "$CUR_TTY" > "/tmp/zedCheck.tty" 2>/dev/null || true
+        fi
+    fi
 fi
 
 PYTHON_BIN="$(command -v python3 || echo /usr/bin/python3)"
@@ -831,6 +855,14 @@ ACTION_COLORS = {
     "ERROR": f"{C_BOLD}{C_BRED}",
 }
 
+_BENIGN_NON_ERROR_RE = re.compile(
+    r"(?:LogLevel=ERROR|2>/dev/null|--no-error|--ignore-errors|\bfail[\s_-]*(?:loud(?:ly)?|fast|safe|over|open|closed)\b|\bfalse[\s_-]*idle\b|\b0\s+(?:error|errors|fail|failed|failure|failures|alert|alerts|critical|vulnerabilities|pageerror(?:\(s\))?)\b)",
+    re.IGNORECASE,
+)
+_EXPLICIT_PASS_RE = re.compile(
+    r"(?:->\s*Pass(?:ed)?\b|\bstatus\s*[:=]\s*['\"]?Pass(?:ed)?\b)",
+    re.IGNORECASE,
+)
 _REAL_ERROR_RE = re.compile(
     r"(?:\b(?:fail(?:ed|ure)?|traceback|exception|alert|critical|permission denied|oomkilled)\b|\bhttp\s+(?:429|50[0-9])\b|\berror\s*:|❌)",
     re.IGNORECASE,
@@ -842,9 +874,11 @@ _REAL_OK_RE = re.compile(
 _PURE_SEP_RE = re.compile(r"^[\s\-=_.~*─━═│|+]{4,}$")
 
 def _story_msg_color(who_key, act_key, text):
-    # Strip benign CLI flags like -o LogLevel=ERROR before classifying severity
-    sanitized = re.sub(r"LogLevel=ERROR|2>/dev/null|--no-error", "", text or "", flags=re.IGNORECASE)
+    # Strip benign CLI flags & governance terms (e.g. Fail-Loud, 0 errors, LogLevel=ERROR) before classifying severity
+    sanitized = _BENIGN_NON_ERROR_RE.sub("", text or "")
     lo = sanitized.lower()
+    if act_key != "ERROR" and _EXPLICIT_PASS_RE.search(sanitized):
+        return C_BGREEN
     if act_key == "ERROR" or _REAL_ERROR_RE.search(sanitized):
         return f"{C_BOLD}{C_BRED}"
     if act_key == "DONE" or _REAL_OK_RE.search(sanitized):
@@ -961,7 +995,8 @@ def _explain_single_item(ev):
         return "Upstream cloud API rate/quota limit (HTTP 429). Wait for quota reset or route work to $0 LOCAL models."
     if "503" in lo or "rfc_communication_failure" in lo or "offline_fallback" in lo:
         return "SAP S/4HANA RFC on tower (192.168.1.151) was unreachable. Verify SAPHDB_02 and SAPS4H_00/01 are started."
-    if "error" in lo or "fail" in lo or act == "ERROR":
+    lo_san = _BENIGN_NON_ERROR_RE.sub("", msg or "").lower()
+    if act == "ERROR" or (not _EXPLICIT_PASS_RE.search(msg or "") and _REAL_ERROR_RE.search(lo_san)):
         return f"Failure/error recorded during {who} {act}. Inspect the associated command/log and remediate root cause."
     if who in ("FRONTIER", "SUB-FRNT"):
         toks = meta.get("input_tokens") or meta.get("output_tokens")
