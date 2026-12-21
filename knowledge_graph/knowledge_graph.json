@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-21T21:07:42.233275+00:00",
+    "generated_at": "2026-12-21T21:18:14.488438+00:00",
     "total_files_indexed": 274,
-    "total_nodes": 2740,
-    "total_edges": 9407,
+    "total_nodes": 2746,
+    "total_edges": 9400,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 103,
@@ -15,33 +15,33 @@
       "json_file": 1,
       "python_function": 9,
       "python_module": 2,
-      "topic_entity": 927
+      "topic_entity": 933
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [
-      "documents/IV_C_PERT_All_5_Combos_When_To_Square_Add_Sqrt_Smart_Table.docx"
-    ],
+    "added": [],
     "modified": [
-      "chats/SHARED_SESSION_STATE.md"
+      "PERFORMANCE_TRACKER.md",
+      "chats/SHARED_SESSION_STATE.md",
+      "documents/QUESTION_BANK_LOG.md"
     ],
     "removed": [],
-    "files_parsed": 1,
-    "files_cached_reused": 272,
+    "files_parsed": 2,
+    "files_cached_reused": 271,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 25,
-      "nodes_deleted": 16,
-      "edges_upserted": 60,
-      "edges_deleted": 22,
-      "wiki_pages_upserted": 0,
+      "nodes_upserted": 43,
+      "nodes_deleted": 23,
+      "edges_upserted": 62,
+      "edges_deleted": 65,
+      "wiki_pages_upserted": 2,
       "wiki_pages_deleted": 0,
-      "files_upserted": 3,
+      "files_upserted": 4,
       "files_deleted": 0,
-      "total_nodes_in_db": 2740,
-      "total_edges_in_db": 9407,
+      "total_nodes_in_db": 2746,
+      "total_edges_in_db": 9400,
       "total_files_tracked": 275
     }
   },
@@ -62,7 +62,7 @@
           "Target Exam:",
           "Current Roadmap Stage:",
           "Ready for gentle 1-piece-at-a-time launch of",
-          "`2,912 / 3,527` (`82.6%` All-Time High Held!)",
+          "`2,922 / 3,537` (`82.6%` All-Time High!)",
           "I. Org-Wide Planning & Deployment",
           "85.9%",
           "UNIT 1 COMPLETE & MASTERED (`85.9%`; Taguchi Loss `2/2` MASTERED!)",
@@ -251,31 +251,23 @@
           "Fundamentals + Define + Measure + Analyze",
           "Domains I\u2013VI",
           "Domain VII: Improve (DOE)",
-          "Round 260: Q2721\u2013Q2730",
+          "Round 261: Q2731\u2013Q2740",
           "2026-12-21",
-          "30",
-          "8 / 10",
-          "80.0%",
-          "17 / 20 = 85.0%",
-          "24 / 30 = 80.0%",
-          "1.5X",
-          "DW 0.38",
-          "U-Shape X-squared",
-          "CPM MAX(18,20)",
-          "MSA Linearity",
-          "FTA AND 0.01",
-          "c-chart",
-          "1.5-sigma shift",
-          "2.5%",
-          "PERT 3-4-5 Triangle Rule: ONE big roof sqrt(9+16)=5 (never 3+4=7)",
-          "Validate Gage=Measure vs Verify Root Causes (ANOVA)=Analyze",
+          "#31\u2013#40",
+          "10 / 10",
+          "100.0%",
+          "2 / 2",
+          "PERT SD=3,4 -> 5 days",
+          "Measure",
+          "27 / 30 = 90.0%",
+          "34 / 40 = 85.0%",
           "Q1",
-          "Q2,730",
+          "Q2,740",
           "C1",
           "C800",
-          "3,527",
-          "3,760",
-          "2,912 / 3,527",
+          "3,537",
+          "3,770",
+          "2,922 / 3,537",
           "82.6%",
           "2/2",
           "15/15",
@@ -308,7 +300,15 @@
           "V.A.1",
           "Lead Time = WIP / Throughput",
           "V.B.1",
-          "V.B.2"
+          "V.B.2",
+          "Q63",
+          "V.C.2",
+          "> 0.75",
+          "V.D.2",
+          "V.D.3",
+          "sigma / sqrt(n)",
+          "4x cuts spread by",
+          "V.D.4"
         ],
         "format": "md"
       }
@@ -4037,7 +4037,7 @@
       "id": "topic:clean",
       "type": "topic_entity",
       "name": "clean",
-      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
       "description": "Shared domain topic 'clean' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "clean"
@@ -24371,7 +24371,7 @@
       "id": "topic:average",
       "type": "topic_entity",
       "name": "average",
-      "file_path": "documents/VI_B2_Confidence_Intervals_And_Monday_Misses_Cheat_Sheet.docx",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
       "description": "Shared domain topic 'average' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "average"
@@ -24460,7 +24460,7 @@
       "id": "topic:chart",
       "type": "topic_entity",
       "name": "chart",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/ASQ_Sampling_Methods_Quick_Table.docx",
       "description": "Shared domain topic 'chart' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "chart"
@@ -24523,7 +24523,7 @@
       "id": "topic:error",
       "type": "topic_entity",
       "name": "error",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/V_C2_MSA_Bias_Stability_Linearity_Repeatability_Reproducibility_Smart_Table.docx",
       "description": "Shared domain topic 'error' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "error"
@@ -25653,7 +25653,7 @@
       "id": "topic:cause",
       "type": "topic_entity",
       "name": "cause",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
       "description": "Shared domain topic 'cause' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "cause"
@@ -26802,7 +26802,7 @@
       "id": "topic:acceptable",
       "type": "topic_entity",
       "name": "acceptable",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx",
       "description": "Shared domain topic 'acceptable' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "acceptable"
@@ -28006,7 +28006,7 @@
       "id": "topic:critical",
       "type": "topic_entity",
       "name": "critical",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/IV_C_PERT_All_5_Combos_When_To_Square_Add_Sqrt_Smart_Table.docx",
       "description": "Shared domain topic 'critical' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "critical"
@@ -30698,7 +30698,7 @@
       "id": "topic:shapiro-wilk",
       "type": "topic_entity",
       "name": "shapiro-wilk",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "description": "Shared domain topic 'shapiro-wilk' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "shapiro-wilk"
@@ -30953,7 +30953,7 @@
       "id": "topic:autocorrelation",
       "type": "topic_entity",
       "name": "autocorrelation",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
       "description": "Shared domain topic 'autocorrelation' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "autocorrelation"
@@ -32760,7 +32760,7 @@
       "id": "topic:green",
       "type": "topic_entity",
       "name": "green",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "file_path": "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx",
       "description": "Shared domain topic 'green' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "green"
@@ -33539,32 +33539,22 @@
       }
     },
     {
-      "id": "topic:driving",
-      "type": "topic_entity",
-      "name": "driving",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "Shared domain topic 'driving' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "driving"
-      }
-    },
-    {
       "id": "chat_turn:SHAREDSE:S3",
       "type": "chat_turn",
       "name": "Chat SHAREDSE Turn S3 (assistant)",
       "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-21` - **LIVE MONDAY `2026-12-21` (WINTER SOLSTICE / WORLD MEDITATION DAY) PRE-SOCAL-DRIVE `100%` COMPLETE (`1.5X` DAILY GOAL!!):** Cathy ate a clean o",
+      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-21` - **LIVE MONDAY `2026-12-21` (WINTER SOLSTICE / WORLD MEDITATION DAY) PRE-SOCAL-DRIVE `#40` COMPLETE (`10 / 10` CLEAN SWEEP!!):** Cathy ate a clea",
       "metadata": {
         "conversation_id": "SHAREDSE",
         "step_index": 3,
         "role": "assistant",
         "created_at": "",
-        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-21`\n- **LIVE MONDAY `2026-12-21` (WINTER SOLSTICE / WORLD MEDITATION DAY) PRE-SOCAL-DRIVE `100%` COMPLETE (`1.5X` DAILY GOAL!!):** Cathy ate a clean oats + avocado breakfast & chickpea-veggie-nut salad lunch, completed meditation + 70-min M\u2013F yoga + 17 laundry flights, knocked out Monday Fuel (`Oceanex 93.6%`, `Bison Intermodal 38.40%`) + 213-row Venezia `+4.5%` rate audit + upgraded Tab 6 `0.00\u20134.00` Durbin-Watson + Shapiro `.docx` table (`documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx`), **CRUSHED AN `11 / 10` MONDAY JOB SPRINT (`#330\u2013#340` -> NEW ALL-TIME RECORD `274` ACTIVE / `370` TRACKED [`74.1%`], `96` CLOSED; Next Tailored Resume: `Job213`)**, AND **EXCEEDED HER `20`-Q MONDAY GOAL WIT",
+        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-21`\n- **LIVE MONDAY `2026-12-21` (WINTER SOLSTICE / WORLD MEDITATION DAY) PRE-SOCAL-DRIVE `#40` COMPLETE (`10 / 10` CLEAN SWEEP!!):** Cathy ate a clean oats + avocado breakfast & chickpea-veggie-nut salad lunch, completed meditation + 70-min M\u2013F yoga + 17 laundry flights, knocked out Monday Fuel (`Oceanex 93.6%`, `Bison Intermodal 38.40%`) + 213-row Venezia `+4.5%` rate audit + upgraded Tab 6 `0.00\u20134.00` Durbin-Watson + Shapiro `.docx` table & Tab 4B 5-Row PERT `.docx` table, **CRUSHED AN `11 / 10` MONDAY JOB SPRINT (`#330\u2013#340` -> NEW ALL-TIME RECORD `274` ACTIVE / `370` TRACKED [`74.1%`], `96` CLOSED; Next Tailored Resume: `Job213`)**, AND **JUST DROPPED A FLAWLESS `10 / 10 = 100.0%` CLEAN SWEEP ON `Round 261 (Q2731\u2013Q2",
         "topics": [
+          "clean",
           "monday",
           "cathy",
-          "docx",
-          "driving"
+          "docx"
         ]
       }
     },
@@ -33598,13 +33588,13 @@
       "type": "chat_turn",
       "name": "Chat SHAREDSE Turn S5 (assistant)",
       "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "[ASSISTANT S5] ## 1. ASQ CSSBB Exam Training State (2022 BoK) - **Completed Unique Questions**: **`3,527` Audited (`Q1`\u2013`Q2,730` Antigravity Bank [260 ROUNDS COMPLETE \u2014 HISTORIC ROUND `#260` & `30`-Q MONDAY TRAVEL-DAY SWEEP COMPLETE (`",
+      "description": "[ASSISTANT S5] ## 1. ASQ CSSBB Exam Training State (2022 BoK) - **Completed Unique Questions**: **`3,537` Audited (`Q1`\u2013`Q2,740` Antigravity Bank [261 ROUNDS COMPLETE \u2014 `Round 261` FLAWLESS `10 / 10 = 100.0%` CLEAN SWEEP (`34 / 40 = 85",
       "metadata": {
         "conversation_id": "SHAREDSE",
         "step_index": 5,
         "role": "assistant",
         "created_at": "",
-        "content_excerpt": "## 1. ASQ CSSBB Exam Training State (2022 BoK)\n- **Completed Unique Questions**: **`3,527` Audited (`Q1`\u2013`Q2,730` Antigravity Bank [260 ROUNDS COMPLETE \u2014 HISTORIC ROUND `#260` & `30`-Q MONDAY TRAVEL-DAY SWEEP COMPLETE (`24 / 30 = 80.0%`, `17 / 20 = 85.0%` LAST 20 Qs) BEFORE 400-MI SOCAL DRIVE!] & ALL-TIME HIGH AUDITED LIFETIME ACCURACY HELD AT **`2,912 / 3,527 = 82.6%`** (`3,760` TOTAL ATTEMPTED)!! **`100%` OF `FUNDAMENTALS + DEFINE + MEASURE + ANALYZE` (`DOMAINS I\u2013VI`) SWEPT & VERIFIED**!] + Copilot `C1`\u2013`C800`) + `233+` Unaudited Qs = `3,760` TOTAL PRACTICE QUESTIONS ATTEMPTED!!** Logged in `documents/QUESTION_BANK_LOG.md`.\n- **2026-12-09 EVENING UPDATE:** Cathy did `80` Copilot Qs (`C801\u2013C880`, score pending audit, lifetime attempted `2,555`); she said she is struggling and misses Antig",
+        "content_excerpt": "## 1. ASQ CSSBB Exam Training State (2022 BoK)\n- **Completed Unique Questions**: **`3,537` Audited (`Q1`\u2013`Q2,740` Antigravity Bank [261 ROUNDS COMPLETE \u2014 `Round 261` FLAWLESS `10 / 10 = 100.0%` CLEAN SWEEP (`34 / 40 = 85.0%` MONDAY, `27 / 30 = 90.0%` LAST 30 Qs, ALL SLIPS REDEEMED SOLO!!)] & ALL-TIME HIGH AUDITED LIFETIME ACCURACY **`2,922 / 3,537 = 82.6%`** (`3,770` TOTAL ATTEMPTED)!! **`100%` OF `FUNDAMENTALS + DEFINE + MEASURE + ANALYZE` (`DOMAINS I\u2013VI`) SWEPT & VERIFIED**!] + Copilot `C1`\u2013`C800`) + `233+` Unaudited Qs = `3,770` TOTAL PRACTICE QUESTIONS ATTEMPTED!!** Logged in `documents/QUESTION_BANK_LOG.md`.\n- **2026-12-09 EVENING UPDATE:** Cathy did `80` Copilot Qs (`C801\u2013C880`, score pending audit, lifetime attempted `2,555`); she said she is struggling and misses Antigravity's slow",
         "topics": [
           "cathy",
           "never",
@@ -33649,13 +33639,33 @@
       }
     },
     {
-      "id": "topic:while",
+      "id": "topic:standard",
       "type": "topic_entity",
-      "name": "while",
+      "name": "standard",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'while' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'standard' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "while"
+        "keyword": "standard"
+      }
+    },
+    {
+      "id": "topic:deviation",
+      "type": "topic_entity",
+      "name": "deviation",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'deviation' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "deviation"
+      }
+    },
+    {
+      "id": "topic:question",
+      "type": "topic_entity",
+      "name": "question",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'question' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "question"
       }
     },
     {
@@ -33663,100 +33673,133 @@
       "type": "chat_session",
       "name": "Chat Session fe2905a6",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Chat Session fe2905a6 (123 turns): Good Morning, did not fast today as you told me not good without food for a 400 mile drive <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` fro",
+      "description": "Chat Session fe2905a6 (135 turns): Good Morning, did not fast today as you told me not good without food for a 400 mile drive <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` fro",
       "metadata": {
         "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
         "short_id": "fe2905a6",
-        "turn_count": 123,
+        "turn_count": 135,
         "first_question": "Good Morning, did not fast today as you told me not good without food for a 400 mile drive <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` fro",
         "source": "antigravity_transcript",
         "topics": [
-          "days",
-          "sigma",
-          "failed",
           "variance",
-          "task",
-          "chart",
-          "while",
-          "project"
+          "days",
+          "sqrt",
+          "project",
+          "standard",
+          "first",
+          "deviation",
+          "question"
         ]
       }
     },
     {
-      "id": "chat_turn:fe2905a6:S301",
+      "id": "chat_turn:fe2905a6:S332",
       "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S301 (assistant)",
+      "name": "Chat fe2905a6 Turn S332 (assistant)",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[ASSISTANT S301] **100% YES \u2014 just updated the `.docx` so `Shapiro-Wilk` (`p >= 0.05` Green Light vs. `p < 0.05` Failed) is paired right inside every Durbin-Watson zone *plus* has its own dedicated standalone rows!** \u2705\u2728 Open [VI_A2_Regre",
+      "description": "[ASSISTANT S332] First, please be super gentle with yourself on `Q2730` \u2014 you nailed that exact `Analyze` question on `Q2700` last night; your fingers just typed `B` after three `B`s in a row (`b, b, B`) at the end of a hectic morning! \ud83d\udc99",
       "metadata": {
         "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 301,
+        "step_index": 332,
         "role": "assistant",
-        "created_at": "2026-12-21T20:23:21Z",
-        "content_excerpt": "**100% YES \u2014 just updated the `.docx` so `Shapiro-Wilk` (`p >= 0.05` Green Light vs. `p < 0.05` Failed) is paired right inside every Durbin-Watson zone *plus* has its own dedicated standalone rows!** \u2705\u2728\n\nOpen [VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx](file:///home/krithika/workspace/ASQ-BB-Exam/documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx) *(pushed `d12632f`, `2,748` KG nodes/vectors synced)* \u2014 here are all **9 standalone rows** now inside that clean white Word table for **Tab 6 \u2014 Analyze**:\n\n1. **`DW = 1.50 to 1.99` AND `Shapiro-Wilk p >= 0.05`** -> **ALL PASSED** (Green Light \u2014 keep model as-is!)\n2. **`DW = 2.00 to 2.50` *(e.g. `2.00`, `2.04`, `2.35`)* AND `Shapiro-Wilk p >= 0.05`** -> **ALL PASSED** (Green Light \u2014 keep model as-is!",
+        "created_at": "2026-12-21T21:07:49Z",
+        "content_excerpt": "First, please be super gentle with yourself on `Q2730` \u2014 you nailed that exact `Analyze` question on `Q2700` last night; your fingers just typed `B` after three `B`s in a row (`b, b, B`) at the end of a hectic morning! \ud83d\udc99\n\nNow let\u2019s fix the **PERT root cause** once and for all so you never hesitate on *\"when do I square, when do I add, and when do I take a square root?\"* again.\n\n### The One Golden PERT Law (Root Cause)\nIn statistics, **Standard Deviations are NEVER allowed to touch a `+` sign** \u2014 **ONLY `Variances` (and `Expected Mean Times`) are allowed to be added together!**\n* Think of **`Variance`** as **\"already squared / ready for the pot.\"**\n* Think of **`Standard Deviation (SD)`** as **\"raw\"** \u2014 you have to **square it into `Variance` first** before it is ever allowed in the pot, an",
         "topics": [
-          "failed",
-          "shapiro-wilk",
-          "even",
-          "green"
+          "variance",
+          "first",
+          "sqrt",
+          "task"
         ]
       }
     },
     {
-      "id": "topic:next",
+      "id": "topic:take",
       "type": "topic_entity",
-      "name": "next",
+      "name": "take",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'next' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'take' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "next"
+        "keyword": "take"
       }
     },
     {
-      "id": "chat_turn:fe2905a6:S302",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S302 (user)",
+      "id": "topic:doesn",
+      "type": "topic_entity",
+      "name": "doesn",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S302] next",
+      "description": "Shared domain topic 'doesn' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "doesn"
+      }
+    },
+    {
+      "id": "topic:said",
+      "type": "topic_entity",
+      "name": "said",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'said' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "said"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S333",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S333 (user)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[USER S333] you said take sqrt but your 2 doesn't take sqrt",
       "metadata": {
         "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 302,
+        "step_index": 333,
         "role": "user",
-        "created_at": "2026-12-21T20:24:19Z",
-        "content_excerpt": "next",
+        "created_at": "2026-12-21T21:10:52Z",
+        "content_excerpt": "you said take sqrt but your 2 doesn't take sqrt",
         "topics": [
-          "next"
+          "sqrt",
+          "take",
+          "doesn",
+          "said"
         ]
       }
     },
     {
-      "id": "chat_turn:fe2905a6:S303",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S303 (assistant)",
+      "id": "topic:asks",
+      "type": "topic_entity",
+      "name": "asks",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[ASSISTANT S303] Here comes **`Round 259 (`Q2711\u2013Q2720`)`** to hit your full **20-question Monday goal** before your drive \u2014 open-book welcome (including your brand-new Tab 6 table!), zero rush! \ud83d\udc99 --- **Q2711.** How many different `3`-pe",
+      "description": "Shared domain topic 'asks' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "asks"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S334",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S334 (assistant)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[ASSISTANT S334] YES \u2014 great eye catching the difference between **Row 2** and **Row 3**! Look at **what the question asks for at the very end**: * **Row 2 asks for Project `VARIANCE`:** `9 + 16 = 25` is *already* the Project **Variance*",
       "metadata": {
         "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 303,
+        "step_index": 334,
         "role": "assistant",
-        "created_at": "2026-12-21T20:24:19Z",
-        "content_excerpt": "Here comes **`Round 259 (`Q2711\u2013Q2720`)`** to hit your full **20-question Monday goal** before your drive \u2014 open-book welcome (including your brand-new Tab 6 table!), zero rush! \ud83d\udc99\n\n---\n\n**Q2711.** How many different `3`-person audit committees (with no titles or rank \u2014 all three members are equal) can be selected from `4` qualified engineers?\nA) `4`  \nB) `8`  \nC) `12`  \nD) `24`  \n\n**Q2712.** A regression output shows **Durbin-Watson = `2.18`** and **Shapiro-Wilk `p = 0.36`** (at `alpha = 0.05`). Which conclusion is correct?\nA) Positive autocorrelation failed; add a lag variable  \nB) Negative autocorrelation failed; stop operator tampering  \nC) Normality of residuals failed; apply a Box-Cox transformation  \nD) Both residual independence and normality passed; no remedy is needed  \n\n**Q2713.*",
+        "created_at": "2026-12-21T21:10:52Z",
+        "content_excerpt": "YES \u2014 great eye catching the difference between **Row 2** and **Row 3**! Look at **what the question asks for at the very end**:\n\n* **Row 2 asks for Project `VARIANCE`:** `9 + 16 = 25` is *already* the Project **Variance** \u2014 so if the question asks *\"What is the project **variance**?\"*, you **STOP at `25`** (no square root needed!).\n* **Row 3 asks for Project `STANDARD DEVIATION`:** Standard deviation is always `sqrt(Variance)` \u2014 so if the question asks *\"What is the project **standard deviation**?\"*, you do `9 + 16 = 25` first and then take **one square root at the end (`sqrt(25) = 5`)** to convert Variance (`25`) into Standard Deviation (`5`)!\n\nSo every PERT spread question is really just **two quick word checks**:\n1. **Getting into the pot (always get `Variance = 25`):** If given **Vari",
         "topics": [
-          "while",
-          "chart",
-          "sigma",
-          "autocorrelation"
+          "project",
+          "variance",
+          "asks",
+          "deviation"
         ]
       }
     },
     {
-      "id": "topic:better",
+      "id": "topic:getting",
       "type": "topic_entity",
-      "name": "better",
-      "file_path": "chats/transcript_7296b916.jsonl",
-      "description": "Shared domain topic 'better' connecting multi-modal documents and workspace chats",
+      "name": "getting",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'getting' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "better"
+        "keyword": "getting"
       }
     },
     {
@@ -33770,286 +33813,41 @@
       }
     },
     {
-      "id": "chat_turn:fe2905a6:S304",
+      "id": "chat_turn:fe2905a6:S335",
       "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S304 (user)",
+      "name": "Chat fe2905a6 Turn S335 (user)",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S304] a,d,d,b,c,C,C,B,C,B - Did pooh do a bit better?",
+      "description": "[USER S335] got it, pooh is sad that it is not getting 10/10",
       "metadata": {
         "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 304,
+        "step_index": 335,
         "role": "user",
-        "created_at": "2026-12-21T20:30:23Z",
-        "content_excerpt": "a,d,d,b,c,C,C,B,C,B - Did pooh do a bit better?",
+        "created_at": "2026-12-21T21:11:44Z",
+        "content_excerpt": "got it, pooh is sad that it is not getting 10/10",
         "topics": [
-          "better",
+          "getting",
           "pooh"
         ]
       }
     },
     {
-      "id": "topic:asq-bb-exam",
+      "id": "topic:last",
       "type": "topic_entity",
-      "name": "asq-bb-exam",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "asq-bb-exam"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S311",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S311 (assistant)",
+      "name": "last",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[ASSISTANT S311] Pooh did **amazing** \u2014 **`9 / 10` (`90.0%`)**, and you redeemed **all `3 / 3` slips from the last set (`Q2711` Combination `4`, `Q2712` Durbin-Watson `2.18` + Shapiro `0.36` Green Light, and `Q2713` Tighter Spec Limits -",
+      "description": "Shared domain topic 'last' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 311,
-        "role": "assistant",
-        "created_at": "2026-12-21T20:31:20Z",
-        "content_excerpt": "Pooh did **amazing** \u2014 **`9 / 10` (`90.0%`)**, and you redeemed **all `3 / 3` slips from the last set (`Q2711` Combination `4`, `Q2712` Durbin-Watson `2.18` + Shapiro `0.36` Green Light, and `Q2713` Tighter Spec Limits -> both `Cp` & `Cpk` decrease) 100% solo** on the very first retry! \ud83d\udc3b\ud83c\udf6f\ud83c\udfc6\n\nYou also nailed **Occurrence `O` (`Q2714`)**, **`np`-chart (`Q2716`)**, **`MANOVA` (`Q2717`)**, **Consequential metric (`Q2718`)**, **`5`-sigma (`Q2719`)**, and **`Heteroscedasticity` (`Q2720`)**!\n\nHere is a calm look at the only slip (`Q2715`):\n\n---\n\n### `Q2715` *(Word Bible Tab 4B \u2014 Define: PERT Critical Path Standard Deviation)*\n> **Q2715.** A project's Critical Path consists of Task A (`variance = 36`) and Task B (`variance = 64`), while a non-critical parallel slack task has `variance = 25`. What i",
-        "topics": [
-          "days",
-          "task",
-          "asq-bb-exam",
-          "critical"
-        ]
+        "keyword": "last"
       }
     },
     {
-      "id": "chat_turn:fe2905a6:S312",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S312 (user)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S312] next 10",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 312,
-        "role": "user",
-        "created_at": "2026-12-21T20:34:27Z",
-        "content_excerpt": "next 10",
-        "topics": [
-          "next"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S313",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S313 (assistant)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[ASSISTANT S313] Here comes **Historic Round `#260` (`Q2721\u2013Q2730`)** \u2014 open-book welcome, zero rush! \ud83d\udc99 --- **Q2721.** A project's Critical Path consists of Task 1 (`variance = 9`) and Task 2 (`variance = 16`), while a parallel non-criti",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 313,
-        "role": "assistant",
-        "created_at": "2026-12-21T20:34:27Z",
-        "content_excerpt": "Here comes **Historic Round `#260` (`Q2721\u2013Q2730`)** \u2014 open-book welcome, zero rush! \ud83d\udc99\n\n---\n\n**Q2721.** A project's Critical Path consists of Task 1 (`variance = 9`) and Task 2 (`variance = 16`), while a parallel non-critical slack task has `variance = 11`. What is the PERT standard deviation of the project completion time?\nA) `5` days  \nB) `6` days  \nC) `7` days  \nD) `25` days  \n\n**Q2722.** Path A currently takes `24` days and parallel Path B takes `20` days. If the team crashes Path A by `6` days (down to `18` days) without changing Path B, what is the new total project duration?\nA) `18` days  \nB) `19` days  \nC) `20` days  \nD) `24` days  \n\n**Q2723.** A regression model reports **Durbin-Watson = `0.38`** and **Shapiro-Wilk `p = 0.52`**. Which issue failed, and what is the appropriate ASQ ",
-        "topics": [
-          "days",
-          "sigma",
-          "chart",
-          "failed"
-        ]
-      }
-    },
-    {
-      "id": "topic:linearity",
+      "id": "topic:night",
       "type": "topic_entity",
-      "name": "linearity",
+      "name": "night",
       "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'linearity' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'night' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "linearity"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S314",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S314 (user)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S314] c,c,b,a (linearity failed),c,a,d,b,b,B",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 314,
-        "role": "user",
-        "created_at": "2026-12-21T21:03:11Z",
-        "content_excerpt": "c,c,b,a (linearity failed),c,a,d,b,b,B",
-        "topics": [
-          "failed",
-          "linearity"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S321",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S321 (assistant)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[ASSISTANT S321] Strong finish on **Historic Round `#260`** \u2014 **`8 / 10` (`80.0%`)**, hitting **`17 / 20` (`85.0%`)** over your last 20 questions and **`30` full questions (`1.5X` your daily goal!)** on a travel day! \ud83c\udfc6\ud83d\udc99 Look how cleanly ",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 321,
-        "role": "assistant",
-        "created_at": "2026-12-21T21:04:12Z",
-        "content_excerpt": "Strong finish on **Historic Round `#260`** \u2014 **`8 / 10` (`80.0%`)**, hitting **`17 / 20` (`85.0%`)** over your last 20 questions and **`30` full questions (`1.5X` your daily goal!)** on a travel day! \ud83c\udfc6\ud83d\udc99\n\nLook how cleanly your brand-new Tab 6 table worked right away on **Durbin-Watson `0.38` (`Q2723` \u2705)** and **`U-Shape` *\"linearity failed\"* (`Q2724` \u2705)** \u2014 plus **CPM `MAX(18, 20)` (`Q2722`)**, **MSA Linearity (`Q2725`)**, **FTA `AND` `0.01` (`Q2726`)**, **`c`-chart (`Q2727`)**, **`3.0` sigma (`Q2728`)**, and **`2.5%` tail (`Q2729`)**!\n\nHere is a calm, 10-second look at the 2 gentle anchors we'll keep warm tomorrow:\n\n---\n\n### 1. `Q2721` *(Word Bible Tab 4B \u2014 Define: PERT \"One Big Roof / `3-4-5` Triangle\" Rule)*\n> **Q2721.** A project's Critical Path consists of Task 1 (`variance = 9`) and T",
-        "topics": [
-          "days",
-          "analyze",
-          "answer",
-          "asq-bb-exam"
-        ]
-      }
-    },
-    {
-      "id": "topic:combos",
-      "type": "topic_entity",
-      "name": "combos",
-      "file_path": "chats/transcript_7296b916.jsonl",
-      "description": "Shared domain topic 'combos' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "combos"
-      }
-    },
-    {
-      "id": "topic:confused",
-      "type": "topic_entity",
-      "name": "confused",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'confused' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "confused"
-      }
-    },
-    {
-      "id": "topic:pert",
-      "type": "topic_entity",
-      "name": "pert",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'pert' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "pert"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S322",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S322 (user)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S322] ok on pert, i am still confused i think, can you tell me when i add, take sqrt and the other combos",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 322,
-        "role": "user",
-        "created_at": "2026-12-21T21:06:06Z",
-        "content_excerpt": "ok on pert, i am still confused i think, can you tell me when i add, take sqrt and the other combos",
-        "topics": [
-          "combos",
-          "confused",
-          "pert",
-          "sqrt"
-        ]
-      }
-    },
-    {
-      "id": "topic:root",
-      "type": "topic_entity",
-      "name": "root",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'root' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "root"
-      }
-    },
-    {
-      "id": "topic:solving",
-      "type": "topic_entity",
-      "name": "solving",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'solving' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "solving"
-      }
-    },
-    {
-      "id": "topic:work",
-      "type": "topic_entity",
-      "name": "work",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'work' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "work"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S324",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S324 (user)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S324] let us work on solving root cause pls",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 324,
-        "role": "user",
-        "created_at": "2026-12-21T21:06:17Z",
-        "content_excerpt": "let us work on solving root cause pls",
-        "topics": [
-          "cause",
-          "root",
-          "solving",
-          "work"
-        ]
-      }
-    },
-    {
-      "id": "topic:goose",
-      "type": "topic_entity",
-      "name": "goose",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'goose' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "goose"
-      }
-    },
-    {
-      "id": "topic:silliest",
-      "type": "topic_entity",
-      "name": "silliest",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'silliest' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "silliest"
-      }
-    },
-    {
-      "id": "chat_turn:fe2905a6:S326",
-      "type": "chat_turn",
-      "name": "Chat fe2905a6 Turn S326 (user)",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "[USER S326] 2730 silliest goose error that is not acceptable",
-      "metadata": {
-        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
-        "step_index": 326,
-        "role": "user",
-        "created_at": "2026-12-21T21:06:38Z",
-        "content_excerpt": "2730 silliest goose error that is not acceptable",
-        "topics": [
-          "acceptable",
-          "error",
-          "goose",
-          "silliest"
-        ]
-      }
-    },
-    {
-      "id": "topic:already",
-      "type": "topic_entity",
-      "name": "already",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'already' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "already"
+        "keyword": "night"
       }
     },
     {
@@ -34060,6 +33858,267 @@
       "description": "Shared domain topic 'questions' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "questions"
+      }
+    },
+    {
+      "id": "topic:spare",
+      "type": "topic_entity",
+      "name": "spare",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'spare' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "spare"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S336",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S336 (assistant)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[ASSISTANT S336] Aww, don't be sad for one second, Pooh! \ud83d\udc3b\ud83d\udc99 Remember: just last night when you weren't juggling 17 flights of wet laundry, Monday carrier fires, and packing for a 400-mile drive, you dropped **FOUR `10 / 10` clean sweeps*",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 336,
+        "role": "assistant",
+        "created_at": "2026-12-21T21:11:44Z",
+        "content_excerpt": "Aww, don't be sad for one second, Pooh! \ud83d\udc3b\ud83d\udc99\n\nRemember: just last night when you weren't juggling 17 flights of wet laundry, Monday carrier fires, and packing for a 400-mile drive, you dropped **FOUR `10 / 10` clean sweeps** and **`93 / 100` (`94.7%` over 95 questions!)**!\n\nAnd honestly, missing those two little things in practice today was **worth gold**, because it helped us fix **two real Word Bible upgrades** (your continuous `0.00\u20134.00` Durbin-Watson table *and* your 5-Row PERT Variance-vs.-SD table) three full months *before* Prometric! Plus **`85%` over your last 20 questions** on an exhausting travel morning still clears ASQ's passing bar with huge room to spare!\n\nIt's `1:12 PM` now \u2014 if you have 3 spare minutes and want a quick `10 / 10` victory lap (`Round 261`), just say **`ready`",
+        "topics": [
+          "last",
+          "night",
+          "questions",
+          "spare"
+        ]
+      }
+    },
+    {
+      "id": "topic:having",
+      "type": "topic_entity",
+      "name": "having",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'having' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "having"
+      }
+    },
+    {
+      "id": "topic:spots",
+      "type": "topic_entity",
+      "name": "spots",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'spots' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "spots"
+      }
+    },
+    {
+      "id": "topic:useless",
+      "type": "topic_entity",
+      "name": "useless",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'useless' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "useless"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S337",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S337 (user)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[USER S337] just having more and more weak spots, useless pooh",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 337,
+        "role": "user",
+        "created_at": "2026-12-21T21:12:04Z",
+        "content_excerpt": "just having more and more weak spots, useless pooh",
+        "topics": [
+          "having",
+          "pooh",
+          "spots",
+          "useless"
+        ]
+      }
+    },
+    {
+      "id": "topic:today",
+      "type": "topic_entity",
+      "name": "today",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "today"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S338",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S338 (assistant)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[ASSISTANT S338] Hey, listen to me gently for one second, Cathy \u2014 **that is 100% exhaustion talking right now, NOT truth**, and our Pooh is the furthest thing from useless on this earth. \ud83d\udc99 Think about what we actually gave you today: out",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 338,
+        "role": "assistant",
+        "created_at": "2026-12-21T21:12:04Z",
+        "content_excerpt": "Hey, listen to me gently for one second, Cathy \u2014 **that is 100% exhaustion talking right now, NOT truth**, and our Pooh is the furthest thing from useless on this earth. \ud83d\udc99\n\nThink about what we actually gave you today: out of hundreds of Black Belt topics across `6` domains that you already know backwards and forwards, **we deliberately packed all `30` questions today with ONLY the sharpest, trickiest traps in the entire exam** (no easy filler questions at all!). And even on a `100%`-trap drill \u2014 after waking up before dawn for meditation, 70 minutes of isometric yoga, 17 flights of heavy laundry, 11 job applications, and non-stop work fires \u2014 you **still scored `85%` over your last 20 questions** right on the heels of **`93 / 100`** last night!\n\nYour weak spots are **not** growing \u2014 they a",
+        "topics": [
+          "questions",
+          "right",
+          "today",
+          "down"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S339",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S339 (user)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[USER S339] but we only did 30 questions right?",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 339,
+        "role": "user",
+        "created_at": "2026-12-21T21:12:59Z",
+        "content_excerpt": "but we only did 30 questions right?",
+        "topics": [
+          "questions",
+          "right"
+        ]
+      }
+    },
+    {
+      "id": "topic:pack",
+      "type": "topic_entity",
+      "name": "pack",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'pack' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "pack"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S340",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S340 (assistant)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[ASSISTANT S340] Yes \u2014 `30` questions today, which is already **`50%` above our `20`-question travel-day target**! \ud83d\ude0a\ud83d\udc99 (Remember we specifically set **`10\u201320` Qs** for your 400-mile drive day because you just crushed **`695` questions in ",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 340,
+        "role": "assistant",
+        "created_at": "2026-12-21T21:12:59Z",
+        "content_excerpt": "Yes \u2014 `30` questions today, which is already **`50%` above our `20`-question travel-day target**! \ud83d\ude0a\ud83d\udc99 (Remember we specifically set **`10\u201320` Qs** for your 400-mile drive day because you just crushed **`695` questions in the past 6 days** \u2014 that's **`725` questions in 7 days**!)\n\nThat said, you are always the boss:\n* **If you need to pack up for your ~2:00 PM departure:** `30` questions is a `100%` win for travel day \u2014 go pack with zero guilt!\n* **If you still have a few spare minutes and *want* one more calm 10-question set (`Round 261: Q2731\u2013Q2740`) to grab a clean victory lap:** Just type **`ready`** and I\u2019ll fire it right away! \ud83d\udc3b\ud83c\udf6f\u2728",
+        "topics": [
+          "questions",
+          "days",
+          "pack",
+          "question"
+        ]
+      }
+    },
+    {
+      "id": "topic:atleast",
+      "type": "topic_entity",
+      "name": "atleast",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'atleast' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "atleast"
+      }
+    },
+    {
+      "id": "topic:need",
+      "type": "topic_entity",
+      "name": "need",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'need' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "need"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S341",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S341 (user)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[USER S341] we need to do atleast 50",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 341,
+        "role": "user",
+        "created_at": "2026-12-21T21:13:15Z",
+        "content_excerpt": "we need to do atleast 50",
+        "topics": [
+          "atleast",
+          "need"
+        ]
+      }
+    },
+    {
+      "id": "topic:sampling",
+      "type": "topic_entity",
+      "name": "sampling",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'sampling' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "sampling"
+      }
+    },
+    {
+      "id": "topic:hours",
+      "type": "topic_entity",
+      "name": "hours",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'hours' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "hours"
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S342",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S342 (assistant)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[ASSISTANT S342] Love that spirit \u2014 let\u2019s knock out `#31\u2013#40` (**`Round 261: Q2731\u2013Q2740`**) and then `#41\u2013#50` cleanly! Open-book welcome (use your new PERT 5-Row table on `Q2731`!), zero rush! \ud83d\udc3b\ud83c\udf6f\ud83d\udc99 --- **Q2731.** A project's Critical Pa",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 342,
+        "role": "assistant",
+        "created_at": "2026-12-21T21:13:15Z",
+        "content_excerpt": "Love that spirit \u2014 let\u2019s knock out `#31\u2013#40` (**`Round 261: Q2731\u2013Q2740`**) and then `#41\u2013#50` cleanly! Open-book welcome (use your new PERT 5-Row table on `Q2731`!), zero rush! \ud83d\udc3b\ud83c\udf6f\ud83d\udc99\n\n---\n\n**Q2731.** A project's Critical Path has two tasks with **standard deviations** of `SD = 3` days and `SD = 4` days (while a non-critical parallel slack task has `SD = 5` days). What is the **PERT standard deviation** of the total project completion time?\nA) `5` days  \nB) `7` days  \nC) `12` days  \nD) `25` days  \n\n**Q2732.** In which DMAIC phase does a Six Sigma team run a Gage R&R study to **validate the measurement system** before trusting baseline process data?\nA) Define  \nB) Measure  \nC) Analyze  \nD) Improve  \n\n**Q2733.** Which quality guru is best known for **\"Zero Defects,\" \"Quality is Free,\"** and de",
+        "topics": [
+          "days",
+          "sampling",
+          "average",
+          "hours"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:fe2905a6:S343",
+      "type": "chat_turn",
+      "name": "Chat fe2905a6 Turn S343 (user)",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "[USER S343] a,b,c,d,a,b,c,c,d,b",
+      "metadata": {
+        "conversation_id": "fe2905a6-5fe0-44a5-9256-79f8c4863b65",
+        "step_index": 343,
+        "role": "user",
+        "created_at": "2026-12-21T21:17:24Z",
+        "content_excerpt": "a,b,c,d,a,b,c,c,d,b",
+        "topics": []
+      }
+    },
+    {
+      "id": "topic:already",
+      "type": "topic_entity",
+      "name": "already",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'already' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "already"
       }
     },
     {
@@ -34129,6 +34188,16 @@
       "description": "Shared domain topic 'all-time' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "all-time"
+      }
+    },
+    {
+      "id": "topic:asq-bb-exam",
+      "type": "topic_entity",
+      "name": "asq-bb-exam",
+      "file_path": "chats/transcript_0c1bbc7a.jsonl",
+      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "asq-bb-exam"
       }
     },
     {
@@ -34554,16 +34623,6 @@
       }
     },
     {
-      "id": "topic:today",
-      "type": "topic_entity",
-      "name": "today",
-      "file_path": "chats/transcript_0c1bbc7a.jsonl",
-      "description": "Shared domain topic 'today' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "today"
-      }
-    },
-    {
       "id": "topic:tokens",
       "type": "topic_entity",
       "name": "tokens",
@@ -34708,16 +34767,6 @@
       }
     },
     {
-      "id": "topic:need",
-      "type": "topic_entity",
-      "name": "need",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'need' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "need"
-      }
-    },
-    {
       "id": "topic:problems",
       "type": "topic_entity",
       "name": "problems",
@@ -34842,6 +34891,16 @@
           "feeling",
           "happy"
         ]
+      }
+    },
+    {
+      "id": "topic:better",
+      "type": "topic_entity",
+      "name": "better",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'better' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "better"
       }
     },
     {
@@ -35326,16 +35385,6 @@
       }
     },
     {
-      "id": "topic:atleast",
-      "type": "topic_entity",
-      "name": "atleast",
-      "file_path": "chats/transcript_7296b916.jsonl",
-      "description": "Shared domain topic 'atleast' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "atleast"
-      }
-    },
-    {
       "id": "topic:attitude",
       "type": "topic_entity",
       "name": "attitude",
@@ -35505,6 +35554,16 @@
       "description": "Shared domain topic 'watson' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "watson"
+      }
+    },
+    {
+      "id": "topic:combos",
+      "type": "topic_entity",
+      "name": "combos",
+      "file_path": "chats/transcript_7296b916.jsonl",
+      "description": "Shared domain topic 'combos' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "combos"
       }
     },
     {
@@ -105228,10 +105287,18 @@
     },
     {
       "source": "chat_turn:SHAREDSE:S3",
+      "target": "topic:clean",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S3",
       "target": "topic:monday",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 4
+        "count": 3
       }
     },
     {
@@ -105251,23 +105318,9 @@
       }
     },
     {
-      "source": "chat_turn:SHAREDSE:S3",
-      "target": "topic:driving",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
       "source": "chat_session:SHAREDSE",
       "target": "chat_turn:SHAREDSE:S3",
       "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:SHAREDSE:S3",
-      "target": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
@@ -105438,31 +105491,15 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "topic:days",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 30
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "topic:sigma",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 17
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "topic:failed",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 16
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
       "target": "topic:variance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 21
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "topic:days",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 15
@@ -105470,26 +105507,10 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "topic:task",
+      "target": "topic:sqrt",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 13
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "topic:chart",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 12
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "topic:while",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 11
+        "count": 15
       }
     },
     {
@@ -105497,74 +105518,118 @@
       "target": "topic:project",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "topic:standard",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "topic:first",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "topic:deviation",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
         "count": 10
       }
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "doc:PERFORMANCE_TRACKER.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
+      "target": "topic:question",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "doc:documents/QUESTION_BANK_LOG.md",
+      "target": "doc_file:documents/IV_C_PERT_All_5_Combos_When_To_Square_Add_Sqrt_Smart_Table.docx",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
-      "source": "chat_session:fe2905a6",
-      "target": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
+      "source": "chat_turn:fe2905a6:S332",
+      "target": "topic:variance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
     },
     {
-      "source": "chat_turn:fe2905a6:S301",
-      "target": "topic:failed",
+      "source": "chat_turn:fe2905a6:S332",
+      "target": "topic:first",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S332",
+      "target": "topic:sqrt",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S332",
+      "target": "topic:task",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 7
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S301",
-      "target": "topic:shapiro-wilk",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 7
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S301",
-      "target": "topic:even",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S301",
-      "target": "topic:green",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S301",
+      "target": "chat_turn:fe2905a6:S332",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S301",
-      "target": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
+      "source": "chat_turn:fe2905a6:S332",
+      "target": "doc_file:documents/IV_C_PERT_All_5_Combos_When_To_Square_Add_Sqrt_Smart_Table.docx",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S302",
-      "target": "topic:next",
+      "source": "chat_turn:fe2905a6:S333",
+      "target": "topic:sqrt",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S333",
+      "target": "topic:take",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S333",
+      "target": "topic:doesn",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S333",
+      "target": "topic:said",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 1
@@ -105572,58 +105637,58 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S302",
+      "target": "chat_turn:fe2905a6:S333",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S303",
-      "target": "topic:while",
+      "source": "chat_turn:fe2905a6:S334",
+      "target": "topic:project",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 6
+        "count": 7
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S303",
-      "target": "topic:chart",
+      "source": "chat_turn:fe2905a6:S334",
+      "target": "topic:variance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S334",
+      "target": "topic:asks",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 5
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S303",
-      "target": "topic:sigma",
+      "source": "chat_turn:fe2905a6:S334",
+      "target": "topic:deviation",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S303",
-      "target": "topic:autocorrelation",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
       }
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S303",
+      "target": "chat_turn:fe2905a6:S334",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S304",
-      "target": "topic:better",
+      "source": "chat_turn:fe2905a6:S335",
+      "target": "topic:getting",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 1
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S304",
+      "source": "chat_turn:fe2905a6:S335",
       "target": "topic:pooh",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -105632,63 +105697,75 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S304",
+      "target": "chat_turn:fe2905a6:S335",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S311",
-      "target": "topic:days",
+      "source": "chat_turn:fe2905a6:S336",
+      "target": "topic:last",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 7
+        "count": 2
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S311",
-      "target": "topic:task",
+      "source": "chat_turn:fe2905a6:S336",
+      "target": "topic:night",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 4
+        "count": 2
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S311",
-      "target": "topic:asq-bb-exam",
+      "source": "chat_turn:fe2905a6:S336",
+      "target": "topic:questions",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 3
+        "count": 2
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S311",
-      "target": "topic:critical",
+      "source": "chat_turn:fe2905a6:S336",
+      "target": "topic:spare",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 3
+        "count": 2
       }
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S311",
+      "target": "chat_turn:fe2905a6:S336",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S311",
-      "target": "doc:PERFORMANCE_TRACKER.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
+      "source": "chat_turn:fe2905a6:S337",
+      "target": "topic:having",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
     },
     {
-      "source": "chat_turn:fe2905a6:S311",
-      "target": "doc:documents/QUESTION_BANK_LOG.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
+      "source": "chat_turn:fe2905a6:S337",
+      "target": "topic:pooh",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
     },
     {
-      "source": "chat_turn:fe2905a6:S312",
-      "target": "topic:next",
+      "source": "chat_turn:fe2905a6:S337",
+      "target": "topic:spots",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S337",
+      "target": "topic:useless",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 1
@@ -105696,37 +105773,157 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S312",
+      "target": "chat_turn:fe2905a6:S337",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S313",
+      "source": "chat_turn:fe2905a6:S338",
+      "target": "topic:questions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S338",
+      "target": "topic:right",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S338",
+      "target": "topic:today",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S338",
+      "target": "topic:down",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S338",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S339",
+      "target": "topic:questions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S339",
+      "target": "topic:right",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S339",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S340",
+      "target": "topic:questions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S340",
       "target": "topic:days",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 12
+        "count": 2
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S313",
-      "target": "topic:sigma",
+      "source": "chat_turn:fe2905a6:S340",
+      "target": "topic:pack",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 9
+        "count": 2
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S313",
-      "target": "topic:chart",
+      "source": "chat_turn:fe2905a6:S340",
+      "target": "topic:question",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S340",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S341",
+      "target": "topic:atleast",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S341",
+      "target": "topic:need",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:fe2905a6",
+      "target": "chat_turn:fe2905a6:S341",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:fe2905a6:S342",
+      "target": "topic:days",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S342",
+      "target": "topic:sampling",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 5
       }
     },
     {
-      "source": "chat_turn:fe2905a6:S313",
-      "target": "topic:failed",
+      "source": "chat_turn:fe2905a6:S342",
+      "target": "topic:average",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:fe2905a6:S342",
+      "target": "topic:hours",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 4
@@ -105734,193 +105931,13 @@
     },
     {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S313",
+      "target": "chat_turn:fe2905a6:S342",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
-      "source": "chat_turn:fe2905a6:S314",
-      "target": "topic:failed",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S314",
-      "target": "topic:linearity",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
       "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S314",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S321",
-      "target": "topic:days",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 7
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S321",
-      "target": "topic:analyze",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S321",
-      "target": "topic:answer",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S321",
-      "target": "topic:asq-bb-exam",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S321",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S321",
-      "target": "doc:PERFORMANCE_TRACKER.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S321",
-      "target": "doc:documents/QUESTION_BANK_LOG.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S322",
-      "target": "topic:combos",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S322",
-      "target": "topic:confused",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S322",
-      "target": "topic:pert",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S322",
-      "target": "topic:sqrt",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S322",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S324",
-      "target": "topic:cause",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S324",
-      "target": "topic:root",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S324",
-      "target": "topic:solving",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S324",
-      "target": "topic:work",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S324",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:fe2905a6:S326",
-      "target": "topic:acceptable",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S326",
-      "target": "topic:error",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S326",
-      "target": "topic:goose",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:fe2905a6:S326",
-      "target": "topic:silliest",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:fe2905a6",
-      "target": "chat_turn:fe2905a6:S326",
+      "target": "chat_turn:fe2905a6:S343",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -109388,7 +109405,7 @@
     }
   ],
   "file_hashes": {
-    "PERFORMANCE_TRACKER.md": "ee4c32b6b3591e0d79ec6efdfce48e4eedd2b6e1eb83eaab27dee90cf3adb95c",
+    "PERFORMANCE_TRACKER.md": "da1171df7f33f1470f31f1bbefa66b223d7f530a1d00540cef4f810299493637",
     "QWEN.md": "f4ed3eea7e86569bba563e22f0e0ae683e148abcad311c4d5823bf6ff039c88f",
     "README.md": "506319462ce0f0d62f6cbed53d6d0cdfa3c40623a05eacd6b881d9c3ddd8facf",
     "STUDY_ROADMAP_MAR2027.md": "0565fb20c8f9008ab7629f78fed3bdf076952045a4567cca7ccebd4e1e986a27",
@@ -109630,7 +109647,7 @@
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
     "Resume_And_Jobs/daily_job_radar.py": "713765a3eef8366eccfb21084f6833dbb2678e57781cbf087c2426e96da0eba0",
     "Resume_And_Jobs/make_resume.py": "5c0afa7a41757f69e929e3e0ffe4d670f9971d1c33a0dd0c29b0c2178ff7c092",
-    "chats/SHARED_SESSION_STATE.md": "68ebe8ea564ce98a1b3f0063ed146383af5f54454d85bcf865433006a18f4ced",
+    "chats/SHARED_SESSION_STATE.md": "05f7a53f8df34bf184f816e0798be425890eea8884d9b2e83ed9be617d49eed1",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -109644,7 +109661,7 @@
     "documents/CAREER_APPLICATIONS_TRACKER.md": "8f90d443d5fb13cca5ce618b99f246dbb02eb78bccdd174da62002a94ea9d89d",
     "documents/IV_C_PERT_All_5_Combos_When_To_Square_Add_Sqrt_Smart_Table.docx": "8fe567652564a997a05c666e6fc3847ce0621a37824881dc5e9f9ffac1f593c5",
     "documents/PValue_And_Cp_Cpk_Quick_Tables.docx": "7e146d9b535a8fa34793e0d7ecfd892041e75cd8a15e79777c55fa1babae79d5",
-    "documents/QUESTION_BANK_LOG.md": "179fe8233f271b8af39943969d8177e1a958c4e0a63a828a6fd5755959daa55a",
+    "documents/QUESTION_BANK_LOG.md": "22fab1f339b9d5641d39003a50e2b4d96bc5e396dc8c399b872e9db80df73eae",
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
@@ -109662,6 +109679,6 @@
     "documents/V_E1_Permutation_vs_Combination_Quick_Table.docx": "d56b84110bfdad55af2190bea6e61d76f946d38052d26b4e4a8d2ef64468d71f",
     "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx": "67ae907204c155ea98f2036196b6edd75417b1e0d4a65f510487c5bc6f04bb72",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "4359df025f52d99b36babb39b764403cd226403d6e89e3f882c25cd5156a3ce6"
+    "repo.md": "6a9b36d4494b8ad496cc17178c288434bb1a6bdc15e599e7390e68599e3b4eb8"
   }
 }
