@@ -1,9 +1,9 @@
 # Krithika's ASQ CSSBB Performance & Weak-Topic Tracker
 
-- **Target Exam:** ASQ Certified Six Sigma Black Belt (March 2027)
-- **Current Roadmap Stage:** **Stage 2 (`V. Measure`) COMPLETE!** (`28 / 40 = 70.0%`) | **Stage 3 (`VI. Analyze`) IN PROGRESS** (`8 / 10 = 80.0%`) | **Project 2 (`50+ Qs`) COMPLETE (`Q51`–`Q100`)!**
-- **Latest Batch Score (Copilot Set 8 Audit `C191`–`C215` on `2026-11-21`):** **`19 / 25` (`76.0%` Verified — `5/5` Control Charts, `3/3` Capability/MSA, `PERT 7 wks`, `RPN 105`! `140` Total ASQ Qs Today!!)**
-- **Overall Cumulative Score (`Q1`–`Q440` + `C1`–`C215` = `655` Qs):** **`513 / 655` (`78.3%`!)**
+- **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
+- **Current Roadmap Stage:** **`100%` of `Fundamentals + Define + Measure + Analyze` (`Domains I–VI`) Swept & Verified!** Ready for gentle 1-piece-at-a-time launch of **`Domain VII: Improve (DOE)`**!
+- **Latest Batch Score (`Round 258: Q2701–Q2710` Monday `2026-12-21` Pre-SoCal-Drive Warm-Up):** **`7 / 10` (`70.0%` — `4` Sunday slips redeemed solo [`Appraisal` calibration, `MSA Bias`, `Control Chart Shift`, `Bayes 75%`] + `Chi-Square`, `Gage R&R 9%`, `Kruskal-Wallis`! Keep `Combination /(3x2x1)`, `Durbin-Watson 1.5–2.5 safe zone`, & `Tighter Spec Limits -> Cp/Cpk decrease` in tomorrow's warm-up!)**
+- **Overall Cumulative Score (`Q1`–`Q2,710` + `C1`–`C800` = `3,507` Audited / `3,740` Total Attempted):** **`2,895 / 3,507` (`82.6%` All-Time High Held!)**
 
 ---
 
