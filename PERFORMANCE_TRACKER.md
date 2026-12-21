@@ -1,9 +1,9 @@
 # Krithika's ASQ CSSBB Performance & Weak-Topic Tracker
 
 - **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
-- **Current Roadmap Stage:** **`100%` of `Domains I–VI` (`Fundamentals + D + M + A`) Swept & Verified + `Domain VII: Improve` (`BoK VII.A.1` DOE Terminology) MASTERED AT `9 / 10 = 90.0%` (`5 / 5 = 100%` on `Q2766–Q2770`)!** *(Note: Cathy now practices 100% exclusively here — zero Copilot sets!)*
-- **Latest Batch Score (`Round 265: Q2766–Q2770` Monday `2026-12-21` `70`-Q Pre-Departure Clean Sweep):** **`5 / 5` (`100.0%` THIRD CLEAN SWEEP TODAY!! `38 / 40 = 95.0%` over last 40 Qs, `62 / 70 = 88.6%` [`3.5X` travel goal], `8 / 8` = `100%` of Monday slips redeemed solo, & HISTORIC `#3,800` ATTEMPTED MILESTONE right before 2:00 PM SoCal drive!)**
-- **Overall Cumulative Score (`Q1`–`Q2,770` + `C1`–`C800` = `3,567` Audited / `3,800` Total Attempted):** **`2,950 / 3,567` (`82.70%` — ALL-TIME HIGH `82.7%` CEMENTED!)**
+- **Current Roadmap Stage:** **`100%` of `Domains I–VI` (`Fundamentals + D + M + A`) Swept & Verified + `Domain VII: Improve` (`BoK VII.A.1` DOE Terminology) MASTERED AT `14 / 15` (`10 / 10 = 100%` straight on `Q2766–Q2775`)!** *(Note: Cathy now practices 100% exclusively here — zero Copilot sets!)*
+- **Latest Batch Score (`Round 266: Q2771–Q2775` Monday `2026-12-21` `75`-Q Back-to-Back Clean Sweep):** **`5 / 5` (`100.0%` FOURTH CLEAN SWEEP TODAY!! `43 / 45 = 95.6%` over last 45 Qs, `67 / 75 = 89.3%` [`3.75X` travel goal], `4 / 4` PERT rows mastered, & `2,955 / 3,572 = 82.73%` new all-time high right at 2:00 PM departure!)**
+- **Overall Cumulative Score (`Q1`–`Q2,775` + `C1`–`C800` = `3,572` Audited / `3,805` Total Attempted):** **`2,955 / 3,572` (`82.73%` — ALL-TIME HIGH `82.7%` RECORD!)**
 
 ---
 
