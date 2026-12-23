@@ -134,6 +134,16 @@
   - **Lockheed Eightfold AI Candidate Profile & Resume-Match Portal:** `https://lockheedmartin.eightfold.ai/careers/profile?utm_source=indeed&domain=lockheedmartin.com&Codes=IND` *(use to upload resume and view auto-matched Lockheed Martin Space openings, including Christian Sieg's upcoming roles)*.
 
 ## Closed / Rejected Applications Log
+- **9 Year-End ATS Closures / Rejections (`2026-12-23` — Updated Totals: `370` Tracked = `265` Active [`71.6%`], `105` Closed/Rejected/Cancelled):**
+  - **CoreWeave (`ID 4713581006` Staff Technical Sourcing Manager, `#148`)** — **REJECTED (`2026-12-23`)** *(`4` other CoreWeave roles remain Active)*.
+  - **Vertice (`1` of `ID ea5c746f` / `ID cdda84e5` Principal Procurement Manager, `#334`/`#340` — generic email without role title)** — **REJECTED (`2026-12-23`)** *(`1` Vertice role remains Active)*.
+  - **Omada Health (`ID 8439482` Supply Chain Program Management, Program Manager II, `#227`)** — **REJECTED (`2026-12-23`)** *(`0` Active at Omada)*.
+  - **Leidos (`Req R-00199381` Supply Chain Risk Management Specialist, `#290`)** — **CLOSED WITHOUT HIRING (`2026-12-23`)** *(Stage-2 NASA IT `R-00197280` & `R-00198907` remain Verified Active = `2` Active at Leidos!)*.
+  - **Figure AI (`ID 4724920006` NPI Buyer/Planner, PCBAs, `#296`)** — **REJECTED (`2026-12-23`)** *(`0` Active at Figure AI)*.
+  - **Applied Materials (`Req R2629689` NPI Strategic Sourcing Manager III, `#124`)** — **REJECTED (`2026-12-23`)** *(`11` other Applied Materials roles remain Active)*.
+  - **Rubrik (`ID 8140226` Manager, Planning & Strategic Operations, `#253`)** — **REJECTED (`2026-12-23`)** *(`0` Active at Rubrik)*.
+  - **Samsara (`ID 8456509` Partner Operations & Experience Lead - AI, `#331`)** — **REJECTED (`2026-12-23`)** *(`2` other Samsara roles `8351204` & `8412704` remain Active)*.
+  - **Cohere (`ID 603cdc81` RevOps Deal Desk Analyst, `#286`)** — **REJECTED (`2026-12-23`)** *(`0` Active at Cohere)*.
 - **Applied Materials (`Req R2631307` Purchasing Manager — prior application)** — **REQ CLOSED (2026-11-21)** *(already on Permanent Skip List)*.
 - **Lockheed Martin (`Job ID 8363` Supply Chain Sr Staff Contracts Analyst, Grand Prairie TX)** — **CLOSED / REJECTED (2026-11-21)**.
 - **Northrop Grumman (NYSE: NOC)** — *Sr. Principal / Principal Supply Chain Planning Specialist (`Req R10257650`, applied Nov 1)* — **REJECTED / CLOSED (2026-11-20)** *(skip NGC going forward — federal compliance / internal-wired postings)*.
