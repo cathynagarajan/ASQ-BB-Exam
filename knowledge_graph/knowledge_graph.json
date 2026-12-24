@@ -1,48 +1,48 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-24T03:10:40.196660+00:00",
-    "total_files_indexed": 274,
-    "total_nodes": 2730,
-    "total_edges": 9375,
+    "generated_at": "2026-12-24T03:15:52.648978+00:00",
+    "total_files_indexed": 275,
+    "total_nodes": 2759,
+    "total_edges": 9460,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 103,
       "document": 55,
-      "document_file": 214,
-      "document_section": 1419,
+      "document_file": 215,
+      "document_section": 1434,
       "html_template": 1,
       "json_file": 1,
       "python_function": 9,
       "python_module": 2,
-      "topic_entity": 917
+      "topic_entity": 930
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [],
+    "added": [
+      "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx"
+    ],
     "modified": [
-      "PERFORMANCE_TRACKER.md",
-      "chats/SHARED_SESSION_STATE.md",
-      "documents/QUESTION_BANK_LOG.md"
+      "chats/SHARED_SESSION_STATE.md"
     ],
     "removed": [],
-    "files_parsed": 2,
-    "files_cached_reused": 271,
+    "files_parsed": 1,
+    "files_cached_reused": 273,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 23,
-      "nodes_deleted": 12,
-      "edges_upserted": 34,
-      "edges_deleted": 30,
-      "wiki_pages_upserted": 2,
+      "nodes_upserted": 42,
+      "nodes_deleted": 5,
+      "edges_upserted": 102,
+      "edges_deleted": 12,
+      "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 4,
+      "files_upserted": 3,
       "files_deleted": 0,
-      "total_nodes_in_db": 2730,
-      "total_edges_in_db": 9375,
-      "total_files_tracked": 275
+      "total_nodes_in_db": 2759,
+      "total_edges_in_db": 9460,
+      "total_files_tracked": 276
     }
   },
   "nodes": [
@@ -4037,7 +4037,7 @@
       "id": "topic:clean",
       "type": "topic_entity",
       "name": "clean",
-      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
+      "file_path": "chats/transcript_33b507c6.jsonl",
       "description": "Shared domain topic 'clean' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "clean"
@@ -25909,7 +25909,7 @@
       "id": "topic:measure",
       "type": "topic_entity",
       "name": "measure",
-      "file_path": "documents/ASQ_CSSBB_Master_Word_Bible_2027.docx",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
       "description": "Shared domain topic 'measure' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "measure"
@@ -26979,7 +26979,7 @@
       "id": "topic:words",
       "type": "topic_entity",
       "name": "words",
-      "file_path": "documents/VI_A2_Shapiro_DurbinWatson_Shapes_All_Combos_Trigger_Remedy_Cheat_Sheet.docx",
+      "file_path": "chats/transcript_33b507c6.jsonl",
       "description": "Shared domain topic 'words' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "words"
@@ -27381,7 +27381,7 @@
       "id": "topic:random",
       "type": "topic_entity",
       "name": "random",
-      "file_path": "documents/ASQ_Sampling_Methods_Quick_Table.docx",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
       "description": "Shared domain topic 'random' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "random"
@@ -29878,13 +29878,13 @@
       }
     },
     {
-      "id": "topic:interactions",
+      "id": "topic:factor",
       "type": "topic_entity",
-      "name": "interactions",
-      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'interactions' connecting multi-modal documents and workspace chats",
+      "name": "factor",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "Shared domain topic 'factor' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "interactions"
+        "keyword": "factor"
       }
     },
     {
@@ -29898,16 +29898,6 @@
       }
     },
     {
-      "id": "topic:effects",
-      "type": "topic_entity",
-      "name": "effects",
-      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'effects' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "effects"
-      }
-    },
-    {
       "id": "topic:factors",
       "type": "topic_entity",
       "name": "factors",
@@ -29915,6 +29905,460 @@
       "description": "Shared domain topic 'factors' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "factors"
+      }
+    },
+    {
+      "id": "topic:center",
+      "type": "topic_entity",
+      "name": "center",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "Shared domain topic 'center' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "center"
+      }
+    },
+    {
+      "id": "topic:effect",
+      "type": "topic_entity",
+      "name": "effect",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'effect' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "effect"
+      }
+    },
+    {
+      "id": "topic:exact",
+      "type": "topic_entity",
+      "name": "exact",
+      "file_path": "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'exact' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "exact"
+      }
+    },
+    {
+      "id": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "type": "document_file",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Document VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx (15 section(s)): Tab 7 \u2014 Improve (BoK VII.A.1\u2013VII.A.6): Complete DOE Master Smart Sheet \u2014 Trigger Words, Curvature, Center Points, All Terms & Traps Golden DOE Funnel: (1) Screen Many Factors Fast ",
+      "metadata": {
+        "format": "docx",
+        "section_count": 15,
+        "size_bytes": 10081,
+        "topics": [
+          "factor",
+          "high",
+          "main",
+          "words",
+          "factors",
+          "center",
+          "effect",
+          "exact"
+        ]
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:1",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 1]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 1 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Tab 7 \u2014 Improve (BoK VII.A.1\u2013VII.A.6): Complete DOE Master Smart Sheet \u2014 Trigger Words, Curvature, Center Points, All Terms & Traps Golden DOE Funnel: (1) Screen Many Factors Fast [Plackett-Burman / Res III] -> (2) Narro",
+      "metadata": {
+        "section_index": 1,
+        "section_type": "section",
+        "text_excerpt": "Tab 7 \u2014 Improve (BoK VII.A.1\u2013VII.A.6): Complete DOE Master Smart Sheet \u2014 Trigger Words, Curvature, Center Points, All Terms & Traps\nGolden DOE Funnel: (1) Screen Many Factors Fast [Plackett-Burman / Res III] -> (2) Narrow & Separate Interactions [Res IV / Res V / Full 2^k + Center Points to check Curvature] -> (3) Walk Up Slope [Steepest Ascent] -> (4) Map Curved Peak for Exact Optimal Settings [RSM / CCD / Box-Behnken]! Always Block what you KNOW & Randomize what you DON'T KNOW.\nSection 1 \u2014 Core DOE Building Blocks, Curvature & Center Points (BoK VII.A.1 & VII.A.3)\nExact Exam Trigger Words / Key Words (Spot First!)\nDOE Term\nWhat It Does (Plain English)\nEveryday Example\nExam Trap Words (Don't Confuse With!)",
+        "char_count": 716
+      }
+    },
+    {
+      "id": "topic:curvature",
+      "type": "topic_entity",
+      "name": "curvature",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "Shared domain topic 'curvature' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "curvature"
+      }
+    },
+    {
+      "id": "topic:points",
+      "type": "topic_entity",
+      "name": "points",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'points' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "points"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:2",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 2]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 2 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: \"input variable varied / controlled\", \"independent X\", \"process dial / knob\" Factor An input variable (X) deliberately changed by the team to see if it changes the output. Oven Temperature or Baking Time. Not \"Level\" (th",
+      "metadata": {
+        "section_index": 2,
+        "section_type": "section",
+        "text_excerpt": "\"input variable varied / controlled\", \"independent X\", \"process dial / knob\"\nFactor\nAn input variable (X) deliberately changed by the team to see if it changes the output.\nOven Temperature or Baking Time.\nNot \"Level\" (the number on the dial) and not \"Response\" (the measured result).\n\"specific setting tested\", \"Low (-1) vs. High (+1)\", \"300 F vs. 350 F\"\nLevel (Factor Level)\nThe exact value or category a factor dial is set to before running the trial.",
+        "char_count": 453
+      }
+    },
+    {
+      "id": "topic:dial",
+      "type": "topic_entity",
+      "name": "dial",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'dial' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "dial"
+      }
+    },
+    {
+      "id": "topic:input",
+      "type": "topic_entity",
+      "name": "input",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'input' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "input"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:3",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 3]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 3 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Setting Oven Temp to 325 F (Low) or 375 F (High). Trap: \"2 factors at 3 levels\" vs. \"3 factors at 2 levels\" \u2014 count dials first, settings second! \"to measure ___\", \"dependent output Y\", \"yield / strength / volume\" Respon",
+      "metadata": {
+        "section_index": 3,
+        "section_type": "section",
+        "text_excerpt": "Setting Oven Temp to 325 F (Low) or 375 F (High).\nTrap: \"2 factors at 3 levels\" vs. \"3 factors at 2 levels\" \u2014 count dials first, settings second!\n\"to measure ___\", \"dependent output Y\", \"yield / strength / volume\"\nResponse Variable\nThe final outcome (Y) measured on a ruler, scale, or gauge after each run finishes.\nMeasuring loaf volume (cubic cm) or percent yield (%) after baking.\nLook right after the words \"to measure\" or \"to maximize/minimize\" \u2014 that is always Response!\n\"specific combination of factor levels\", \"one row in the DOE matrix\"",
+        "char_count": 545
+      }
+    },
+    {
+      "id": "topic:levels",
+      "type": "topic_entity",
+      "name": "levels",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'levels' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "levels"
+      }
+    },
+    {
+      "id": "topic:response",
+      "type": "topic_entity",
+      "name": "response",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "Shared domain topic 'response' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "response"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:4",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 4]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 4 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Treatment (Experimental Run) One complete recipe / combination of settings tested together in an experiment. Run #1 = 325 F Temp + 20 min Time. Not \"Level\" (a single factor setting); a Treatment combines all factors for ",
+      "metadata": {
+        "section_index": 4,
+        "section_type": "section",
+        "text_excerpt": "Treatment (Experimental Run)\nOne complete recipe / combination of settings tested together in an experiment.\nRun #1 = 325 F Temp + 20 min Time.\nNot \"Level\" (a single factor setting); a Treatment combines all factors for that run.\n\"full reset from scratch\", \"independent setup in random order\", \"true experimental error\"\nReplication\nCompletely resetting the machine and reloading material independently to capture true setup-to-setup experimental error.\nShutting oven down, remixing fresh batter, and re-heating to 325 F in random order.",
+        "char_count": 536
+      }
+    },
+    {
+      "id": "topic:experimental",
+      "type": "topic_entity",
+      "name": "experimental",
+      "file_path": "chats/transcript_fe2905a6.jsonl",
+      "description": "Shared domain topic 'experimental' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "experimental"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:5",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 5]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 5 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: RepliCATion = full copy-CAT reset from scratch! Never call 1-batch multiple readings Replication. \"same single batch / cycle\", \"without resetting machine\", \"4 cavities in 1 shot\" Repetition Taking multiple readings insid",
+      "metadata": {
+        "section_index": 5,
+        "section_type": "section",
+        "text_excerpt": "RepliCATion = full copy-CAT reset from scratch! Never call 1-batch multiple readings Replication.\n\"same single batch / cycle\", \"without resetting machine\", \"4 cavities in 1 shot\"\nRepetition\nTaking multiple readings inside one single run without resetting equipment; misses setup-to-setup variation.\nWeighing 4 muffins baked side-by-side on the same tray from 1 bowl of batter.\nRePETition = patting the same 1 pet/batch multiple times; underestimates true experimental error!\n\"midpoint (0, 0) halfway between Low and High\", \"check curvature without replicating all corners\"\nCenter Points",
+        "char_count": 586
+      }
+    },
+    {
+      "id": "topic:multiple",
+      "type": "topic_entity",
+      "name": "multiple",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'multiple' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "multiple"
+      }
+    },
+    {
+      "id": "topic:readings",
+      "type": "topic_entity",
+      "name": "readings",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'readings' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "readings"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:6",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 6]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 6 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: 3 to 5 runs placed dead-center (0, 0) between Low (-1) and High (+1) to check for a bend (curvature) AND estimate pure error cheaply. Adding 4 runs at 350 F & 25 min when corners are 300/400 F & 20/30 min. Trap: Center p",
+      "metadata": {
+        "section_index": 6,
+        "section_type": "section",
+        "text_excerpt": "3 to 5 runs placed dead-center (0, 0) between Low (-1) and High (+1) to check for a bend (curvature) AND estimate pure error cheaply.\nAdding 4 runs at 350 F & 25 min when corners are 300/400 F & 20/30 min.\nTrap: Center points detect if a curve exists, NOT which specific factor is curved (need CCD/RSM next to fit the curve!).\n\"non-linear bend / peak / valley\", \"center-point average differs from corner average\", \"quadratic\"\nCurvature\nWhen the relationship between X and Y bends like a hill or valley instead of following a flat straight line from Low to High.\nCorners at 300 F & 400 F average 70% yield, while 350 F Center Point jumps to 92% yield!\nTrap: A 2-level (-1/+1) factorial WITHOUT center points can NEVER detect curvature (2 points always make a straight line!).",
+        "char_count": 774
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:7",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 7]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 7 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: \"unexplained random variation\", \"difference between actual Y and predicted Y\" Experimental Error (Residual) Natural background noise left over after accounting for all factors, interactions, and blocks; estimated via tru",
+      "metadata": {
+        "section_index": 7,
+        "section_type": "section",
+        "text_excerpt": "\"unexplained random variation\", \"difference between actual Y and predicted Y\"\nExperimental Error (Residual)\nNatural background noise left over after accounting for all factors, interactions, and blocks; estimated via true replication or repeated center points.\nTwo truly replicated runs at 350 F give 91% and 93% yield (2% random spread).\nCannot be estimated properly from Repetition alone \u2014 requires true Replication or replicated Center Points.\nSection 2 \u2014 Nuisance Factors, Blocking, Randomization & Design Principles (BoK VII.A.1 & VII.A.2)\nExact Exam Trigger Words / Key Words (Spot First!)\nDOE Term",
+        "char_count": 604
+      }
+    },
+    {
+      "id": "topic:estimated",
+      "type": "topic_entity",
+      "name": "estimated",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'estimated' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "estimated"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:8",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 8]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 8 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: What It Does (Plain English) Everyday Example Exam Trap Words (Don't Confuse With!) \"unwanted background variable\", \"not of primary interest, yet affects Y\" Nuisance / Noise Factor An extra background source of variation",
+      "metadata": {
+        "section_index": 8,
+        "section_type": "section",
+        "text_excerpt": "What It Does (Plain English)\nEveryday Example\nExam Trap Words (Don't Confuse With!)\n\"unwanted background variable\", \"not of primary interest, yet affects Y\"\nNuisance / Noise Factor\nAn extra background source of variation you are NOT trying to optimize, yet it can still shift your measured response.\nFlour bag differences, Day vs. Night shift, or room humidity.\nUnwanted = Nuisance! Do not confuse with Response (measured Y) or Primary Factor (X you want to optimize).",
+        "char_count": 468
+      }
+    },
+    {
+      "id": "topic:background",
+      "type": "topic_entity",
+      "name": "background",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "Shared domain topic 'background' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "background"
+      }
+    },
+    {
+      "id": "topic:confuse",
+      "type": "topic_entity",
+      "name": "confuse",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'confuse' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "confuse"
+      }
+    },
+    {
+      "id": "topic:measured",
+      "type": "topic_entity",
+      "name": "measured",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'measured' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "measured"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:9",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 9]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 9 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: \"KNOWN controllable nuisance\", \"batches / lots / shifts / suppliers / cars\", \"Block what you can\" Blocking Grouping runs into homogeneous blocks (testing every recipe equally inside each batch/shift) so known batch-to-ba",
+      "metadata": {
+        "section_index": 9,
+        "section_type": "section",
+        "text_excerpt": "\"KNOWN controllable nuisance\", \"batches / lots / shifts / suppliers / cars\", \"Block what you can\"\nBlocking\nGrouping runs into homogeneous blocks (testing every recipe equally inside each batch/shift) so known batch-to-batch noise is subtracted out of error.\nTesting both recipes inside Flour Lot 1 and both inside Flour Lot 2.\nBlock = KNOWN ahead of time! Never block an unknown variable, and never put all Low in Block 1 & all High in Block 2!\n\"UNKNOWN lurking variables\", \"shuffled chance run order\", \"time-order drift / warm-up / fatigue\"\nRandomization\nRunning trials in a shuffled, random sequence so unknown lurking surprises or gradual time drift spread out fairly instead of biasing one factor.",
+        "char_count": 701
+      }
+    },
+    {
+      "id": "topic:block",
+      "type": "topic_entity",
+      "name": "block",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'block' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "block"
+      }
+    },
+    {
+      "id": "topic:inside",
+      "type": "topic_entity",
+      "name": "inside",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'inside' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "inside"
+      }
+    },
+    {
+      "id": "topic:known",
+      "type": "topic_entity",
+      "name": "known",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'known' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "known"
+      }
+    },
+    {
+      "id": "topic:drift",
+      "type": "topic_entity",
+      "name": "drift",
+      "file_path": "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'drift' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "drift"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:10",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 10]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 10 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Drawing run numbers 1 to 16 out of a hat instead of running all Low settings in the morning. Randomize = UNKNOWN / time drift! \"Block what you can (known), randomize what you cannot (unknown).\" \"KNOWN measurable continuo",
+      "metadata": {
+        "section_index": 10,
+        "section_type": "section",
+        "text_excerpt": "Drawing run numbers 1 to 16 out of a hat instead of running all Low settings in the morning.\nRandomize = UNKNOWN / time drift! \"Block what you can (known), randomize what you cannot (unknown).\"\n\"KNOWN measurable continuous nuisance that CANNOT be controlled\", \"ambient humidity / incoming weight\"\nCovariate (ANCOVA)\nRecording an uncontrollable continuous background number during each run (like exact room humidity %) and adjusting for it mathematically.\nCannot control outdoor humidity, so record exact % humidity on every run and adjust via ANCOVA.\nControllable batch/shift -> Blocking. Uncontrollable but measurable continuous number -> Covariate (ANCOVA). Unknown -> Randomization.\n\"average Y at High (+1) minus average Y at Low (-1)\", \"effect of single factor alone\"",
+        "char_count": 771
+      }
+    },
+    {
+      "id": "topic:humidity",
+      "type": "topic_entity",
+      "name": "humidity",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'humidity' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "humidity"
+      }
+    },
+    {
+      "id": "topic:ancova",
+      "type": "topic_entity",
+      "name": "ancova",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'ancova' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "ancova"
+      }
+    },
+    {
+      "id": "topic:cannot",
+      "type": "topic_entity",
+      "name": "cannot",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'cannot' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cannot"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:11",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 11]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 11 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Main Effect How much one single factor changes the average response when moved from its Low (-1) setting to its High (+1) setting. Average yield at 375 F is 88% vs. 78% at 325 F -> Main Effect of Temp = +10%. Trap: Regre",
+      "metadata": {
+        "section_index": 11,
+        "section_type": "section",
+        "text_excerpt": "Main Effect\nHow much one single factor changes the average response when moved from its Low (-1) setting to its High (+1) setting.\nAverage yield at 375 F is 88% vs. 78% at 325 F -> Main Effect of Temp = +10%.\nTrap: Regression slope coefficient is HALF the Main Effect (+10 / 2 = +5 per coded unit) because -1 to +1 is 2 units wide!\n\"effect of Factor A depends on level of Factor B\", \"NON-PARALLEL or CROSSING lines\"\nInteraction Effect (AB)\nTwo factors work together as a team (synergy or cancellation) so you cannot judge Factor A alone without looking at Factor B.\nHigh Temp boosts yield with Catalyst B, yet burns the batch with Catalyst A (lines cross!).",
+        "char_count": 657
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:12",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 12]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 12 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Parallel lines = ZERO interaction! Trap: When Interaction AB is significant, interpret AB together \u2014 NEVER interpret Main Effect A alone! \"equal number of runs at each level\", \"same count of -1 and +1 in every column\" Ba",
+      "metadata": {
+        "section_index": 12,
+        "section_type": "section",
+        "text_excerpt": "Parallel lines = ZERO interaction! Trap: When Interaction AB is significant, interpret AB together \u2014 NEVER interpret Main Effect A alone!\n\"equal number of runs at each level\", \"same count of -1 and +1 in every column\"\nBalance\nEvery factor level (-1 and +1) appears the exact same number of times in the experiment.\nIn an 8-run design, every factor has four Low (-1) runs and four High (+1) runs.\nDo not confuse Balance (equal counts per level) with Orthogonality (columns independent of each other).\n\"independent factor estimates\", \"columns sum of cross-products = 0\", \"uncorrelated X columns\"\nOrthogonality",
+        "char_count": 607
+      }
+    },
+    {
+      "id": "topic:columns",
+      "type": "topic_entity",
+      "name": "columns",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'columns' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "columns"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:13",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 13]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 13 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Design columns are balanced at 90 degrees to each other so changing Factor A gives a 100% clean, independent estimate untangled from Factor B. For every Low/High of Factor A, Factor B runs equally often at Low and High. ",
+      "metadata": {
+        "section_index": 13,
+        "section_type": "section",
+        "text_excerpt": "Design columns are balanced at 90 degrees to each other so changing Factor A gives a 100% clean, independent estimate untangled from Factor B.\nFor every Low/High of Factor A, Factor B runs equally often at Low and High.\nOpposite of Multicollinearity! Orthogonality lets you drop an insignificant factor without changing the other factors' effect numbers.\nSection 3 \u2014 Aliasing, Resolution III / IV / V & Fold-Over (BoK VII.A.2 & VII.A.6)\nExact Exam Trigger Words / Key Words (Spot First!)\nDOE Term\nWhat It Does (Plain English)\nEveryday Example",
+        "char_count": 542
+      }
+    },
+    {
+      "id": "topic:changing",
+      "type": "topic_entity",
+      "name": "changing",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'changing' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "changing"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:14",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 14]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 14 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Exam Trap Words (Don't Confuse With!) \"two effects tangled together\", \"cannot separate A from BC\", \"price paid for fractional factorial\" Confounding (Aliasing) In a fractional factorial, cutting runs in half causes two o",
+      "metadata": {
+        "section_index": 14,
+        "section_type": "section",
+        "text_excerpt": "Exam Trap Words (Don't Confuse With!)\n\"two effects tangled together\", \"cannot separate A from BC\", \"price paid for fractional factorial\"\nConfounding (Aliasing)\nIn a fractional factorial, cutting runs in half causes two or more effects to share the exact same +/- column so you cannot tell which one caused the change.\nColumn D is set equal to ABC, making A tangled (aliased) with BC (A + BC).\nFull factorials have ZERO aliasing between factors; aliasing happens when you run a fraction (2^(k-p)) or improper blocks.\n\"3 letters (I = ABC)\", \"screen many factors fast\", \"main effects aliased with 2-way interactions\"\nResolution III",
+        "char_count": 628
       }
     },
     {
@@ -29928,13 +30372,56 @@
       }
     },
     {
-      "id": "topic:factor",
+      "id": "topic:effects",
       "type": "topic_entity",
-      "name": "factor",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'factor' connecting multi-modal documents and workspace chats",
+      "name": "effects",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'effects' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "factor"
+        "keyword": "effects"
+      }
+    },
+    {
+      "id": "topic:aliased",
+      "type": "topic_entity",
+      "name": "aliased",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'aliased' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "aliased"
+      }
+    },
+    {
+      "id": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:15",
+      "type": "document_section",
+      "name": "VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx [Section 15]",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Section 15 of VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx: Split 3 = 1 + 2: Main effects (1) are clean of other main effects, BUT tangled with 2-factor interactions (2). Used for early screening only. I = ABC -> Main effect A is tangled with 2-way interaction BC. Never use Resol",
+      "metadata": {
+        "section_index": 15,
+        "section_type": "section",
+        "text_excerpt": "Split 3 = 1 + 2: Main effects (1) are clean of other main effects, BUT tangled with 2-factor interactions (2). Used for early screening only.\nI = ABC -> Main effect A is tangled with 2-way interaction BC.\nNever use Resolution III to model 2-way interactions! Watch for \"3 letters in I = ABC -> Resolution III\".\n\"4 letters (I = ABCD)\", \"main effects CLEAR of 2-way\", \"2-way aliased with OTHER 2-way (AB = CD)\"\nResolution IV\nSplit 4 = 1 + 3 and 2 + 2: Main effects (1) are 100% CLEAN of 2-way interactions! However, 2-way interactions are tangled with each other (AB = CD).\nI = ABCD -> A is clean of 2-ways, while AB is tangled with CD.\nSafe for Main Effects even if 2-way interactions exist, yet cannot tell AB apart from CD without a fold-over.",
+        "char_count": 744
+      }
+    },
+    {
+      "id": "topic:interactions",
+      "type": "topic_entity",
+      "name": "interactions",
+      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'interactions' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "interactions"
+      }
+    },
+    {
+      "id": "topic:tangled",
+      "type": "topic_entity",
+      "name": "tangled",
+      "file_path": "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "description": "Shared domain topic 'tangled' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "tangled"
       }
     },
     {
@@ -29980,16 +30467,6 @@
       "description": "Shared domain topic 'trick' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "trick"
-      }
-    },
-    {
-      "id": "topic:aliased",
-      "type": "topic_entity",
-      "name": "aliased",
-      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'aliased' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "aliased"
       }
     },
     {
@@ -30042,16 +30519,6 @@
       }
     },
     {
-      "id": "topic:levels",
-      "type": "topic_entity",
-      "name": "levels",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'levels' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "levels"
-      }
-    },
-    {
       "id": "topic:many",
       "type": "topic_entity",
       "name": "many",
@@ -30059,16 +30526,6 @@
       "description": "Shared domain topic 'many' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "many"
-      }
-    },
-    {
-      "id": "topic:cannot",
-      "type": "topic_entity",
-      "name": "cannot",
-      "file_path": "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'cannot' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "cannot"
       }
     },
     {
@@ -30205,16 +30662,6 @@
       "description": "Shared domain topic 'independence' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "independence"
-      }
-    },
-    {
-      "id": "topic:exact",
-      "type": "topic_entity",
-      "name": "exact",
-      "file_path": "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'exact' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "exact"
       }
     },
     {
@@ -30983,16 +31430,6 @@
       }
     },
     {
-      "id": "topic:drift",
-      "type": "topic_entity",
-      "name": "drift",
-      "file_path": "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'drift' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "drift"
-      }
-    },
-    {
       "id": "topic:errors",
       "type": "topic_entity",
       "name": "errors",
@@ -31085,16 +31522,6 @@
       "description": "Shared domain topic 'correlated' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "correlated"
-      }
-    },
-    {
-      "id": "topic:center",
-      "type": "topic_entity",
-      "name": "center",
-      "file_path": "documents/VI_A2_Regression_Diagnostics_DurbinWatson_Residuals_VIF_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'center' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "center"
       }
     },
     {
@@ -32364,16 +32791,6 @@
       }
     },
     {
-      "id": "topic:curvature",
-      "type": "topic_entity",
-      "name": "curvature",
-      "file_path": "documents/VI_PValue_And_Regression_Combos_Master_Cheat_Sheet.docx",
-      "description": "Shared domain topic 'curvature' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "curvature"
-      }
-    },
-    {
       "id": "topic:fits",
       "type": "topic_entity",
       "name": "fits",
@@ -33639,16 +34056,6 @@
       }
     },
     {
-      "id": "topic:blocking",
-      "type": "topic_entity",
-      "name": "blocking",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'blocking' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "blocking"
-      }
-    },
-    {
       "id": "topic:variable",
       "type": "topic_entity",
       "name": "variable",
@@ -33659,23 +34066,13 @@
       }
     },
     {
-      "id": "topic:response",
+      "id": "topic:blocking",
       "type": "topic_entity",
-      "name": "response",
+      "name": "blocking",
       "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'response' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'blocking' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "response"
-      }
-    },
-    {
-      "id": "topic:block",
-      "type": "topic_entity",
-      "name": "block",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'block' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "block"
+        "keyword": "blocking"
       }
     },
     {
@@ -33683,110 +34080,22 @@
       "type": "chat_session",
       "name": "Chat Session 33b507c6",
       "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Chat Session 33b507c6 (19 turns): BB drill <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user do",
+      "description": "Chat Session 33b507c6 (21 turns): BB drill <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user do",
       "metadata": {
         "conversation_id": "33b507c6-9c9e-403c-945b-724d81056b95",
         "short_id": "33b507c6",
-        "turn_count": 19,
+        "turn_count": 21,
         "first_question": "BB drill <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user do",
         "source": "antigravity_transcript",
         "topics": [
           "factor",
           "nuisance",
           "shift",
-          "blocking",
-          "variable",
           "response",
-          "like",
-          "block"
-        ]
-      }
-    },
-    {
-      "id": "topic:asq-bb-exam",
-      "type": "topic_entity",
-      "name": "asq-bb-exam",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "asq-bb-exam"
-      }
-    },
-    {
-      "id": "topic:home",
-      "type": "topic_entity",
-      "name": "home",
-      "file_path": "chats/transcript_8f41423a.jsonl",
-      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "home"
-      }
-    },
-    {
-      "id": "topic:q2785",
-      "type": "topic_entity",
-      "name": "q2785",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'q2785' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "q2785"
-      }
-    },
-    {
-      "id": "chat_turn:33b507c6:S34",
-      "type": "chat_turn",
-      "name": "Chat 33b507c6 Turn S34 (assistant)",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "[ASSISTANT S34] **`10 / 10 = 100.0%` FLAWLESS CLEAN SWEEP RIGHT OUT OF THE GATE!!** \ud83d\udc3b\ud83c\udf6f\ud83e\udd47\ud83c\udfc6\ud83c\udf89 That makes **`20 / 20` straight correct** (`Q2766\u2013Q2785`) and **`53 / 55 = 96.4%`** over your last 55 questions! ### Quick Recap (`Q2776\u2013Q2785` \u2014 ",
-      "metadata": {
-        "conversation_id": "33b507c6-9c9e-403c-945b-724d81056b95",
-        "step_index": 34,
-        "role": "assistant",
-        "created_at": "2026-12-24T02:53:52Z",
-        "content_excerpt": "**`10 / 10 = 100.0%` FLAWLESS CLEAN SWEEP RIGHT OUT OF THE GATE!!** \ud83d\udc3b\ud83c\udf6f\ud83e\udd47\ud83c\udfc6\ud83c\udf89\n\nThat makes **`20 / 20` straight correct** (`Q2766\u2013Q2785`) and **`53 / 55 = 96.4%`** over your last 55 questions!\n\n### Quick Recap (`Q2776\u2013Q2785` \u2014 `10 / 10` \u2705)\n* **Q2776 (`C` \u2705):** **`50.0%`** Bayes (`600 x 2% = 12` bad from Plant A; `400 x 3% = 12` bad from Plant B -> `12 / 24 = 50.0%`)\n* **Q2777 (`B` \u2705):** **`4%`** Gage R&R `%Contribution = (20 x 20) / 100`\n* **Q2778 (`A` \u2705):** **Both `Cp` and `Cpk` decrease** (tighter painted white parking lines while car `sigma` stays the same)\n* **Q2779 (`B` \u2705):** **`20`** equal 3-person committees (`(6 x 5 x 4) / (3 x 2 x 1) = 120 / 6`)\n* **Q2780 (`B` \u2705):** **`np-chart`** (constant `n = 100` whole defective boards tossed in the reject bin)\n* **Q2781 (`A` \u2705):** **`6` days** PER",
-        "topics": [
-          "asq-bb-exam",
-          "home",
-          "krithika",
-          "q2785"
-        ]
-      }
-    },
-    {
-      "id": "topic:feel",
-      "type": "topic_entity",
-      "name": "feel",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'feel' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "feel"
-      }
-    },
-    {
-      "id": "topic:whatever",
-      "type": "topic_entity",
-      "name": "whatever",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'whatever' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "whatever"
-      }
-    },
-    {
-      "id": "chat_turn:33b507c6:S35",
-      "type": "chat_turn",
-      "name": "Chat 33b507c6 Turn S35 (user)",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "[USER S35] whatever you feel,",
-      "metadata": {
-        "conversation_id": "33b507c6-9c9e-403c-945b-724d81056b95",
-        "step_index": 35,
-        "role": "user",
-        "created_at": "2026-12-24T02:54:29Z",
-        "content_excerpt": "whatever you feel,",
-        "topics": [
-          "feel",
-          "whatever"
+          "variable",
+          "blocking",
+          "level",
+          "like"
         ]
       }
     },
@@ -33951,16 +34260,6 @@
       }
     },
     {
-      "id": "topic:background",
-      "type": "topic_entity",
-      "name": "background",
-      "file_path": "chats/transcript_33b507c6.jsonl",
-      "description": "Shared domain topic 'background' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "background"
-      }
-    },
-    {
       "id": "chat_turn:33b507c6:S52",
       "type": "chat_turn",
       "name": "Chat 33b507c6 Turn S52 (assistant)",
@@ -34040,6 +34339,56 @@
         "created_at": "2026-12-24T03:09:45Z",
         "content_excerpt": "c,b,a,b.c",
         "topics": []
+      }
+    },
+    {
+      "id": "topic:oven",
+      "type": "topic_entity",
+      "name": "oven",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "Shared domain topic 'oven' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "oven"
+      }
+    },
+    {
+      "id": "chat_turn:33b507c6:S62",
+      "type": "chat_turn",
+      "name": "Chat 33b507c6 Turn S62 (assistant)",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "[ASSISTANT S62] **`4 / 5 = 80.0%` \u2014 DAILY `20`-QUESTION GOAL HIT AT `18 / 20 = 90.0%` (`61 / 65 = 93.8%` over your last 65 questions!)** \ud83d\udc3b\ud83c\udf6f\ud83d\udc99 You redeemed **`Nuisance factor`** right away on `Q2791`, and you are **`8 / 8 = 100%` spotless",
+      "metadata": {
+        "conversation_id": "33b507c6-9c9e-403c-945b-724d81056b95",
+        "step_index": 62,
+        "role": "assistant",
+        "created_at": "2026-12-24T03:10:46Z",
+        "content_excerpt": "**`4 / 5 = 80.0%` \u2014 DAILY `20`-QUESTION GOAL HIT AT `18 / 20 = 90.0%` (`61 / 65 = 93.8%` over your last 65 questions!)** \ud83d\udc3b\ud83c\udf6f\ud83d\udc99\n\nYou redeemed **`Nuisance factor`** right away on `Q2791`, and you are **`8 / 8 = 100%` spotless** across every single **Blocking** and **Randomization** question today!\n\n---\n\n### Quick Look at `Q2795` *(Tab 7 \u2014 Improve)*\n\n> **Q2795.** In a bakery DOE, **Oven Temperature (`325 F` vs. `375 F`)** is tested across **Flour Lot 1 and Flour Lot 2 (blocks)** in **random order**, resetting the oven independently each run to measure **loaf volume (`cubic cm`)**. Here, **loaf volume (`cubic cm`)** is the:  \n> A) Blocking factor  \n> B) Nuisance factor  \n> C) Factor level  \n> D) Response variable  \n\n* **Your answer:** `C` (Factor level)  \n* **Correct answer:** `D` (Response vari",
+        "topics": [
+          "factor",
+          "oven",
+          "response",
+          "across"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:33b507c6:S63",
+      "type": "chat_turn",
+      "name": "Chat 33b507c6 Turn S63 (user)",
+      "file_path": "chats/transcript_33b507c6.jsonl",
+      "description": "[USER S63] ok, can you give me a clean sheat sheet of what curvature, center point, all DOE terms with key words, trigger words, what it does, examples, trap words",
+      "metadata": {
+        "conversation_id": "33b507c6-9c9e-403c-945b-724d81056b95",
+        "step_index": 63,
+        "role": "user",
+        "created_at": "2026-12-24T03:12:29Z",
+        "content_excerpt": "ok, can you give me a clean sheat sheet of what curvature, center point, all DOE terms with key words, trigger words, what it does, examples, trap words",
+        "topics": [
+          "words",
+          "center",
+          "clean",
+          "curvature"
+        ]
       }
     },
     {
@@ -34664,16 +35013,6 @@
       }
     },
     {
-      "id": "topic:experimental",
-      "type": "topic_entity",
-      "name": "experimental",
-      "file_path": "chats/transcript_fe2905a6.jsonl",
-      "description": "Shared domain topic 'experimental' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "experimental"
-      }
-    },
-    {
       "id": "chat_turn:fe2905a6:S402",
       "type": "chat_turn",
       "name": "Chat fe2905a6 Turn S402 (assistant)",
@@ -34706,6 +35045,26 @@
         "created_at": "2026-12-21T21:57:01Z",
         "content_excerpt": "b,a,c,a,d",
         "topics": []
+      }
+    },
+    {
+      "id": "topic:asq-bb-exam",
+      "type": "topic_entity",
+      "name": "asq-bb-exam",
+      "file_path": "chats/transcript_a90c6258.jsonl",
+      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "asq-bb-exam"
+      }
+    },
+    {
+      "id": "topic:home",
+      "type": "topic_entity",
+      "name": "home",
+      "file_path": "chats/transcript_8f41423a.jsonl",
+      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "home"
       }
     },
     {
@@ -36734,16 +37093,6 @@
       "description": "Shared domain topic 'tara' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "tara"
-      }
-    },
-    {
-      "id": "topic:inside",
-      "type": "topic_entity",
-      "name": "inside",
-      "file_path": "chats/transcript_a90c6258.jsonl",
-      "description": "Shared domain topic 'inside' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "inside"
       }
     },
     {
@@ -99684,6 +100033,640 @@
       }
     },
     {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 24
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:high",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:main",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:words",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:factors",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:center",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:effect",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:1",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:1",
+      "target": "topic:words",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:1",
+      "target": "topic:center",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:1",
+      "target": "topic:curvature",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:1",
+      "target": "topic:points",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:2",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:2",
+      "target": "topic:dial",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:2",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:2",
+      "target": "topic:level",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:2",
+      "target": "topic:input",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:3",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:3",
+      "target": "topic:levels",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:3",
+      "target": "topic:factors",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:3",
+      "target": "topic:measure",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:3",
+      "target": "topic:response",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:4",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:4",
+      "target": "topic:experimental",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:4",
+      "target": "topic:error",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:4",
+      "target": "topic:order",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:4",
+      "target": "topic:random",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:5",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:5",
+      "target": "topic:batch",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:5",
+      "target": "topic:multiple",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:5",
+      "target": "topic:same",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:5",
+      "target": "topic:readings",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:6",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:6",
+      "target": "topic:average",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:6",
+      "target": "topic:center",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:6",
+      "target": "topic:curvature",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:6",
+      "target": "topic:points",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:7",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:7",
+      "target": "topic:center",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:7",
+      "target": "topic:estimated",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:7",
+      "target": "topic:factors",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:7",
+      "target": "topic:points",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:8",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:8",
+      "target": "topic:background",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:8",
+      "target": "topic:confuse",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:8",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:8",
+      "target": "topic:measured",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:9",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:9",
+      "target": "topic:block",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:9",
+      "target": "topic:inside",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:9",
+      "target": "topic:known",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:9",
+      "target": "topic:drift",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:10",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:10",
+      "target": "topic:humidity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:10",
+      "target": "topic:ancova",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:10",
+      "target": "topic:cannot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:10",
+      "target": "topic:continuous",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:11",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:11",
+      "target": "topic:effect",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:11",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:11",
+      "target": "topic:main",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:11",
+      "target": "topic:average",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:12",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:12",
+      "target": "topic:columns",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:12",
+      "target": "topic:every",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:12",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:12",
+      "target": "topic:level",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:13",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:13",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:13",
+      "target": "topic:changing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:13",
+      "target": "topic:high",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:13",
+      "target": "topic:words",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:14",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:14",
+      "target": "topic:aliasing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:14",
+      "target": "topic:effects",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:14",
+      "target": "topic:aliased",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:14",
+      "target": "topic:cannot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "target": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:15",
+      "relation": "CONTAINS_SECTION",
+      "metadata": {}
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:15",
+      "target": "topic:main",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:15",
+      "target": "topic:effects",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:15",
+      "target": "topic:interactions",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "doc_sec:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx:15",
+      "target": "topic:tangled",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
       "source": "doc_file:documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx",
       "target": "topic:interactions",
       "relation": "MENTIONS_TOPIC",
@@ -104999,6 +105982,12 @@
     },
     {
       "source": "chat_session:SHAREDSE",
+      "target": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:SHAREDSE",
       "target": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
@@ -105223,6 +106212,12 @@
     },
     {
       "source": "chat_turn:SHAREDSE:S5",
+      "target": "doc_file:documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S5",
       "target": "doc_file:documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
@@ -105306,7 +106301,7 @@
       "target": "topic:factor",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 19
+        "count": 27
       }
     },
     {
@@ -105314,7 +106309,7 @@
       "target": "topic:nuisance",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 17
+        "count": 19
       }
     },
     {
@@ -105327,10 +106322,10 @@
     },
     {
       "source": "chat_session:33b507c6",
-      "target": "topic:blocking",
+      "target": "topic:response",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 11
+        "count": 14
       }
     },
     {
@@ -105338,15 +106333,23 @@
       "target": "topic:variable",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 11
+        "count": 14
       }
     },
     {
       "source": "chat_session:33b507c6",
-      "target": "topic:response",
+      "target": "topic:blocking",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
+        "count": 12
+      }
+    },
+    {
+      "source": "chat_session:33b507c6",
+      "target": "topic:level",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
       }
     },
     {
@@ -105359,94 +106362,8 @@
     },
     {
       "source": "chat_session:33b507c6",
-      "target": "topic:block",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 8
-      }
-    },
-    {
-      "source": "chat_session:33b507c6",
-      "target": "doc:PERFORMANCE_TRACKER.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:33b507c6",
       "target": "doc:documents/QUESTION_BANK_LOG.md",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:33b507c6:S34",
-      "target": "topic:asq-bb-exam",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:33b507c6:S34",
-      "target": "topic:home",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:33b507c6:S34",
-      "target": "topic:krithika",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:33b507c6:S34",
-      "target": "topic:q2785",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:33b507c6",
-      "target": "chat_turn:33b507c6:S34",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:33b507c6:S34",
-      "target": "doc:PERFORMANCE_TRACKER.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:33b507c6:S34",
-      "target": "doc:documents/QUESTION_BANK_LOG.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:33b507c6:S35",
-      "target": "topic:feel",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:33b507c6:S35",
-      "target": "topic:whatever",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:33b507c6",
-      "target": "chat_turn:33b507c6:S35",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -105712,6 +106629,88 @@
     {
       "source": "chat_session:33b507c6",
       "target": "chat_turn:33b507c6:S55",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:33b507c6:S62",
+      "target": "topic:factor",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:33b507c6:S62",
+      "target": "topic:oven",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:33b507c6:S62",
+      "target": "topic:response",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:33b507c6:S62",
+      "target": "topic:across",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:33b507c6",
+      "target": "chat_turn:33b507c6:S62",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:33b507c6:S62",
+      "target": "doc:documents/QUESTION_BANK_LOG.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:33b507c6:S63",
+      "target": "topic:words",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:33b507c6:S63",
+      "target": "topic:center",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:33b507c6:S63",
+      "target": "topic:clean",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:33b507c6:S63",
+      "target": "topic:curvature",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:33b507c6",
+      "target": "chat_turn:33b507c6:S63",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -109261,7 +110260,7 @@
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
     "Resume_And_Jobs/daily_job_radar.py": "713765a3eef8366eccfb21084f6833dbb2678e57781cbf087c2426e96da0eba0",
     "Resume_And_Jobs/make_resume.py": "5c0afa7a41757f69e929e3e0ffe4d670f9971d1c33a0dd0c29b0c2178ff7c092",
-    "chats/SHARED_SESSION_STATE.md": "2ef6aa6a8b7369c3057eb816912192b0b2ca8deaa9e450a9ae86420208e311c7",
+    "chats/SHARED_SESSION_STATE.md": "548d1116db8ac386c2346c9335c42d15f8336c6ffa7d4c10d026a9ff02a525a3",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -109279,6 +110278,7 @@
     "documents/Unit2_Formulas_Master_Sheet.docx": "1667c8daf771a53666e1447684b01b7f2781ec09be61b95e911b63bb69eff50f",
     "documents/Unit2_Process_Mgmt_And_Measures_Table.docx": "1ab8c280db4b088d73e0fdde2ebf942ae17bb0930fbdc0058eb40c84b8fde197",
     "documents/Unit3_Team_Management_Bible_Table.docx": "8932bbd6399ce2f87da8d27ce1e86eedc72c9f6704fd7c6dbcec301efed5f8be",
+    "documents/VII_A_All_DOE_Terms_Curvature_CenterPoints_Trigger_Words_Master_Cheat_Sheet.docx": "ad2b42b05f3b9fb935247929f18385a660fad9e60e2f836f7071f51f86bfdc13",
     "documents/VII_A_DOE_Quick_Preview_Cheat_Sheet.docx": "4b9223d49b82f91b7e2f24b1741b3905d2d66390eba3c4ffc72d0abdefc64bc7",
     "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx": "161b02a1c9b02877be90917501a85fde88a167ec3f4eae83487cf97cf08d34e2",
     "documents/VI_A2_Regression_Diagnostics_All_DW_Zones_0_to_4_Smart_Table.docx": "bad335786862be7ad12010f3aa2de16ed483a4d88750f65ec9b84c803c3adbcd",
@@ -109293,6 +110293,6 @@
     "documents/V_E1_Permutation_vs_Combination_Quick_Table.docx": "d56b84110bfdad55af2190bea6e61d76f946d38052d26b4e4a8d2ef64468d71f",
     "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx": "67ae907204c155ea98f2036196b6edd75417b1e0d4a65f510487c5bc6f04bb72",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "3445ebed2cbda106a6780ef3899264c2aebaae97754f1ca4e3b99ed51ddc1b3f"
+    "repo.md": "e30c7385272148dd0f242dd33dd73f9fb539001b4655cbe6bcba01b6f9eb787c"
   }
 }
