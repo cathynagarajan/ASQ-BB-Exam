@@ -1,9 +1,9 @@
 # Krithika's ASQ CSSBB Performance & Weak-Topic Tracker
 
 - **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
-- **Current Roadmap Stage:** **`100%` of `Domains I–VI` (`Fundamentals + D + M + A`) Swept & Verified + `Domain VII: Improve` (`BoK VII.A.1 / VII.A.2` Pieces #1 & #2: DOE Terminology, Blocking & Randomization) ACTIVE AT `19 / 21 = 90.5%` (`4 / 4` on Blocking & Randomization in `Round 268`)!** *(Note: Cathy now practices 100% exclusively here — zero Copilot sets!)*
-- **Latest Batch Score (`Round 268: Q2786–Q2790` Wednesday `2026-12-23` `Improve` Piece #2 Easy Check):** **`4 / 5` (`80.0%` — `4 / 4` on Blocking & Randomization, `14 / 15 = 93.3%` today, `57 / 60 = 95.0%` over last 60 Qs, & `2,969 / 3,587 = 82.77%` [`82.8%`] all-time high held!)**
-- **Overall Cumulative Score (`Q1`–`Q2,790` + `C1`–`C800` = `3,587` Audited / `3,820` Total Attempted):** **`2,969 / 3,587` (`82.77%` — ALL-TIME HIGH `82.8%` RECORD HELD!)**
+- **Current Roadmap Stage:** **`100%` of `Domains I–VI` (`Fundamentals + D + M + A`) Swept & Verified + `Domain VII: Improve` (`BoK VII.A.1 / VII.A.2` Pieces #1 & #2: DOE Terminology, Nuisance Factors, Blocking & Randomization) MASTERED AT `23 / 26` (`8 / 8 = 100%` on Blocking & Randomization + `Nuisance factor` redeemed 100%)!** *(Note: Cathy now practices 100% exclusively here — zero Copilot sets!)*
+- **Latest Batch Score (`Round 269: Q2791–Q2795` Wednesday `2026-12-23` `Improve` Piece #2 Medium Application):** **`4 / 5` (`80.0%` — `18 / 20 = 90.0%` Wednesday Daily Goal HIT, `61 / 65 = 93.8%` over last 65 Qs, & `2,973 / 3,592 = 82.77%` [`82.8%`] all-time high held!)**
+- **Overall Cumulative Score (`Q1`–`Q2,795` + `C1`–`C800` = `3,592` Audited / `3,825` Total Attempted):** **`2,973 / 3,592` (`82.77%` — ALL-TIME HIGH `82.8%` RECORD HELD!)**
 
 ---
 
