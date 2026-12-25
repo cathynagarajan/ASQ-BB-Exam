@@ -2,8 +2,8 @@
 
 - **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
 - **Current Roadmap Stage:** **`100%` of `Domains I–VI` (`Fundamentals + D + M + A`) Swept & Verified + `Domain VII: Improve` (`BoK VII.A.1–VII.A.3` DOE Master Sheet Section 1 [`9/9` rows: Factor, Level, Response, Treatment, Replication, Repetition, Center Points, Curvature, Error] + Section 2 Blocking/Randomization/Nuisance) MASTERED AT `31 / 34 = 91.2%` (`10 / 10 = 100%` back-to-back sweeps across `Q2796–Q2805`)!** *(Note: Cathy now practices 100% exclusively here — 1 tiny word & 1 single question at a time on new Black Belt DOE topics!)*
-- **Latest Batch Score (`Round 272: Q2806–Q2810` Thursday `2026-12-24` Fundamentals + Define + Measure Revision Sweep):** **`5 / 5` (`100.0%` THIRD STRAIGHT CLEAN SWEEP!! `10 / 10 = 100.0%` Thursday, `15 / 15` straight correct, `76 / 80 = 95.0%` over last 80 Qs, & `2,988 / 3,607 = 82.84%` [`82.8%`] brand-new all-time high — just `12` from `3,000` Correct!)**
-- **Overall Cumulative Score (`Q1`–`Q2,810` + `C1`–`C800` = `3,607` Audited / `3,840` Total Attempted):** **`2,988 / 3,607` (`82.84%` — BRAND-NEW ALL-TIME HIGH `82.8%` RECORD!)**
+- **Latest Batch Score (`Round 273: Q2811–Q2815` Thursday `2026-12-24` Fundamentals + Define + Measure Revision Set 2):** **`4 / 5` (`80.0%` — `14 / 15 = 93.3%` Thursday, `80 / 85 = 94.1%` over last 85 Qs, & `2,992 / 3,612 = 82.84%` [`82.8%`] all-time high held — just `8` from `3,000` Correct!; queue 1 gentle Bayes 1,000-box refresh next set)**
+- **Overall Cumulative Score (`Q1`–`Q2,815` + `C1`–`C800` = `3,612` Audited / `3,845` Total Attempted):** **`2,992 / 3,612` (`82.84%` — ALL-TIME HIGH `82.8%` RECORD HELD!)**
 
 ---
 
