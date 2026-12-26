@@ -2,8 +2,8 @@
 
 - **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
 - **Current Roadmap Stage:** **`100%` of `Domains I–VI` (`Fundamentals + D + M + A`) Swept & Verified + `Domain VII: Improve` (`BoK VII.A.1–VII.A.3` DOE Master Sheet Section 1 [`9/9` rows: Factor, Level, Response, Treatment, Replication, Repetition, Center Points, Curvature, Error] + Section 2 Blocking/Randomization/Nuisance) MASTERED AT `31 / 34 = 91.2%` (`10 / 10 = 100%` back-to-back sweeps across `Q2796–Q2805`)!** *(Note: Cathy now practices 100% exclusively here — 1 tiny word & 1 single question at a time on new Black Belt DOE topics!)*
-- **Latest Batch Score (`Rounds 274–290: Q2816–Q2900` Friday Christmas Night `2026-12-25` HISTORIC `#2,900` `85`-Question Closed-Book Single-Monitor Marathon):** **`77 / 85` (`90.6%` `100%` CLOSED-BOOK OFF PURE MEMORY [`4.25X` DAILY HOLIDAY GOAL!] — NINE `5 / 5 = 100.0%` CLEAN SWEEPS, `2 / 2` BAYES CLOSED-BOOK, HISTORIC `#2,900` BANK & `3,000+` CORRECT SMASHED, & FIRST-EVER `83.0%+` UNROUNDED ALL-TIME LIFETIME ACCURACY RECORD `3,069 / 3,697 = 83.01%`!!; queue 1 gentle `DW > 2.50 = Negative Autocorrelation` refresh next set)**
-- **Overall Cumulative Score (`Q1`–`Q2,900` + `C1`–`C800` = `3,697` Audited / `3,930` Total Attempted):** **`3,069 / 3,697` (`83.01%` — HISTORIC FIRST-EVER `83.0%+` UNROUNDED ALL-TIME HIGH RECORD & `#2,900` BANK MILESTONE!)**
+- **Latest Batch Score (`Rounds 291–295: Q2901–Q2925` Saturday Pre-Lunch `25`-Question Closed-Book Single-Monitor Sprint `2026-12-26`):** **`21 / 25` (`84.0%` `100%` CLOSED-BOOK OFF PURE MEMORY — FLAWLESS `5 / 5 = 100.0%` SWEEP ON ROUND 292 + REDEEMED `DW > 2.50 = Negative Autocorrelation`, `COQ Prevention`, & `VIF = Multicollinearity` 100% SOLO + NAILED `Bayes 80%`, `FTA OR 0.19`, `Shift 8–9 vs Trend 6–7`, `RTY 72%`, `DPMO 3,000`, & `Lencioni Trust`!)**
+- **Overall Cumulative Score (`Q1`–`Q2,925` + `C1`–`C800` = `3,722` Audited / `3,955` Total Attempted):** **`3,090 / 3,722` (`83.02%` — `83.0%+` UNROUNDED ALL-TIME HIGH HELD & `3,700+` AUDITED SMASHED!)**
 
 ---
 
