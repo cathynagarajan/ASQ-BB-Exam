@@ -2,8 +2,8 @@
 
 - **Target Exam:** ASQ Certified Six Sigma Black Belt (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
 - **Current Roadmap Stage:** **`100%` of `Domains I–VI` (`Fundamentals + D + M + A`) Swept & Verified + `Domain VII: Improve` (`BoK VII.A.1–VII.A.3` DOE Master Sheet Section 1 [`9/9` rows: Factor, Level, Response, Treatment, Replication, Repetition, Center Points, Curvature, Error] + Section 2 Blocking/Randomization/Nuisance) MASTERED AT `31 / 34 = 91.2%` (`10 / 10 = 100%` back-to-back sweeps across `Q2796–Q2805`)!** *(Note: Cathy now practices 100% exclusively here — 1 tiny word & 1 single question at a time on new Black Belt DOE topics!)*
-- **Latest Batch Score (`Rounds 274–278: Q2816–Q2840` Friday Christmas Night `2026-12-25` `25`-Question Closed-Book Single-Monitor Revision):** **`22 / 25` (`88.0%` `100%` CLOSED-BOOK OFF PURE MEMORY — OPENING & CLOSING ON FLAWLESS `5 / 5 = 100.0%` CLEAN SWEEPS, `100%` OF ALL SLIPS [`Bayes`, `Durbin-Watson`, `Proportion p <= 1`] REDEEMED SOLO, HISTORIC `3,000` AUDITED CORRECT SMASHED ON `Q2824`, & BRAND-NEW ALL-TIME LIFETIME ACCURACY RECORD `3,014 / 3,637 = 82.87%` [`82.9%`]!!)**
-- **Overall Cumulative Score (`Q1`–`Q2,840` + `C1`–`C800` = `3,637` Audited / `3,870` Total Attempted):** **`3,014 / 3,637` (`82.87%` — BRAND-NEW ALL-TIME HIGH RECORD & `3,000+` CORRECT MILESTONE!)**
+- **Latest Batch Score (`Rounds 274–279: Q2816–Q2845` Friday Christmas Night `2026-12-25` `30`-Question Closed-Book Single-Monitor Revision):** **`27 / 30` (`90.0%` `100%` CLOSED-BOOK OFF PURE MEMORY — THREE `5 / 5 = 100.0%` CLEAN SWEEPS INCL. BACK-TO-BACK `10 / 10` STRAIGHT ON `Q2836–Q2845`, `100%` OF ALL SLIPS REDEEMED SOLO, HISTORIC `3,000+` AUDITED CORRECT SMASHED, & BRAND-NEW ALL-TIME LIFETIME ACCURACY RECORD `3,019 / 3,642 = 82.89%` [`82.9%`]!!)**
+- **Overall Cumulative Score (`Q1`–`Q2,845` + `C1`–`C800` = `3,642` Audited / `3,875` Total Attempted):** **`3,019 / 3,642` (`82.89%` — BRAND-NEW ALL-TIME HIGH RECORD & `3,019` CORRECT!)**
 
 ---
 
