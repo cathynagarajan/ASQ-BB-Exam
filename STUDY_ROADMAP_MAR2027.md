@@ -42,4 +42,15 @@
 ### Stage 6: Weak-Topic Remediation, Handbook Tabbing & Mock Sprints (Weeks 16–18 | Mar 2027)
 - [ ] **Week 16:** Targeted drill on every weak BoK code logged in `PERFORMANCE_TRACKER.md`.
 - [ ] **Week 17:** Tabbing your *ASQ CSSBB Handbook* + *BBQ Bible* for 30-second open-book lookup speed (statistical tables, control chart constants $A_2, d_2, D_3, D_4$, hypothesis test decision tree).
-- [ ] **Week 18:** Timed ASQ-style mixed-domain simulation blocks + calm final review before Exam Day!
+- [ ] **Week 18:** Timed ASQ-style mixed-domain simulation blocks + calm final review before Exam Day! (`Saturday, March 27, 2027 @ 10:00 AM PDT` — San Jose Prometric Confirmed!)
+
+---
+
+## Locked 2027 Post-Black-Belt Career & ML/AI Certification Roadmap (Pooh-Bear Pace — Added `2026-12-25` Per Cathy)
+
+> **Philosophy:** Maintain steady, low-stress (~30–45 mins/day) continuous skill compounding whether an external role lands early in Q1 2027 or while continuing to build leverage. Always teach **1 tiny plain-English real-life picture at a time (Pooh style — zero Greek math walls, zero cramming)**.
+
+1. **Milestone 1 — Saturday, March 27, 2027:** **ASQ Certified Six Sigma Black Belt (`CSSBB`)** *(San Jose Prometric booked & confirmed)*.
+2. **Milestone 2 — April 2027 (`~3–4 weeks`):** **Final Capstone Exam (`PL-600`) -> `Microsoft Certified: Power Platform Solution Architect Expert`** *(cashing in the 2 prerequisite exams already completed to claim Microsoft's 3-star Expert Architect credential)*.
+3. **Milestone 3 — May 2027 (`~3–4 weeks` Pooh Pace):** **Cloud AI / ML Practitioner Foundation Certificate** — **`AWS Certified AI Practitioner (AIF-C01)`** *or* **`Microsoft Certified: Azure AI Fundamentals (AI-900)`** *(plain-English ML regression/classification/clustering, GenAI, RAG & responsible AI — building directly on CSSBB Regression, Bayes, PCA & DOE!)*.
+4. **Milestone 4 — June to Early August 2027 (`~8–10 weeks` Pooh Pace):** **Associate Machine Learning / AI Engineer Certificate** — **`AWS Certified Machine Learning Engineer – Associate (MLA-C01)`** *or* **`Microsoft Certified: Azure AI Engineer Associate (AI-102)`**, paired with **1–2 hands-on Supply Chain & Logistics ML GitHub portfolio projects** (e.g., freight-rate anomaly/delay predictor & demand/safety-stock ML optimizer using Python + Scikit-Learn + local GPU cluster).
