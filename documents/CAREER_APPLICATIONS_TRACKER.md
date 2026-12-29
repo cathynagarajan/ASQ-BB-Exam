@@ -134,6 +134,11 @@
   - **Lockheed Eightfold AI Candidate Profile & Resume-Match Portal:** `https://lockheedmartin.eightfold.ai/careers/profile?utm_source=indeed&domain=lockheedmartin.com&Codes=IND` *(use to upload resume and view auto-matched Lockheed Martin Space openings, including Christian Sieg's upcoming roles)*.
 
 ## Closed / Rejected Applications Log
+- **Tuesday `2026-12-29` ATS Update (`420` Tracked = `308` Active [`73.3%`], `112` Closed/Rejected/Cancelled):**
+  - **Rubrik (`ID 8386772` Staff Program Manager, Quote-to-Invoice [Q2I], `#371`, applied 12/26)** — **REJECTED (`2026-12-29`)** *(SaaS Quote-to-Invoice / CPQ stretch filter — `Q2I / Quote-to-Cash` permanently blocked under Cathy's Focused Core-Fit Only rule; `2` Rubrik roles `#353` `8488852` & `#367` `8274666` remain Active)*.
+- **Monday `2026-12-28` ATS Updates (`420` Tracked = `309` Active [`73.6%`], `111` Closed/Rejected/Cancelled after `#381–#390` `10 / 10` Bullseye Sprint):**
+  - **Samsara (`ID 8383258` Sr. Program Manager, GTM Programs, `#372`)** — **REJECTED (`2026-12-28`)** *(`2` Samsara roles remain Active)*.
+  - **NVIDIA (`Req JR2031777` Demand Planning Analyst, `#312`)** — **CLOSED OUT (`2026-12-28`)** *(`8` NVIDIA roles remain Active)*.
 - **Wednesday `2026-12-23` `10 / 10` Comeback Sprint (`#341–#350` Across `10` Distinct Companies -> HISTORIC `#350` MILESTONE & NEW ALL-TIME RECORD `275` ACTIVE / `380` TRACKED [`72.4%`]):** Waymo `8413071`, Oracle `343885` (Remote US), Toast `8499011` (Remote US), Crusoe `6b09f8e4` (Sunnyvale), Pinterest `8444348` (Remote US), Affirm `7860703003` (Remote US), Ramp `e0cca3aa` (Remote US), SoFi `8004041003` (Remote US), Cerebras `b3473fe0` (Sunnyvale/Remote), & ClickHouse `76810230` (Remote US).
 - **9 Year-End ATS Closures / Rejections (`2026-12-23` — Updated Totals after `10 / 10` sprint: `380` Tracked = `275` Active [`72.4%`], `105` Closed/Rejected/Cancelled):**
   - **CoreWeave (`ID 4713581006` Staff Technical Sourcing Manager, `#148`)** — **REJECTED (`2026-12-23`)** *(`4` other CoreWeave roles remain Active)*.
