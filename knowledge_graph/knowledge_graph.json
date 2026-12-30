@@ -1,13 +1,13 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-30T16:26:08.285396+00:00",
+    "generated_at": "2026-12-30T16:32:42.241794+00:00",
     "total_files_indexed": 278,
-    "total_nodes": 2781,
-    "total_edges": 9557,
+    "total_nodes": 2785,
+    "total_edges": 9571,
     "node_type_counts": {
       "chat_session": 9,
-      "chat_turn": 97,
+      "chat_turn": 99,
       "document": 55,
       "document_file": 218,
       "document_section": 1449,
@@ -15,32 +15,33 @@
       "json_file": 1,
       "python_function": 10,
       "python_module": 2,
-      "topic_entity": 939
+      "topic_entity": 941
     }
   },
   "last_change_check": {
     "changed": true,
     "added": [],
     "modified": [
+      "Resume_And_Jobs/daily_job_radar.py",
       "chats/SHARED_SESSION_STATE.md",
       "documents/CAREER_APPLICATIONS_TRACKER.md"
     ],
     "removed": [],
-    "files_parsed": 1,
-    "files_cached_reused": 276,
+    "files_parsed": 2,
+    "files_cached_reused": 275,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 7,
-      "nodes_deleted": 0,
-      "edges_upserted": 27,
-      "edges_deleted": 1,
+      "nodes_upserted": 21,
+      "nodes_deleted": 9,
+      "edges_upserted": 50,
+      "edges_deleted": 20,
       "wiki_pages_upserted": 1,
       "wiki_pages_deleted": 0,
-      "files_upserted": 3,
+      "files_upserted": 4,
       "files_deleted": 0,
-      "total_nodes_in_db": 2781,
-      "total_edges_in_db": 9557,
+      "total_nodes_in_db": 2785,
+      "total_edges_in_db": 9571,
       "total_files_tracked": 279
     }
   },
@@ -2076,7 +2077,7 @@
       "id": "topic:sourcing",
       "type": "topic_entity",
       "name": "sourcing",
-      "file_path": "Resume_And_Jobs/Job98_Zoox_c3877eb0_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
       "description": "Shared domain topic 'sourcing' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "sourcing"
@@ -4427,7 +4428,7 @@
       "id": "topic:management",
       "type": "topic_entity",
       "name": "management",
-      "file_path": "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
       "description": "Shared domain topic 'management' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "management"
@@ -10664,7 +10665,7 @@
       "id": "topic:subcontract",
       "type": "topic_entity",
       "name": "subcontract",
-      "file_path": "Resume_And_Jobs/Job207_Leidos_R00198806_Senior_Subcontracts_Specialist_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
       "description": "Shared domain topic 'subcontract' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "subcontract"
@@ -15562,7 +15563,7 @@
       "id": "topic:strategic",
       "type": "topic_entity",
       "name": "strategic",
-      "file_path": "Resume_And_Jobs/Job62_Oracle_347821_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
       "description": "Shared domain topic 'strategic' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "strategic"
@@ -27966,9 +27967,16 @@
           "CLOSED / REJECTED (2026-11-20)",
           "REJECTED (2026-11-20)",
           "REJECTED",
+          "Westinghouse Electric Company (Nuclear Clean Energy \u2014 Dedup Guard `#310`):",
+          "APPLIED `2026-12-19`, Verified Active on Portal `2026-12-30`",
           "Lockheed Eightfold AI Candidate Profile & Resume-Match Portal:",
+          "`#403` \u2014 Lockheed Martin Space (NYSE: LMT)",
+          "SUBMITTED / `APPLICATION PROCESSING` (`2026-12-30`)",
+          "`28` Active / `0` new rejections",
+          "HISTORIC `320` SIMULTANEOUS ACTIVE APPLICATIONS SMASHED!",
           "`#402` \u2014 Qualcomm (NASDAQ: QCOM)",
           "SUBMITTED (`2026-12-30`)",
+          "`Active: 1` at Qualcomm & `319` Active!",
           "`#401` \u2014 Stryker (NYSE: SYK)",
           "SUBMITTED / `UNDER REVIEW` (`2026-12-30`)",
           "`Under Review`",
@@ -28092,14 +28100,7 @@
           "Req R-00197280",
           "Req 01890097-1",
           "Req JR2022577",
-          "Req R-257378",
-          "ID 8328373",
-          "Job ID 347821",
-          "IT Category Manager",
-          "Req R24398",
-          "4 / 3\u20135",
-          "86",
-          "17"
+          "Req R-257378"
         ],
         "format": "md"
       }
@@ -32937,7 +32938,7 @@
       "id": "topic:prior",
       "type": "topic_entity",
       "name": "prior",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "file_path": "documents/VI_B2_Exhaustive_5S_Sample_Size_All_12_Situations_Worked_Examples.docx",
       "description": "Shared domain topic 'prior' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "prior"
@@ -34477,16 +34478,6 @@
       }
     },
     {
-      "id": "topic:record",
-      "type": "topic_entity",
-      "name": "record",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "Shared domain topic 'record' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "record"
-      }
-    },
-    {
       "id": "topic:historic",
       "type": "topic_entity",
       "name": "historic",
@@ -34494,6 +34485,16 @@
       "description": "Shared domain topic 'historic' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "historic"
+      }
+    },
+    {
+      "id": "topic:record",
+      "type": "topic_entity",
+      "name": "record",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'record' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "record"
       }
     },
     {
@@ -34511,17 +34512,17 @@
       "type": "chat_turn",
       "name": "Chat SHAREDSE Turn S3 (assistant)",
       "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-30` - **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `#401` STRYKER `R579294` (`100% REMOTE`) & `#402` QUALCOMM `309732",
+      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-30` - **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `3 / 3` WEEKDAY GOAL HIT (`#401` STRYKER `R579294` REMOTE, `#402` ",
       "metadata": {
         "conversation_id": "SHAREDSE",
         "step_index": 3,
         "role": "assistant",
         "created_at": "",
-        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-30`\n- **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `#401` STRYKER `R579294` (`100% REMOTE`) & `#402` QUALCOMM `3097320` (`SANTA CLARA ~11 MI`, `155.1K\u2013232.7K USD`) SUBMITTED -> BRAND-NEW ALL-TIME RECORD `319` SIMULTANEOUS ACTIVE SMASHED (`432` TRACKED, `73.8%`)!!:** Pulled & synced Tuesday Kalibrate Fuel (`12/29` Row 81 `Canada Ave(V)` = `199.0 c/L`, prior `12/22` = `200.0 c/L`; Oceanex `12/28` `90.7%`), logged morning ATS update (`#172` GE Aerospace `R5043304` Bearings rejected; all `3` GE Vernova roles remain `100%` Active), and submitted **`2` Focused 4-Pillar Bullseyes**: **`#401` Stryker (`Req R579294` \u2014 *Associate Manager, Logistics - Business Process Expert [Remote]*, `100% Remote ",
+        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-30`\n- **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `3 / 3` WEEKDAY GOAL HIT (`#401` STRYKER `R579294` REMOTE, `#402` QUALCOMM `3097320` SANTA CLARA, & `#403` LOCKHEED MARTIN SPACE `18302` SUNNYVALE) -> HISTORIC `320` SIMULTANEOUS ACTIVE MILESTONE SMASHED (`433` TRACKED, `73.9%`, `28` ACTIVE / `0` NEW REJECTIONS ON LOCKHEED PORTAL)!!:** Pulled & synced Tuesday Kalibrate Fuel (`12/29` Row 81 `Canada Ave(V)` = `199.0 c/L`, prior `12/22` = `200.0 c/L`; Oceanex `12/28` `90.7%`), logged morning ATS update (`#172` GE Aerospace `R5043304` Bearings rejected; all `3` GE Vernova roles remain `100%` Active), verified Westinghouse `#310` `1435408000` remains Active, audited all `36` Lockheed portal ro",
         "topics": [
           "active",
-          "record",
           "historic",
+          "record",
           "all-time"
         ]
       }
@@ -34607,43 +34608,23 @@
       }
     },
     {
-      "id": "topic:stryker",
+      "id": "topic:applying",
       "type": "topic_entity",
-      "name": "stryker",
+      "name": "applying",
       "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'stryker' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'applying' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "stryker"
+        "keyword": "applying"
       }
     },
     {
-      "id": "topic:fuel",
+      "id": "topic:thank",
       "type": "topic_entity",
-      "name": "fuel",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'fuel' connecting multi-modal documents and workspace chats",
+      "name": "thank",
+      "file_path": "chats/transcript_36659740.jsonl",
+      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "fuel"
-      }
-    },
-    {
-      "id": "topic:home",
-      "type": "topic_entity",
-      "name": "home",
-      "file_path": "chats/transcript_1b3bdfbc.jsonl",
-      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "home"
-      }
-    },
-    {
-      "id": "topic:workspace",
-      "type": "topic_entity",
-      "name": "workspace",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'workspace' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "workspace"
+        "keyword": "thank"
       }
     },
     {
@@ -34651,132 +34632,22 @@
       "type": "chat_session",
       "name": "Chat Session 2c4df19d",
       "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Chat Session 2c4df19d (10 turns): tuesay fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session 2c4df19d (15 turns): tuesay fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
         "short_id": "2c4df19d",
-        "turn_count": 10,
+        "turn_count": 15,
         "first_question": "tuesay fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
-          "stryker",
+          "applied",
+          "applying",
+          "thank",
           "remote",
-          "fuel",
-          "home",
-          "krithika",
+          "subcontract",
+          "management",
           "logistics",
-          "workspace",
           "manager"
-        ]
-      }
-    },
-    {
-      "id": "topic:user_settings_change",
-      "type": "topic_entity",
-      "name": "user_settings_change",
-      "file_path": "chats/transcript_c5de4119.jsonl",
-      "description": "Shared domain topic 'user_settings_change' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "user_settings_change"
-      }
-    },
-    {
-      "id": "topic:carbon",
-      "type": "topic_entity",
-      "name": "carbon",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'carbon' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "carbon"
-      }
-    },
-    {
-      "id": "chat_turn:2c4df19d:S0",
-      "type": "chat_turn",
-      "name": "Chat 2c4df19d Turn S0 (user)",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "[USER S0] tuesay fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, plea",
-      "metadata": {
-        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
-        "step_index": 0,
-        "role": "user",
-        "created_at": "2026-12-30T14:54:10Z",
-        "content_excerpt": "tuesay fuel\n\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.\n</USER_SETTINGS_CHANGE>",
-        "topics": [
-          "model",
-          "user_settings_change",
-          "carbon",
-          "change"
-        ]
-      }
-    },
-    {
-      "id": "topic:canada",
-      "type": "topic_entity",
-      "name": "canada",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'canada' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "canada"
-      }
-    },
-    {
-      "id": "topic:tuesday",
-      "type": "topic_entity",
-      "name": "tuesday",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'tuesday' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "tuesday"
-      }
-    },
-    {
-      "id": "chat_turn:2c4df19d:S32",
-      "type": "chat_turn",
-      "name": "Chat 2c4df19d Turn S32 (assistant)",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "[ASSISTANT S32] Here is **Tuesday Fuel** (**Kalibrate \u2013 Canada Retail Diesel Incl. Tax, Row 81: `Canada Ave(V)`**), Cathy: - **Latest Tuesday (`12/29` \u2014 Dec 29, 2026):** **`199.0 c/L`** *(raw cell `BA81`: `199`, down `-1.0 c/L` from `12",
-      "metadata": {
-        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
-        "step_index": 32,
-        "role": "assistant",
-        "created_at": "2026-12-30T14:57:15Z",
-        "content_excerpt": "Here is **Tuesday Fuel** (**Kalibrate \u2013 Canada Retail Diesel Incl. Tax, Row 81: `Canada Ave(V)`**), Cathy:\n\n- **Latest Tuesday (`12/29` \u2014 Dec 29, 2026):** **`199.0 c/L`** *(raw cell `BA81`: `199`, down `-1.0 c/L` from `12/22`)*\n- **Prior Tuesday (`12/22` \u2014 Dec 22, 2026, SoCal week):** **`200.0 c/L`** *(raw cell `AZ81`: `200`, down `-5.1 c/L` from `12/15`'s `205.1 c/L`)*\n\n### Consolidated Weekly Fuel Snapshot (`Week of December 28\u201329, 2026`)\n\n| Carrier / Source | Category | Effective Date | Avg. OHD Price | Rate / Price |\n| :--- | :--- | :--- | :--- | :--- |\n| **Kalibrate** *(Tuesday Fuel)* | Row 81: `Canada Ave(V)` \u2013 Diesel Retail (Incl. Tax) | **Tue, Dec 29, 2026 (`12/29`)** *(Prior `12/22`: `200.0 c/L`)* | \u2014 | **`199.0 c/L`** |\n| **Oceanex** | Full Load TL2 (`10,000 \u2013 54,999 lbs`) | Dec ",
-        "topics": [
-          "fuel",
-          "canada",
-          "prior",
-          "tuesday"
-        ]
-      }
-    },
-    {
-      "id": "topic:fuel_surcharge_report",
-      "type": "topic_entity",
-      "name": "fuel_surcharge_report",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'fuel_surcharge_report' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "fuel_surcharge_report"
-      }
-    },
-    {
-      "id": "chat_turn:2c4df19d:S34",
-      "type": "chat_turn",
-      "name": "Chat 2c4df19d Turn S34 (assistant)",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "[ASSISTANT S34] All synced and pushed to `Fuel` (`d7e237b` on `main`) \u2014 [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html) and [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/Fuel/cha",
-      "metadata": {
-        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
-        "step_index": 34,
-        "role": "assistant",
-        "created_at": "2026-12-30T14:57:27Z",
-        "content_excerpt": "All synced and pushed to `Fuel` (`d7e237b` on `main`) \u2014 [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html) and [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/Fuel/chats/SHARED_SESSION_STATE.md) are completely up to date with **`12/29` Kalibrate `Canada Ave(V)` = `199.0 c/L`** (and `12/22` = `200.0 c/L`).",
-        "topics": [
-          "fuel",
-          "fuel_surcharge_report",
-          "home",
-          "krithika"
         ]
       }
     },
@@ -34896,6 +34767,16 @@
           "california",
           "colorado"
         ]
+      }
+    },
+    {
+      "id": "topic:stryker",
+      "type": "topic_entity",
+      "name": "stryker",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'stryker' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "stryker"
       }
     },
     {
@@ -35043,6 +34924,186 @@
         "topics": [
           "complteed",
           "qualcomm"
+        ]
+      }
+    },
+    {
+      "id": "topic:careers",
+      "type": "topic_entity",
+      "name": "careers",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'careers' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "careers"
+      }
+    },
+    {
+      "id": "topic:reuse",
+      "type": "topic_entity",
+      "name": "reuse",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'reuse' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "reuse"
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S115",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S115 (assistant)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[ASSISTANT S115] Brand-new all-time record smashed, Cathy \u2014 **`319` simultaneous active applications**! - **Logged `#402` \u2014 Qualcomm (`Req 3097320` / `pid 446721426685` \u2014 *Senior Manager, Sourcing*, Santa Clara `~11 mi`, `155,100 to 232,",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 115,
+        "role": "assistant",
+        "created_at": "2026-12-30T16:26:14Z",
+        "content_excerpt": "Brand-new all-time record smashed, Cathy \u2014 **`319` simultaneous active applications**!\n\n- **Logged `#402` \u2014 Qualcomm (`Req 3097320` / `pid 446721426685` \u2014 *Senior Manager, Sourcing*, Santa Clara `~11 mi`, `155,100 to 232,700 USD` + bonus & RSUs):** **Submitted (`2026-12-30`)** \u2014 brand-new S&P 500 employer added (**`Active: 1` at Qualcomm**)!\n- **Updated Pipeline Totals:** **`432` Unique Tracked = `319` Active (`73.8%` \u2014 NEW ALL-TIME RECORD!)**, `113` Closed.\n- **Synced & Pushed (`fe25e3e`):** Updated [CAREER_APPLICATIONS_TRACKER.md](file:///home/krithika/workspace/ASQ-BB-Exam/documents/CAREER_APPLICATIONS_TRACKER.md), [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md), and Knowledge Graph + `kg_vectors_asq_bb_exam` (`2,781` nodes / `2,781` ",
+        "topics": [
+          "active",
+          "careers",
+          "reuse",
+          "all-time"
+        ]
+      }
+    },
+    {
+      "id": "topic:house",
+      "type": "topic_entity",
+      "name": "house",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'house' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "house"
+      }
+    },
+    {
+      "id": "topic:says",
+      "type": "topic_entity",
+      "name": "says",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'says' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "says"
+      }
+    },
+    {
+      "id": "topic:westing",
+      "type": "topic_entity",
+      "name": "westing",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'westing' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "westing"
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S116",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S116 (user)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[USER S116] says i applied for westing house",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 116,
+        "role": "user",
+        "created_at": "2026-12-30T16:28:05Z",
+        "content_excerpt": "says i applied for westing house",
+        "topics": [
+          "applied",
+          "house",
+          "says",
+          "westing"
+        ]
+      }
+    },
+    {
+      "id": "topic:doordash",
+      "type": "topic_entity",
+      "name": "doordash",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'doordash' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "doordash"
+      }
+    },
+    {
+      "id": "topic:role",
+      "type": "topic_entity",
+      "name": "role",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'role' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "role"
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S137",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S137 (assistant)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[ASSISTANT S137] Good catch, Cathy \u2014 you already submitted that Westinghouse req as `#310` back on `12/19` (there was an old parked reminder still sitting in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHA",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 137,
+        "role": "assistant",
+        "created_at": "2026-12-30T16:30:58Z",
+        "content_excerpt": "Good catch, Cathy \u2014 you already submitted that Westinghouse req as `#310` back on `12/19` (there was an old parked reminder still sitting in [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md), which I just cleaned out so it never shows up again!).\n\nEven better news: I just uncovered **two brand-new `100% Remote US` S&P 500 Greenhouse 1-click bullseyes** at **DoorDash (`NASDAQ: DASH` \u2014 `0` prior applications ever!)** that explicitly list **`Parcel, Logistics`** among the subcategories supported \u2014 plus re-verified **`0` prior applications** across every line of your state and tracker for Lockheed `18302`, Flex `WD236980`, and Lockheed `27259`:\n\n---\n\n### Fresh `100% Remote US` Replacement `#403` (+ Twin `#404` & Local `#405\u2013#406`)\n\n1. **`#403`",
+        "topics": [
+          "sourcing",
+          "strategic",
+          "doordash",
+          "role"
+        ]
+      }
+    },
+    {
+      "id": "topic:career_applications_tracker",
+      "type": "topic_entity",
+      "name": "career_applications_tracker",
+      "file_path": "chats/transcript_dc4a26b0.jsonl",
+      "description": "Shared domain topic 'career_applications_tracker' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "career_applications_tracker"
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S141",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S141 (assistant)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[ASSISTANT S141] Yep \u2014 that confirms your **`12/19` application (`#310`, `Req 35128` / `1435408000`)** is still active in Westinghouse's system! I just locked `1435408000` into [CAREER_APPLICATIONS_TRACKER.md](file:///home/krithika/works",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 141,
+        "role": "assistant",
+        "created_at": "2026-12-30T16:31:28Z",
+        "content_excerpt": "Yep \u2014 that confirms your **`12/19` application (`#310`, `Req 35128` / `1435408000`)** is still active in Westinghouse's system! I just locked `1435408000` into [CAREER_APPLICATIONS_TRACKER.md](file:///home/krithika/workspace/ASQ-BB-Exam/documents/CAREER_APPLICATIONS_TRACKER.md) as well (and cleared the old parked note from [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md)) so it can never slip into a future list again.\n\nJump right to your **brand-new `100% Remote US` replacement `#403`** (`0` prior applications at DoorDash!):\n\n- **`#403` \u2014 DoorDash (`ID 8400022` \u2014 *Manager, Strategic Sourcing \u2013 Corporate & Professional Services*, `100% Remote \u2013 US`, `140,300 to 206,400 USD` + RSUs, explicit Individual Contributor covering `Parcel, Logistic",
+        "topics": [
+          "doordash",
+          "remote",
+          "asq-bb-exam",
+          "career_applications_tracker"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S142",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S142 (user)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[USER S142] Integrated Program Planner Sr - E3 Highlands Ranch, CO +1 more Job ID: 18302 Application Processing Applied on Dec 30, 2026 Materials & Manufacturing Planner Stf - E4 Stratford, CT +1 more Job ID: 24844 Thank you for app",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 142,
+        "role": "user",
+        "created_at": "2026-12-30T16:31:36Z",
+        "content_excerpt": "Integrated Program Planner Sr - E3\nHighlands Ranch, CO\n \n+1 more\nJob ID: 18302\nApplication Processing\nApplied on Dec 30, 2026\n\nMaterials & Manufacturing Planner Stf - E4\nStratford, CT\n \n+1 more\nJob ID: 24844\nThank you for applying.\nApplied on Dec 29, 2026\n\nSubcontract Management Stf - E4\nHighlands Ranch, CO\n \n+3 more\nJob ID: 30183\nThank you for applying.\nApplied on Dec 28, 2026\n\nSubcontract Program Management Asc Mgr - L4\nSunnyvale, CA\nJob ID: 16038\nThank you for applying.\nApplied on Dec 18, 2026\n\nSupply Chain Regulatory Compliance Analyst Sr Stf - E5\nVirtual Three, TX\n \n+3 more\nJob ID: 26104\nThank you for applying.\nApplied on Dec 17, 2026\n\nProject Engineer, Senior\nVirtual One, PA\nJob ID: 30155\nThank you for applying.\nApplied on Dec 16, 2026\n\nSubcontract Management Sr - E3\nStratford, CT\nJo",
+        "topics": [
+          "applied",
+          "applying",
+          "thank",
+          "subcontract"
         ]
       }
     },
@@ -35300,6 +35361,16 @@
       }
     },
     {
+      "id": "topic:home",
+      "type": "topic_entity",
+      "name": "home",
+      "file_path": "chats/transcript_1b3bdfbc.jsonl",
+      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "home"
+      }
+    },
+    {
       "id": "chat_turn:dc4a26b0:S139",
       "type": "chat_turn",
       "name": "Chat dc4a26b0 Turn S139 (assistant)",
@@ -35400,6 +35471,16 @@
       }
     },
     {
+      "id": "topic:user_settings_change",
+      "type": "topic_entity",
+      "name": "user_settings_change",
+      "file_path": "chats/transcript_c5de4119.jsonl",
+      "description": "Shared domain topic 'user_settings_change' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "user_settings_change"
+      }
+    },
+    {
       "id": "chat_turn:dc4a26b0:S142",
       "type": "chat_turn",
       "name": "Chat dc4a26b0 Turn S142 (user)",
@@ -35427,16 +35508,6 @@
       "description": "Shared domain topic 'bearings' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "bearings"
-      }
-    },
-    {
-      "id": "topic:career_applications_tracker",
-      "type": "topic_entity",
-      "name": "career_applications_tracker",
-      "file_path": "chats/transcript_dc4a26b0.jsonl",
-      "description": "Shared domain topic 'career_applications_tracker' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "career_applications_tracker"
       }
     },
     {
@@ -37270,16 +37341,6 @@
       "description": "Shared domain topic 'sense' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "sense"
-      }
-    },
-    {
-      "id": "topic:thank",
-      "type": "topic_entity",
-      "name": "thank",
-      "file_path": "chats/transcript_36659740.jsonl",
-      "description": "Shared domain topic 'thank' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "thank"
       }
     },
     {
@@ -106915,7 +106976,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 492
+        "count": 502
       }
     },
     {
@@ -106923,7 +106984,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 422
+        "count": 423
       }
     },
     {
@@ -106931,7 +106992,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 382
+        "count": 380
       }
     },
     {
@@ -106939,7 +107000,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 302
+        "count": 300
       }
     },
     {
@@ -106955,7 +107016,7 @@
       "target": "topic:submitted",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 206
+        "count": 207
       }
     },
     {
@@ -106971,7 +107032,7 @@
       "target": "topic:remote",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 193
+        "count": 194
       }
     },
     {
@@ -107163,15 +107224,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 45
-      }
-    },
-    {
-      "source": "chat_turn:SHAREDSE:S3",
-      "target": "topic:record",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 23
+        "count": 50
       }
     },
     {
@@ -107179,7 +107232,15 @@
       "target": "topic:historic",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 22
+        "count": 24
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S3",
+      "target": "topic:record",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 21
       }
     },
     {
@@ -107187,7 +107248,7 @@
       "target": "topic:all-time",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 21
+        "count": 19
       }
     },
     {
@@ -107335,7 +107396,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 440
+        "count": 445
       }
     },
     {
@@ -107343,7 +107404,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 417
+        "count": 418
       }
     },
     {
@@ -107359,7 +107420,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 295
+        "count": 293
       }
     },
     {
@@ -107388,10 +107449,26 @@
     },
     {
       "source": "chat_session:2c4df19d",
-      "target": "topic:stryker",
+      "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 13
+        "count": 36
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "topic:applying",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "topic:thank",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
       }
     },
     {
@@ -107399,31 +107476,23 @@
       "target": "topic:remote",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 11
+        "count": 21
       }
     },
     {
       "source": "chat_session:2c4df19d",
-      "target": "topic:fuel",
+      "target": "topic:subcontract",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
+        "count": 20
       }
     },
     {
       "source": "chat_session:2c4df19d",
-      "target": "topic:home",
+      "target": "topic:management",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "topic:krithika",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
+        "count": 18
       }
     },
     {
@@ -107431,15 +107500,7 @@
       "target": "topic:logistics",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "topic:workspace",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
+        "count": 15
       }
     },
     {
@@ -107447,127 +107508,19 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 8
+        "count": 15
       }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "py_module:Resume_And_Jobs/daily_job_radar.py",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
     },
     {
       "source": "chat_session:2c4df19d",
       "target": "doc:documents/CAREER_APPLICATIONS_TRACKER.md",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S0",
-      "target": "topic:model",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S0",
-      "target": "topic:user_settings_change",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S0",
-      "target": "topic:carbon",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S0",
-      "target": "topic:change",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "chat_turn:2c4df19d:S0",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S32",
-      "target": "topic:fuel",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S32",
-      "target": "topic:canada",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S32",
-      "target": "topic:prior",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S32",
-      "target": "topic:tuesday",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "chat_turn:2c4df19d:S32",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S34",
-      "target": "topic:fuel",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S34",
-      "target": "topic:fuel_surcharge_report",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S34",
-      "target": "topic:home",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S34",
-      "target": "topic:krithika",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "chat_turn:2c4df19d:S34",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -107813,6 +107766,214 @@
     {
       "source": "chat_session:2c4df19d",
       "target": "chat_turn:2c4df19d:S109",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S115",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S115",
+      "target": "topic:careers",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S115",
+      "target": "topic:reuse",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S115",
+      "target": "topic:all-time",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S115",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S115",
+      "target": "doc:documents/CAREER_APPLICATIONS_TRACKER.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S116",
+      "target": "topic:applied",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S116",
+      "target": "topic:house",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S116",
+      "target": "topic:says",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S116",
+      "target": "topic:westing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S116",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S137",
+      "target": "topic:sourcing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S137",
+      "target": "topic:strategic",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S137",
+      "target": "topic:doordash",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S137",
+      "target": "topic:role",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S137",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S137",
+      "target": "py_module:Resume_And_Jobs/daily_job_radar.py",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S141",
+      "target": "topic:doordash",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S141",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S141",
+      "target": "topic:asq-bb-exam",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S141",
+      "target": "topic:career_applications_tracker",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S141",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S141",
+      "target": "doc:documents/CAREER_APPLICATIONS_TRACKER.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S142",
+      "target": "topic:applied",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 33
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S142",
+      "target": "topic:applying",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S142",
+      "target": "topic:thank",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 22
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S142",
+      "target": "topic:subcontract",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 18
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S142",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -111241,9 +111402,9 @@
     "Resume_And_Jobs/Krithika_Nagarajan_Clean_Master_Resume.md": "e6a8643b7bcdcb59dd75b61424d3ca9c41a3e34cd372dc9939132e7186957d25",
     "Resume_And_Jobs/Krithika_Nagarajan_Original_Pasted.md": "a3037e6712ea014ca2bf67e8ba353dd176604f6746301e8ab661493a38cee923",
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
-    "Resume_And_Jobs/daily_job_radar.py": "0dac2acdb8b4fb45f33f412af2f937d8e8289b4bd34fd321bd0df830e442f2b5",
+    "Resume_And_Jobs/daily_job_radar.py": "5377bd61437697b8aec624363ccb77b1d0edb50078fb382f0aefd0e8addcd856",
     "Resume_And_Jobs/make_resume.py": "db68c9ede73bb76ac50fe9895ac4e9889c8970f4edc81c64ea2f21fb29863d7a",
-    "chats/SHARED_SESSION_STATE.md": "5b7977c2451f263eaa9429d230ad2eb17724dc0fd2447f4bb28c9c616c3a5e76",
+    "chats/SHARED_SESSION_STATE.md": "cb2833e9806d396f0fb63578f013802fe310c2b76dd7f074b11238e8bdca37bc",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -111254,7 +111415,7 @@
     "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx": "f902eb9229e23a0d4e75615d1065f0690db0b63af324613d7d51a72441e281a6",
     "documents/ASQ_Master_Chart_And_Test_Picker_Single_Sheet.docx": "38a2d6a2bbacdefa0ff2d5b7521358a9c92689478fb6e4be1b3db00e08740da6",
     "documents/ASQ_Sampling_Methods_Quick_Table.docx": "611a5b1986e4d296f6a1244d2c334d4f6688820f04a6cb8d6ff694b7b1f6ef0e",
-    "documents/CAREER_APPLICATIONS_TRACKER.md": "bf7727ce35407c782219a4a9cbd466101c30785dbab8d816c46ce72b2ce59ece",
+    "documents/CAREER_APPLICATIONS_TRACKER.md": "02a1eb5cbe7b862d064c61d656c9ea77456739be8d8e36bee4a01e5c20667a83",
     "documents/IV_C_PERT_All_5_Combos_When_To_Square_Add_Sqrt_Smart_Table.docx": "8fe567652564a997a05c666e6fc3847ce0621a37824881dc5e9f9ffac1f593c5",
     "documents/PValue_And_Cp_Cpk_Quick_Tables.docx": "7e146d9b535a8fa34793e0d7ecfd892041e75cd8a15e79777c55fa1babae79d5",
     "documents/QUESTION_BANK_LOG.md": "2b7644cc8525e818eb4a2b1f133ab85698bb3fe5224cd5d90719687a71506f14",
@@ -111278,6 +111439,6 @@
     "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx": "67ae907204c155ea98f2036196b6edd75417b1e0d4a65f510487c5bc6f04bb72",
     "documents/V_F2_Cp_Cpk_2Step_4Combo_Quick_Paste_Table.docx": "28cf8ccf5164844ac35757525a266930bedd6e9cb21bbbbe659e8a910e0fd92d",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "e9c4583d4eb54e5edb636c8d0134c915b1b42520cbfa6d4cf914f4247c94eebc"
+    "repo.md": "56b470df0cf96f6a13b04d065a7db75a872d3374b263c08c19244bab818ce3fe"
   }
 }
