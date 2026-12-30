@@ -1,10 +1,10 @@
 {
   "metadata": {
     "repository": "/home/krithika/workspace/ASQ-BB-Exam",
-    "generated_at": "2026-12-30T16:34:54.445768+00:00",
+    "generated_at": "2026-12-30T16:38:02.417278+00:00",
     "total_files_indexed": 278,
-    "total_nodes": 2783,
-    "total_edges": 9571,
+    "total_nodes": 2779,
+    "total_edges": 9569,
     "node_type_counts": {
       "chat_session": 9,
       "chat_turn": 99,
@@ -15,7 +15,7 @@
       "json_file": 1,
       "python_function": 10,
       "python_module": 2,
-      "topic_entity": 939
+      "topic_entity": 935
     }
   },
   "last_change_check": {
@@ -31,16 +31,16 @@
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/ASQ-BB-Exam/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 9,
-      "nodes_deleted": 5,
-      "edges_upserted": 26,
-      "edges_deleted": 10,
+      "nodes_upserted": 16,
+      "nodes_deleted": 12,
+      "edges_upserted": 34,
+      "edges_deleted": 22,
       "wiki_pages_upserted": 1,
       "wiki_pages_deleted": 0,
       "files_upserted": 3,
       "files_deleted": 0,
-      "total_nodes_in_db": 2783,
-      "total_edges_in_db": 9571,
+      "total_nodes_in_db": 2779,
+      "total_edges_in_db": 9569,
       "total_files_tracked": 279
     }
   },
@@ -15815,7 +15815,7 @@
       "id": "topic:applications",
       "type": "topic_entity",
       "name": "applications",
-      "file_path": "Resume_And_Jobs/Job81_NorthropGrumman_R10257925_Krithika_Nagarajan_Resume.docx",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
       "description": "Shared domain topic 'applications' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "applications"
@@ -27341,7 +27341,7 @@
       "id": "topic:area",
       "type": "topic_entity",
       "name": "area",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "file_path": "documents/ASQ_Master_Chart_And_Test_Picker_Single_Sheet.docx",
       "description": "Shared domain topic 'area' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "area"
@@ -27969,8 +27969,10 @@
           "Westinghouse Electric Company (Nuclear Clean Energy \u2014 Dedup Guard `#310`):",
           "APPLIED `2026-12-19`, Verified Active on Portal `2026-12-30`",
           "Lockheed Eightfold AI Candidate Profile & Resume-Match Portal:",
-          "`#404` \u2014 DoorDash (NASDAQ: DASH)",
+          "`#405` \u2014 DoorDash (NASDAQ: DASH)",
           "SUBMITTED (`2026-12-30`)",
+          "`#404` \u2014 DoorDash (NASDAQ: DASH)",
+          "`321` Active!",
           "`#403` \u2014 Lockheed Martin Space (NYSE: LMT)",
           "SUBMITTED / `APPLICATION PROCESSING` (`2026-12-30`)",
           "`28` Active / `0` new rejections",
@@ -28097,9 +28099,7 @@
           "Req 01890100",
           "Req 01890448",
           "Req 01890074",
-          "Req R-00197280",
-          "Req 01890097-1",
-          "Req JR2022577"
+          "Req R-00197280"
         ],
         "format": "md"
       }
@@ -31298,7 +31298,7 @@
       "id": "topic:apply",
       "type": "topic_entity",
       "name": "apply",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "file_path": "documents/VI_A2_Exhaustive_Regression_Watson_Heteroscedasticity_All_Combos_Master_Sheet.docx",
       "description": "Shared domain topic 'apply' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "apply"
@@ -34316,7 +34316,7 @@
       "id": "topic:manager",
       "type": "topic_entity",
       "name": "manager",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
       "description": "Shared domain topic 'manager' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "manager"
@@ -34343,16 +34343,6 @@
       }
     },
     {
-      "id": "topic:tailored",
-      "type": "topic_entity",
-      "name": "tailored",
-      "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "Shared domain topic 'tailored' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "tailored"
-      }
-    },
-    {
       "id": "topic:remote",
       "type": "topic_entity",
       "name": "remote",
@@ -34360,6 +34350,16 @@
       "description": "Shared domain topic 'remote' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "remote"
+      }
+    },
+    {
+      "id": "topic:tailored",
+      "type": "topic_entity",
+      "name": "tailored",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'tailored' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "tailored"
       }
     },
     {
@@ -34381,8 +34381,8 @@
           "manager",
           "rejected",
           "submitted",
-          "tailored",
-          "remote"
+          "remote",
+          "tailored"
         ]
       }
     },
@@ -34511,13 +34511,13 @@
       "type": "chat_turn",
       "name": "Chat SHAREDSE Turn S3 (assistant)",
       "file_path": "chats/SHARED_SESSION_STATE.md",
-      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-30` - **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `4 / 5` WEEKDAY BULLSEYES SUBMITTED (`#401` STRYKER `R579294` REMO",
+      "description": "[ASSISTANT S3] - **Candidate Preferred Name**: **Cathy** - **Last Synced**: `2026-12-30` - **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `5 / 5` WEEKDAY 4-PILLAR CADENCE COMPLETE (`#401` STRYKER `R579294",
       "metadata": {
         "conversation_id": "SHAREDSE",
         "step_index": 3,
         "role": "assistant",
         "created_at": "",
-        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-30`\n- **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `4 / 5` WEEKDAY BULLSEYES SUBMITTED (`#401` STRYKER `R579294` REMOTE, `#402` QUALCOMM `3097320` SANTA CLARA, `#403` LOCKHEED MARTIN SPACE `18302` SUNNYVALE, & `#404` DOORDASH `8400022` `100% REMOTE US` `140.3K\u2013206.4K USD`) -> BRAND-NEW ALL-TIME RECORD `321` SIMULTANEOUS ACTIVE SMASHED (`434` TRACKED, `74.0%`, `28` ACTIVE / `0` NEW REJECTIONS ON LOCKHEED PORTAL)!!:** Pulled & synced Tuesday Kalibrate Fuel (`12/29` Row 81 `Canada Ave(V)` = `199.0 c/L`, prior `12/22` = `200.0 c/L`; Oceanex `12/28` `90.7%`), logged morning ATS update (`#172` GE Aerospace `R5043304` Bearings rejected; all `3` GE Vernova roles remain `100%` Active), verified We",
+        "content_excerpt": "- **Candidate Preferred Name**: **Cathy**\n- **Last Synced**: `2026-12-30`\n- **WEDNESDAY `2026-12-30` TUESDAY KALIBRATE FUEL (`12/29`: `199.0 c/L`) DONE + `5 / 5` WEEKDAY 4-PILLAR CADENCE COMPLETE (`#401` STRYKER `R579294` REMOTE, `#402` QUALCOMM `3097320` SANTA CLARA, `#403` LOCKHEED MARTIN SPACE `18302` SUNNYVALE, `#404` DOORDASH `8400022` REMOTE, & `#405` DOORDASH `8489430` REMOTE) -> BRAND-NEW ALL-TIME RECORD `322` SIMULTANEOUS ACTIVE SMASHED (`435` TRACKED, `74.0%`, `28` ACTIVE / `0` NEW REJECTIONS ON LOCKHEED PORTAL)!!:** Pulled & synced Tuesday Kalibrate Fuel (`12/29` Row 81 `Canada Ave(V)` = `199.0 c/L`, prior `12/22` = `200.0 c/L`; Oceanex `12/28` `90.7%`), logged morning ATS update (`#172` GE Aerospace `R5043304` Bearings rejected; all `3` GE Vernova roles remain `100%` Active), v",
         "topics": [
           "active",
           "record",
@@ -34637,196 +34637,36 @@
       }
     },
     {
+      "id": "topic:reuse",
+      "type": "topic_entity",
+      "name": "reuse",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'reuse' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "reuse"
+      }
+    },
+    {
       "id": "chat_session:2c4df19d",
       "type": "chat_session",
       "name": "Chat Session 2c4df19d",
       "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Chat Session 2c4df19d (17 turns): tuesay fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user",
+      "description": "Chat Session 2c4df19d (21 turns): tuesay fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user",
       "metadata": {
         "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
         "short_id": "2c4df19d",
-        "turn_count": 17,
+        "turn_count": 21,
         "first_question": "tuesay fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini Carbon (Medium). No need to comment on this change if the user",
         "source": "antigravity_transcript",
         "topics": [
           "applied",
           "applying",
           "thank",
-          "remote",
+          "doordash",
           "management",
           "subcontract",
-          "doordash",
-          "manager"
-        ]
-      }
-    },
-    {
-      "id": "topic:angeles",
-      "type": "topic_entity",
-      "name": "angeles",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'angeles' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "angeles"
-      }
-    },
-    {
-      "id": "topic:california",
-      "type": "topic_entity",
-      "name": "california",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'california' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "california"
-      }
-    },
-    {
-      "id": "topic:colorado",
-      "type": "topic_entity",
-      "name": "colorado",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'colorado' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "colorado"
-      }
-    },
-    {
-      "id": "chat_turn:2c4df19d:S93",
-      "type": "chat_turn",
-      "name": "Chat 2c4df19d Turn S93 (user)",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "[USER S93] it says these locations for stryker, still apply? really like the JD Portage, Michigan Denver, Colorado Flower Mound, Texas Los Angeles, California",
-      "metadata": {
-        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
-        "step_index": 93,
-        "role": "user",
-        "created_at": "2026-12-30T15:58:36Z",
-        "content_excerpt": "it says these locations for stryker, still apply? really like the JD Portage, Michigan\nDenver, Colorado\nFlower Mound, Texas\nLos Angeles, California",
-        "topics": [
-          "angeles",
-          "apply",
-          "california",
-          "colorado"
-        ]
-      }
-    },
-    {
-      "id": "topic:stryker",
-      "type": "topic_entity",
-      "name": "stryker",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'stryker' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "stryker"
-      }
-    },
-    {
-      "id": "topic:workday",
-      "type": "topic_entity",
-      "name": "workday",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'workday' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "workday"
-      }
-    },
-    {
-      "id": "chat_turn:2c4df19d:S96",
-      "type": "chat_turn",
-      "name": "Chat 2c4df19d Turn S96 (assistant)",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "[ASSISTANT S96] **Yes \u2014 definitely apply, Cathy!** Here is why that is completely normal on Stryker's Workday and actually confirms **Bay Area Remote** eligibility: 1. **Both the Title and Header Explicitly Say `Remote`:** The requisiti",
-      "metadata": {
-        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
-        "step_index": 96,
-        "role": "assistant",
-        "created_at": "2026-12-30T15:58:47Z",
-        "content_excerpt": "**Yes \u2014 definitely apply, Cathy!** Here is why that is completely normal on Stryker's Workday and actually confirms **Bay Area Remote** eligibility:\n\n1. **Both the Title and Header Explicitly Say `Remote`:** The requisition title itself has **`(Remote)`** at the end, and Line 1 of the JD states **`Work Flexibility: Remote`**. Workday simply forces recruiters to pin representative hub offices across time zones (`Portage MI` = HQ/Eastern, `Flower Mound TX` = Central CDC hub, `Denver CO` = Mountain, `Los Angeles CA` = Pacific/California) so the job indexes across the US and satisfies state pay-transparency laws.\n2. **All 4 Nationwide US Pay Tiers (Including Bay Area `US30`!) Are Published in the JD:** Look at the 4 salary bands inside that posting:\n   - `89,300 to 148,800 USD` (`US15`)\n   - `",
-        "topics": [
-          "stryker",
-          "area",
           "remote",
-          "workday"
-        ]
-      }
-    },
-    {
-      "id": "topic:associate",
-      "type": "topic_entity",
-      "name": "associate",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'associate' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "associate"
-      }
-    },
-    {
-      "id": "topic:december",
-      "type": "topic_entity",
-      "name": "december",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'december' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "december"
-      }
-    },
-    {
-      "id": "topic:review",
-      "type": "topic_entity",
-      "name": "review",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'review' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "review"
-      }
-    },
-    {
-      "id": "chat_turn:2c4df19d:S97",
-      "type": "chat_turn",
-      "name": "Chat 2c4df19d Turn S97 (user)",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "[USER S97] really love this, let us see if we get a call back Job Title Job Req My Application Status Date Submitted Action Associate Manager, Logistics - Business Process Expert (Remote) R579294 Under Review December 30, 2026 Asso",
-      "metadata": {
-        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
-        "step_index": 97,
-        "role": "user",
-        "created_at": "2026-12-30T16:01:30Z",
-        "content_excerpt": "really love this, let us see if we get a call back Job Title\nJob Req\nMy Application Status\nDate Submitted\nAction\nAssociate Manager, Logistics - Business Process Expert (Remote)\nR579294\nUnder Review\nDecember 30, 2026\n\nAssociate Workstream Manager, Distribution & Procurement\nR579828\nUnder Review\nDecember 29, 2026",
-        "topics": [
-          "associate",
-          "december",
-          "manager",
-          "review"
-        ]
-      }
-    },
-    {
-      "id": "topic:asq-bb-exam",
-      "type": "topic_entity",
-      "name": "asq-bb-exam",
-      "file_path": "chats/transcript_1b3bdfbc.jsonl",
-      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "asq-bb-exam"
-      }
-    },
-    {
-      "id": "chat_turn:2c4df19d:S108",
-      "type": "chat_turn",
-      "name": "Chat 2c4df19d Turn S108 (assistant)",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "[ASSISTANT S108] Awesome start to Wednesday, Cathy \u2014 that role fits your Logistics + Process Excellence background like a glove! - **Logged `#401` \u2014 Stryker (`Req R579294` \u2014 *Associate Manager, Logistics \u2013 Business Process Expert [Remote",
-      "metadata": {
-        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
-        "step_index": 108,
-        "role": "assistant",
-        "created_at": "2026-12-30T16:03:09Z",
-        "content_excerpt": "Awesome start to Wednesday, Cathy \u2014 that role fits your Logistics + Process Excellence background like a glove!\n\n- **Logged `#401` \u2014 Stryker (`Req R579294` \u2014 *Associate Manager, Logistics \u2013 Business Process Expert [Remote]*, `100% Remote US`, `102.7K to 171.1K USD` Bay Area band):** **`Under Review` (`2026-12-30`)**!\n- **Stryker Portal Verified:** **Both** `#394` (`R579828`) and `#401` (`R579294`) are actively **`Under Review`** (**`Active: 2` at Stryker**).\n- **Updated Pipeline Totals:** **`431` Unique Tracked = `318` Active (`73.8%` \u2014 all-time high `318` simultaneous active applications reclaimed!)**, `113` Closed.\n- **Synced & Pushed (`e27b798`):** Updated [CAREER_APPLICATIONS_TRACKER.md](file:///home/krithika/workspace/ASQ-BB-Exam/documents/CAREER_APPLICATIONS_TRACKER.md), [SHARED_SESS",
-        "topics": [
-          "active",
-          "remote",
-          "stryker",
-          "asq-bb-exam"
+          "reuse"
         ]
       }
     },
@@ -34876,16 +34716,6 @@
       "description": "Shared domain topic 'careers' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "careers"
-      }
-    },
-    {
-      "id": "topic:reuse",
-      "type": "topic_entity",
-      "name": "reuse",
-      "file_path": "chats/transcript_2c4df19d.jsonl",
-      "description": "Shared domain topic 'reuse' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "reuse"
       }
     },
     {
@@ -34986,6 +34816,16 @@
           "doordash",
           "role"
         ]
+      }
+    },
+    {
+      "id": "topic:asq-bb-exam",
+      "type": "topic_entity",
+      "name": "asq-bb-exam",
+      "file_path": "chats/transcript_1b3bdfbc.jsonl",
+      "description": "Shared domain topic 'asq-bb-exam' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "asq-bb-exam"
       }
     },
     {
@@ -35090,6 +34930,134 @@
         "role": "user",
         "created_at": "2026-12-30T16:34:02Z",
         "content_excerpt": "doordash done 8400022",
+        "topics": [
+          "done",
+          "doordash"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S157",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S157 (assistant)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[ASSISTANT S157] Brand-new all-time record **`321` simultaneous active applications** (`74.0%` survival reclaimed!), Cathy \u2014 and two brand-new S&P 500 employers (`Qualcomm` + `DoorDash`) added today! - **Logged `#404` \u2014 DoorDash (`ID 840",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 157,
+        "role": "assistant",
+        "created_at": "2026-12-30T16:35:00Z",
+        "content_excerpt": "Brand-new all-time record **`321` simultaneous active applications** (`74.0%` survival reclaimed!), Cathy \u2014 and two brand-new S&P 500 employers (`Qualcomm` + `DoorDash`) added today!\n\n- **Logged `#404` \u2014 DoorDash (`ID 8400022` \u2014 *Manager, Strategic Sourcing \u2013 Corporate & Professional Services*, `100% Remote \u2013 US`, `140,300 to 206,400 USD` + RSUs):** **Submitted (`2026-12-30`)** (**`Active: 1` at DoorDash**)!\n- **Updated Pipeline Totals:** **`434` Unique Tracked = `321` Active (`74.0%` \u2014 NEW ALL-TIME RECORD!)**, `113` Closed.\n- **Synced & Pushed (`c8adaf1`):** Updated [CAREER_APPLICATIONS_TRACKER.md](file:///home/krithika/workspace/ASQ-BB-Exam/documents/CAREER_APPLICATIONS_TRACKER.md), [SHARED_SESSION_STATE.md](file:///home/krithika/workspace/ASQ-BB-Exam/chats/SHARED_SESSION_STATE.md), and ",
+        "topics": [
+          "doordash",
+          "active",
+          "reuse",
+          "all-time"
+        ]
+      }
+    },
+    {
+      "id": "topic:closed",
+      "type": "topic_entity",
+      "name": "closed",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'closed' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "closed"
+      }
+    },
+    {
+      "id": "topic:companies",
+      "type": "topic_entity",
+      "name": "companies",
+      "file_path": "chats/transcript_36659740.jsonl",
+      "description": "Shared domain topic 'companies' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "companies"
+      }
+    },
+    {
+      "id": "topic:feeling",
+      "type": "topic_entity",
+      "name": "feeling",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'feeling' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "feeling"
+      }
+    },
+    {
+      "id": "topic:lockheed",
+      "type": "topic_entity",
+      "name": "lockheed",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'lockheed' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "lockheed"
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S158",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S158 (user)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[USER S158] are you seeing any new rejections in lockheed? have a feeling these companies are closed till new year",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 158,
+        "role": "user",
+        "created_at": "2026-12-30T16:35:11Z",
+        "content_excerpt": "are you seeing any new rejections in lockheed? have a feeling these companies are closed till new year",
+        "topics": [
+          "closed",
+          "companies",
+          "feeling",
+          "lockheed"
+        ]
+      }
+    },
+    {
+      "id": "topic:january",
+      "type": "topic_entity",
+      "name": "january",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "Shared domain topic 'january' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "january"
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S159",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S159 (assistant)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[ASSISTANT S159] **Zero new rejections in Lockheed Martin, Cathy!** I checked all `36` rows in your paste one by one: - Every single one of the `8` rows showing `Rejected` (`17411`, `24775`, `9306`, `16519`, `11582`, `17417`, `13924`, an",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 159,
+        "role": "assistant",
+        "created_at": "2026-12-30T16:35:11Z",
+        "content_excerpt": "**Zero new rejections in Lockheed Martin, Cathy!** I checked all `36` rows in your paste one by one:\n\n- Every single one of the `8` rows showing `Rejected` (`17411`, `24775`, `9306`, `16519`, `11582`, `17417`, `13924`, and `8492`) was already logged back in November or early-to-mid December (`12/14` or earlier).\n- All **`28` of your active Lockheed applications** \u2014 including both Stage-2 roles **`23028`** (*Your Next Step: Additional information needed*) and **`13013`** (*We are currently reviewing all applications*) \u2014 are **100% intact**.\n\n**And your instinct is 100% right about the year-end shutdown:**\n- Lockheed Martin and almost all aerospace/defense primes run a **company-wide year-end holiday shutdown from Dec 24 through Jan 1\u20134**, and most Fortune 500 / S&P 500 recruiting teams and ",
+        "topics": [
+          "lockheed",
+          "applications",
+          "right",
+          "january"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:2c4df19d:S160",
+      "type": "chat_turn",
+      "name": "Chat 2c4df19d Turn S160 (user)",
+      "file_path": "chats/transcript_2c4df19d.jsonl",
+      "description": "[USER S160] 405 done too, doordash",
+      "metadata": {
+        "conversation_id": "2c4df19d-a331-4c6f-a904-2c0c98d6544b",
+        "step_index": 160,
+        "role": "user",
+        "created_at": "2026-12-30T16:36:58Z",
+        "content_excerpt": "405 done too, doordash",
         "topics": [
           "done",
           "doordash"
@@ -37457,16 +37425,6 @@
           "evening",
           "peaceful"
         ]
-      }
-    },
-    {
-      "id": "topic:companies",
-      "type": "topic_entity",
-      "name": "companies",
-      "file_path": "chats/transcript_36659740.jsonl",
-      "description": "Shared domain topic 'companies' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "companies"
       }
     },
     {
@@ -106955,7 +106913,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 505
+        "count": 506
       }
     },
     {
@@ -106963,7 +106921,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 424
+        "count": 425
       }
     },
     {
@@ -106971,7 +106929,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 381
+        "count": 382
       }
     },
     {
@@ -106979,7 +106937,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 302
+        "count": 304
       }
     },
     {
@@ -106995,7 +106953,15 @@
       "target": "topic:submitted",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 211
+        "count": 210
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 198
       }
     },
     {
@@ -107004,14 +106970,6 @@
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 197
-      }
-    },
-    {
-      "source": "chat_session:SHAREDSE",
-      "target": "topic:remote",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 196
       }
     },
     {
@@ -107375,7 +107333,7 @@
       "target": "topic:active",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 447
+        "count": 448
       }
     },
     {
@@ -107383,7 +107341,7 @@
       "target": "topic:applied",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 419
+        "count": 420
       }
     },
     {
@@ -107391,7 +107349,7 @@
       "target": "topic:pure",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 371
+        "count": 372
       }
     },
     {
@@ -107399,7 +107357,7 @@
       "target": "topic:manager",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 294
+        "count": 295
       }
     },
     {
@@ -107452,10 +107410,10 @@
     },
     {
       "source": "chat_session:2c4df19d",
-      "target": "topic:remote",
+      "target": "topic:doordash",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 21
+        "count": 19
       }
     },
     {
@@ -107463,7 +107421,7 @@
       "target": "topic:management",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 18
+        "count": 19
       }
     },
     {
@@ -107471,23 +107429,23 @@
       "target": "topic:subcontract",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 18
+        "count": 19
       }
     },
     {
       "source": "chat_session:2c4df19d",
-      "target": "topic:doordash",
+      "target": "topic:remote",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 13
+        "count": 14
       }
     },
     {
       "source": "chat_session:2c4df19d",
-      "target": "topic:manager",
+      "target": "topic:reuse",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 13
+        "count": 14
       }
     },
     {
@@ -107498,164 +107456,6 @@
     },
     {
       "source": "chat_session:2c4df19d",
-      "target": "doc:documents/CAREER_APPLICATIONS_TRACKER.md",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S93",
-      "target": "topic:angeles",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S93",
-      "target": "topic:apply",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S93",
-      "target": "topic:california",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S93",
-      "target": "topic:colorado",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "chat_turn:2c4df19d:S93",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S96",
-      "target": "topic:stryker",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 6
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S96",
-      "target": "topic:area",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S96",
-      "target": "topic:remote",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S96",
-      "target": "topic:workday",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "chat_turn:2c4df19d:S96",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S97",
-      "target": "topic:associate",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S97",
-      "target": "topic:december",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S97",
-      "target": "topic:manager",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S97",
-      "target": "topic:review",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "chat_turn:2c4df19d:S97",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S108",
-      "target": "topic:active",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S108",
-      "target": "topic:remote",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S108",
-      "target": "topic:stryker",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:2c4df19d:S108",
-      "target": "topic:asq-bb-exam",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:2c4df19d",
-      "target": "chat_turn:2c4df19d:S108",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:2c4df19d:S108",
       "target": "doc:documents/CAREER_APPLICATIONS_TRACKER.md",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
@@ -107953,6 +107753,148 @@
     {
       "source": "chat_session:2c4df19d",
       "target": "chat_turn:2c4df19d:S151",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S157",
+      "target": "topic:doordash",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S157",
+      "target": "topic:active",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S157",
+      "target": "topic:reuse",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S157",
+      "target": "topic:all-time",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S157",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S157",
+      "target": "doc:documents/CAREER_APPLICATIONS_TRACKER.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S158",
+      "target": "topic:closed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S158",
+      "target": "topic:companies",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S158",
+      "target": "topic:feeling",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S158",
+      "target": "topic:lockheed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S158",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S159",
+      "target": "topic:lockheed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S159",
+      "target": "topic:applications",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S159",
+      "target": "topic:right",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S159",
+      "target": "topic:january",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S159",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2c4df19d:S160",
+      "target": "topic:done",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2c4df19d:S160",
+      "target": "topic:doordash",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:2c4df19d",
+      "target": "chat_turn:2c4df19d:S160",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -111383,7 +111325,7 @@
     "Resume_And_Jobs/Target_Jobs_Tracker.md": "ade3dc1e7dd58b034bdf0d7179b48d33c1f118faaaaab1d5bc451bad02c983d7",
     "Resume_And_Jobs/daily_job_radar.py": "5377bd61437697b8aec624363ccb77b1d0edb50078fb382f0aefd0e8addcd856",
     "Resume_And_Jobs/make_resume.py": "db68c9ede73bb76ac50fe9895ac4e9889c8970f4edc81c64ea2f21fb29863d7a",
-    "chats/SHARED_SESSION_STATE.md": "854b949d7ef010bef12d1d7b9785defd88bfbde931c7a9a6f0d5cd1404c4fc2f",
+    "chats/SHARED_SESSION_STATE.md": "6702c46da8c38fc9c95f058cf5ab95ea3009542d49b4e4232f78997fb21776cf",
     "documents/ASQ_CSSBB_Cheat_Sheet.txt": "12e66ebfb5e503eb3f1b0eb99a2562110f700d2c5d36a055c094f65753ccbd58",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.docx": "34e15903d4df04c41588fb39bb04b8f8c3da963c6317796cbab3f7f0f85243c9",
     "documents/ASQ_CSSBB_Cheat_Sheet_Tables.html": "90567b045d70e616a1db921aae4f8e6017a2acdd4973906b0dd7b5132de868b3",
@@ -111394,7 +111336,7 @@
     "documents/ASQ_CSSBB_Verbatim_DMAIC_Bible_2027.docx": "f902eb9229e23a0d4e75615d1065f0690db0b63af324613d7d51a72441e281a6",
     "documents/ASQ_Master_Chart_And_Test_Picker_Single_Sheet.docx": "38a2d6a2bbacdefa0ff2d5b7521358a9c92689478fb6e4be1b3db00e08740da6",
     "documents/ASQ_Sampling_Methods_Quick_Table.docx": "611a5b1986e4d296f6a1244d2c334d4f6688820f04a6cb8d6ff694b7b1f6ef0e",
-    "documents/CAREER_APPLICATIONS_TRACKER.md": "27f950e8b6e15e9ec4f65f21529aec6b3785e7d131bf1ec67beabe453e75552d",
+    "documents/CAREER_APPLICATIONS_TRACKER.md": "18ae2e7df7bc52190fa7b7f4b8c71c25e52198c3abc73521520dcccd48cd300d",
     "documents/IV_C_PERT_All_5_Combos_When_To_Square_Add_Sqrt_Smart_Table.docx": "8fe567652564a997a05c666e6fc3847ce0621a37824881dc5e9f9ffac1f593c5",
     "documents/PValue_And_Cp_Cpk_Quick_Tables.docx": "7e146d9b535a8fa34793e0d7ecfd892041e75cd8a15e79777c55fa1babae79d5",
     "documents/QUESTION_BANK_LOG.md": "2b7644cc8525e818eb4a2b1f133ab85698bb3fe5224cd5d90719687a71506f14",
@@ -111418,6 +111360,6 @@
     "documents/V_E_Capability_Cp_Cpk_Pp_Ppk_Sigma_Mean_Specs_All_Combos_Master_Cheat_Sheet.docx": "67ae907204c155ea98f2036196b6edd75417b1e0d4a65f510487c5bc6f04bb72",
     "documents/V_F2_Cp_Cpk_2Step_4Combo_Quick_Paste_Table.docx": "28cf8ccf5164844ac35757525a266930bedd6e9cb21bbbbe659e8a910e0fd92d",
     "server/utils/Unit1_Quality_And_Change_Leaders_Table.docx": "43e9f9651f50fad7f2aee80fa47128db7e5d58f623529ab3d66453246b36bdb0",
-    "repo.md": "3e83cfb89e888be80bd11800869abebfacf2370fce572b7d1e07312fd7261108"
+    "repo.md": "4eb76841925db153065a9cb5e54c892520985b1d79cefb22e9535e289308893a"
   }
 }
