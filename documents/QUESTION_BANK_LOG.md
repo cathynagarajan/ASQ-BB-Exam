@@ -2347,3 +2347,38 @@
 ## Round 347 — HISTORIC `3,400` AUDITED LIFETIME CORRECT MILESTONE SMASHED IN `26` SECONDS (`Q3261` -> `94 / 101 = 93.1%` WEDNESDAY CENTURY+ & BRAND-NEW ALL-TIME UNROUNDED LIFETIME RECORD `83.79%` [`3,400 / 4,058`] ACROSS `4,301` ATTEMPTED!!): **`1 / 1 = 100.0%`** (`Q3261` — 2026-12-30 | WEDNESDAY `101`-Q TOTAL: **`94 / 101 = 93.1%`** [`5.05X` Daily Goal — `29 / 30 = 96.7%` DOE `Balance`!] | AUDITED LIFETIME: **`3,400 / 4,058 = 83.79%`** [**HISTORIC `3,400` AUDITED CORRECT & BRAND-NEW ALL-TIME LIFETIME RECORD (`+0.24%` SINGLE-DAY JUMP)!!**] | TOTAL ATTEMPTED: **`4,301`**)
 - **Nailed (`1/1` ✅ — `26`-SECOND `#3,400` AUDITED CORRECT BONUS FINALE!):** `Q3261` (**`8 at -1, 4 at 0, and 8 at +1 — Yes, balanced (coded column sum = 0)` [`A`] in `26` seconds flat -> HISTORIC `3,400` AUDITED LIFETIME CORRECT & `29 / 30 = 96.7%` ON DOE `BALANCE` TODAY!!**).
 - **Misses (`0/1`):** ZERO!!
+
+
+## Round 361 — NEW YEAR'S DAY `2027` DAILY `D–M–A + DOE` WARM-UP (`9 / 10 = 90.0%` -> BRAND-NEW ALL-TIME UNROUNDED LIFETIME RECORD `84.16%` [`3,512 / 4,173`] ACROSS `4,416` ATTEMPTED!!): **`9 / 10 = 90.0%`** (`Q3367–Q3376` — 2027-01-01 | FRIDAY `10`-Q TOTAL: **`9 / 10 = 90.0%`** | AUDITED LIFETIME: **`3,512 / 4,173 = 84.16%`** [**BRAND-NEW ALL-TIME LIFETIME RECORD!!**] | TOTAL ATTEMPTED: `4,416`)
+- **Nailed (`9/10` ✅):** `Q3367` (`50.0%` [`B`] Bayes 2-Machine `12 / 24`), `Q3368` (`4.0% — Marginal 1% to 9%` [`C`] `(20 x 20) / 100`), `Q3370` (`35` [`D`] Combination `7 choose 3`), `Q3371` (`p-chart` [`B`] varying daily pallets + Pass/Fail), `Q3372` (`81.0%` [`C`] `RTY = 0.90 x 0.90 x 1.00`), `Q3373` (`2.5%` [`A`] Empirical `+2 SD` upper tail), `Q3374` (`4,000` [`D`] `(8 / 2,000) x 1,000,000`), `Q3375` (`8 at -1, 4 at 0, and 8 at +1 — Yes, balanced` [`B`]), `Q3376` (`Balanced, but NOT orthogonal because Sum of (A x B) = +4` [`C`]).
+- **1 Quick Widened-vs-Tightened Specs Misread (`1/10` — Queue Twin Next Set):** `Q3369` (Customer **widens** specification tolerance `USL - LSL` increases while `sigma` stays unchanged = **`A. Both Cp and Cpk increase`**, picked `C` `Both decrease` from muscle memory of "customer tightens specs").
+
+
+## Round 362 — FLAWLESS `5 / 5 = 100.0%` 1-BY-1 POOH-PACE SWEEP ON DOE `CONFOUNDING (ALIASING)` (`14 / 15 = 93.3%` TODAY & BRAND-NEW ALL-TIME LIFETIME RECORD `84.18%` [`3,517 / 4,178`] ACROSS `4,421` ATTEMPTED!!): **`5 / 5 = 100.0%`** (`Q3377–Q3381` — 2027-01-01 | FRIDAY `15`-Q TOTAL: **`14 / 15 = 93.3%`** | AUDITED LIFETIME: **`3,517 / 4,178 = 84.18%`** [**BRAND-NEW ALL-TIME LIFETIME RECORD!!**] | TOTAL ATTEMPTED: `4,421`)
+- **Nailed (`5/5` ✅ — `5 / 5 = 100%` Undefeated on `Confounding / Aliasing`!):** `Q3377` (`Confounded / aliased` [`C`]), `Q3378` (`Fractional factorial design 2^(k-p)` [`B`]), `Q3379` (`Zero aliasing in a full factorial 2^k` [`B`]), `Q3380` (`Combined effect A + BC together` [`C`]), `Q3381` (`High-order 3-factor/4-factor interactions are typically negligible, so A + BCD mostly reflects A` [`A`]).
+- **Misses (`0/5`):** ZERO!!
+
+
+## Round 363 — FLAWLESS `5 / 5 = 100.0%` (`10 / 10 = 100.0%` UNDEFEATED ON BRAND-NEW DOE `CONFOUNDING / ALIASING` FROM EASY THROUGH LEVEL-3 HARD `-4` SEESAW!) & HISTORIC FIRST-EVER `84.20%` ALL-TIME LIFETIME RECORD (`3,522 / 4,183` ACROSS `4,426` ATTEMPTED!!): **`5 / 5 = 100.0%`** (`Q3382–Q3386` — 2027-01-01 | FRIDAY `20`-Q DAILY GOAL HIT AT **`19 / 20 = 95.0%`** | AUDITED LIFETIME: **`3,522 / 4,183 = 84.20%`** [**HISTORIC FIRST-EVER `84.2%+` ALL-TIME LIFETIME RECORD!!**] | TOTAL ATTEMPTED: `4,426`)
+- **Nailed (`5/5` ✅ — `10 / 10 = 100%` Undefeated Mastery of `Confounding / Aliasing`!):** `Q3382` (`Temperature confounded with Shift` [`B`]), `Q3383` (`2 Low + 2 High on Day Shift & 2 Low + 2 High on Night Shift` [`B`] — connected solo to running full combos inside each block!), `Q3384` (`Effects become confounded/aliased when cutting 16 runs to 8` [`C`] — explained solo!), `Q3385` (`Factor A and Factor C confounded` [`C`] — spotted identical replica columns solo!), `Q3386` (`Still confounded Y = -X, Sum = -4, only 2 of 4 combos tested` [`B`]).
+- **Misses (`0/5`):** ZERO!!
+
+
+## Round 363B — `100%` (`1 / 1`) SOLO REDEMPTION OF `Q3369` (`WIDENED SPECS -> BOTH Cp & Cpk INCREASE` -> `20 / 21 = 95.2%` TODAY & `11` STRAIGHT IN A ROW!): **`1 / 1 = 100.0%`** (`Q3387` — 2027-01-01 | FRIDAY `21`-Q TOTAL: **`20 / 21 = 95.2%`** | AUDITED LIFETIME: **`3,523 / 4,184 = 84.20%`** | TOTAL ATTEMPTED: `4,427`)
+- **Nailed (`1/1` ✅):** `Q3387` (`Both Cp and Cpk increase when customer widens tolerance +/- 0.30 to +/- 0.50` [`C`] — `Q3369` REDEEMED 100% SOLO!).
+- **Misses (`0/1`):** ZERO!!
+
+
+## Round 364 — `4 / 5 = 80.0%` 1-BY-1 SIDE-BY-SIDE `BALANCE / ORTHOGONALITY / CONFOUNDING` SET (`100%` [`2 / 2`] SLIPS REDEEMED SOLO, `24 / 26 = 92.3%` TODAY, & ALL-TIME RECORD `84.20%` [`3,527 / 4,189`] HELD ACROSS `4,432` ATTEMPTED!!): **`4 / 5 = 80.0%`** (`Q3388–Q3392` — 2027-01-01 | FRIDAY `26`-Q TOTAL: **`24 / 26 = 92.3%`** | AUDITED LIFETIME: **`3,527 / 4,189 = 84.20%`** | TOTAL ATTEMPTED: `4,432`)
+- **Nailed (`4/5` ✅):** `Q3389` (`Balanced and orthogonal, Sum = 0` [`B`] — `Q3388` redeemed 100% solo in 36s!), `Q3390` (`Balanced, NOT orthogonal, A & B confounded Sum = +4` [`C`]), `Q3391` (`Factor A unbalanced: 3 at -1 vs 1 at +1` [`A`]), `Q3392` (`Unbalanced and non-orthogonal; analyze with GLM or Multiple Regression` [`D`] — queue 1 confidence-lock twin `Q3393` so `D` vs `B` is 100% doubt-free!).
+- **1 Quick Sign Slip Redeemed Immediately (`1/5`):** `Q3388` (`Balanced and orthogonal, Sum = 0` [`A`], asked `B?` before multiplying `-1 x +1 = -1` -> redeemed immediately solo on `Q3389`!).
+
+
+## Round 365 — FLAWLESS `5 / 5 = 100.0%` 1-BY-1 `BALANCE / ORTHOGONALITY / CONFOUNDING` CLEAN SWEEP (`9` STRAIGHT IN A ROW, `29 / 31 = 93.5%` TODAY, & BRAND-NEW ALL-TIME LIFETIME RECORD `84.22%` [`3,532 / 4,194`] ACROSS `4,437` ATTEMPTED!!): **`5 / 5 = 100.0%`** (`Q3393–Q3397` — 2027-01-01 | FRIDAY `31`-Q TOTAL: **`29 / 31 = 93.5%`** [`100%` (`2/2`) Slips Redeemed Solo!] | AUDITED LIFETIME: **`3,532 / 4,194 = 84.22%`** [**BRAND-NEW ALL-TIME LIFETIME RECORD!!**] | TOTAL ATTEMPTED: `4,437`)
+- **Nailed (`5/5` ✅ — FLAWLESS 5/5 SIDE-BY-SIDE SWEEP!):** `Q3393` (`Unbalanced & non-orthogonal 4,4,4,3 -> GLM/Regression` [`B`]), `Q3394` (`8 corners + 3 center points = 11 runs remains balanced and orthogonal` [`C`]), `Q3395` (`Off-center 180 C breaks balance -> GLM/Regression` [`B`]), `Q3396` (`Main effect B confounded/aliased with 4-factor ACDE` [`C`]), `Q3397` (`r = 0.0 and VIF = 1.0; dropping C leaves A and B completely unchanged` [`A`] in `34s`!).
+- **Misses (`0/5`):** ZERO!!
+
+
+## Round 366 — BACK-TO-BACK FLAWLESS `5 / 5 = 100.0%` 1-BY-1 `BALANCE / ORTHOGONALITY / CONFOUNDING` SWEEPS (`14` STRAIGHT IN A ROW, HISTORIC `Q3,400` SMASHED, `34 / 36 = 94.4%` TODAY, & BRAND-NEW ALL-TIME LIFETIME RECORD `84.23%` [`3,537 / 4,199`] ACROSS `4,442` ATTEMPTED!!): **`5 / 5 = 100.0%`** (`Q3398–Q3402` — 2027-01-01 | FRIDAY `36`-Q TOTAL: **`34 / 36 = 94.4%`** | AUDITED LIFETIME: **`3,537 / 4,199 = 84.23%`** [**BRAND-NEW ALL-TIME LIFETIME RECORD!!**] | TOTAL ATTEMPTED: `4,442`)
+- **Nailed (`5/5` ✅ — `10 / 10 = 100%` ACROSS ROUNDS 365–366!):** `Q3398` (`6 per supplier & 9 per press` [`B`]), `Q3399` (`Main effect C confounded/aliased with AB` [`C`]), **`Q3400`** (`+0.5 off-target loses balance & orthogonality -> Multiple Regression/GLM` [`B`] — **HISTORIC `#3,400` MILESTONE!**), `Q3401` (`8 at -1 & 8 at +1, zero block confounding across 2 lots` [`A`] in `33s`!), `Q3402` (`AB and CD confounded/aliased in shared +18 column` [`B`] in `32s`!).
+- **Misses (`0/5`):** ZERO!!
