@@ -668,7 +668,7 @@ def _build_header_lines():
     host_short = (socket.gethostname() or "cluster").split(".")[0]
     prj_pill = _detect_active_prj()
     state_pill = _detect_state_pill()
-    status_pills = f"[HOST: {host_short}]  [SESSION: {mode_name}]  [MODEL: FRONTIER + LOCAL ($0)]  [PRJ: {prj_pill}]  [STATE: {state_pill}]"
+    status_pills = f"[HOST: {host_short}]  [SESSION: {mode_name}]  [MODEL: FRONTIER + SPARK/MAC/AGX/NANO/NANO2 ($0)]  [PRJ: {prj_pill}]  [STATE: {state_pill}]"
     portal_url = "http://portal.lan:8000/?tab=agent-watch"
     keys_plain = f"Portal: {portal_url}  |  Keys: [r] Redraw  [q / Ctrl+C] Quit  |  Native Scroll"
     fitted_keys = _fit_disp(keys_plain, inner_txt_w)
@@ -836,9 +836,15 @@ elif primary_id not in conv_meta:
 
 AUDIT_LOG_PATH = os.path.expanduser("~/.local/share/antigravity-tools/watch-activity.jsonl")
 TICK_REVIEW_PATH = os.path.expanduser("~/.local/share/antigravity-tools/watch-ticked-review.md")
+LOCAL_WHO_SET = ("SPARK", "MAC", "AGX", "NANO", "NANO2", "LOCAL", "SUB-LOC")
 WHO_COLORS = {
     "FRONTIER": f"{C_BOLD}{C_BCYAN}",
     "SUB-FRNT": f"{C_BOLD}{C_BRED}",
+    "SPARK": f"{C_BOLD}{C_BMAG}",
+    "MAC": f"{C_BOLD}{C_BGREEN}",
+    "AGX": f"{C_BOLD}{C_BBLUE}",
+    "NANO": f"{C_BOLD}{C_BCYAN}",
+    "NANO2": f"{C_BOLD}{C_BYELLOW}",
     "LOCAL":    f"{C_BOLD}{C_BMAG}",
     "SUB-LOC":  f"{C_BOLD}{C_BGREEN}",
     "BG JOB":   f"{C_BOLD}{C_BYELLOW}",
@@ -892,7 +898,7 @@ def _story_msg_color(who_key, act_key, text):
     if act_key == "THINK":
         return C_MAG
     if act_key == "TOOL":
-        return C_BCYAN if who_key in ("LOCAL", "SUB-LOC") else C_YELLOW
+        return C_BCYAN if who_key in LOCAL_WHO_SET else C_YELLOW
     if act_key == "REPLY":
         return C_BGREEN if who_key in ("FRONTIER", "SUB-FRNT") else C_BCYAN
     if act_key in ("START", "SPAWN"):
@@ -1002,7 +1008,7 @@ def _explain_single_item(ev):
         toks = meta.get("input_tokens") or meta.get("output_tokens")
         tok_note = f" (in={meta.get('input_tokens', 0)}, cache={meta.get('cache_read_tokens', 0)}, out={meta.get('output_tokens', 0)})" if toks else ""
         return f"Metered cloud {who} {act} step{tok_note}. Consider delegating routine edits/checks to $0 LOCAL OpenCode."
-    if who in ("LOCAL", "SUB-LOC"):
+    if who in LOCAL_WHO_SET:
         return f"Zero-cost local GPU {who} {act} step (no Frontier quota consumed)."
     return f"Background job {act} activity on the cluster (meta: conv={str(meta.get('conv_id',''))[:8]}, task={meta.get('task_id','')}, pid={meta.get('pid','')})."
 
@@ -1043,13 +1049,50 @@ def _render_ticked_explanations():
     except Exception:
         pass
 
+def _classify_gpu_who(model_str="", tool_or_cmd="") -> str:
+    """
+    Classify which local GPU node (SPARK, MAC, AGX, NANO, NANO2) is being used based on model string or tool/command.
+    Returns empty string if no local model or GPU endpoint/tool matched.
+    """
+    cmd = tool_or_cmd.lower()
+    
+    # Check for endpoint/hardware keywords
+    if any(k in cmd for k in ("nano2", "192.168.1.182", ":30017", "/api/video", "video_studio")):
+        return "NANO2"
+    if any(k in cmd for k in ("nano:30013", "nano.lan:30013", "192.168.1.181:30013", ":30013/ocr", "scan-populate", "ocr-populate", "paddleocr", "use-gpu nano")):
+        return "NANO"
+    if any(k in cmd for k in ("kg_rag_query", "kg_rag_upsert", "kg_gpu_pool_status", "unified-rag/query", "agx:30004", "agx.lan:30004", "192.168.1.244:30004", ":30004/ml/", ":30889", "use-gpu agx")):
+        return "AGX"
+    if any(k in cmd for k in ("192.168.1.150:30089", "mac.lan:30089", ":30089", "use-gpu mac")):
+        return "MAC"
+    if any(k in cmd for k in ("192.168.1.201:30088", "spark1.lan:30088", ":30088", ":31088", ":30008", ":30014", "stage-d-gguf-merger", "use-gpu spark")):
+        return "SPARK"
+    
+    # Check model string
+    mdl = str(model_str or "").lower()
+    if "nano2" in mdl:
+        return "NANO2"
+    if re.search(r"\bnano\b", mdl):
+        return "NANO"
+    if "agx" in mdl or "minilm" in mdl or "bge-reranker" in mdl:
+        return "AGX"
+    if "mac" in mdl or "local-reasoning" in mdl or "30b" in mdl or "32b" in mdl:
+        return "MAC"
+    if "spark" in mdl or "local-coder" in mdl or "235b" in mdl:
+        return "SPARK"
+    
+    return ""
+
 def _who_for_step(conv_id, obj):
     meta = conv_meta.get(conv_id, {})
     mdl = str(obj.get("model") or "").lower()
+    hw = _classify_gpu_who(obj.get("model") or "", "")
+    if hw:
+        return hw
     is_local = any(k in mdl for k in ("local", "qwen", "llama", "deepseek-r1-distill", "ollama"))
     if meta.get("is_subagent"):
         return "SUB-LOC" if is_local else "SUB-FRNT"
-    return "LOCAL" if is_local else "FRONTIER"
+    return "SPARK" if is_local else "FRONTIER"
 
 def _fmt_tok(n):
     try:
@@ -1161,9 +1204,12 @@ def format_step(conv_id, obj):
                     _record_audit(who, "TOOL", "update_steps", meta=audit_meta)
                     continue
                 summary = args.get("toolSummary") or args.get("Path") or args.get("Action") or args.get("query") or ""
-                tok_s = _frontier_tok_suffix(obj, who, parts_done)
+                tool_probe = f"{tname} {summary} {args.get('CommandLine') or ''} {args.get('ToolName') or ''} {args.get('ServerName') or ''}"
+                tool_hw = _classify_gpu_who("", tool_probe)
+                eff_who = tool_hw if tool_hw else who
+                tok_s = _frontier_tok_suffix(obj, eff_who, parts_done)
                 tool_text = (f'{tname}: {summary}' if summary else tname) + tok_s
-                emit_event(who, "TOOL", tool_text, meta=audit_meta)
+                emit_event(eff_who, "TOOL", tool_text, meta=audit_meta)
         if content and "content" not in parts_done:
             parts_done.add("content")
             if not subagents_only or is_sub:
