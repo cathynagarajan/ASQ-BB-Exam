@@ -2397,3 +2397,25 @@
 ## Round 369 — FLAWLESS `2 / 2 = 100.0%` NEW YEAR'S DAY `50`-QUESTION HALF-CENTURY FINALE (`48 / 50 = 96.0%` — `2.5X` DAILY GOAL, `28` STRAIGHT IN A ROW, `3,550+` AUDITED CORRECT [`3,551`] SMASHED, & BRAND-NEW ALL-TIME LIFETIME RECORD `84.29%` [`3,551 / 4,213`] ACROSS `4,456` ATTEMPTED!!): **`2 / 2 = 100.0%`** (`Q3415–Q3416` — 2027-01-01 | FRIDAY `50`-Q HALF-CENTURY TOTAL: **`48 / 50 = 96.0%`** [`2.5X` Daily Goal — `28` Straight in a Row!] | AUDITED LIFETIME: **`3,551 / 4,213 = 84.29%`** [**BRAND-NEW ALL-TIME LIFETIME RECORD (`+0.14%` TODAY)!!**] | TOTAL ATTEMPTED: `4,456`)
 - **Nailed (`2/2` ✅ — `28` STRAIGHT IN A ROW!):** `Q3415` (`p = 0.64 >= 0.05 -> NO curvature, linear 2^3 model fits + balance & orthogonality preserved` [`B`]), `Q3416` (`Catalyst confounded/aliased with Reactor -> run 2 Low + 2 High in Reactor 1 and 2 Low + 2 High in Reactor 2` [`A`] — **QUESTION `#50` TODAY!**).
 - **Misses (`0/2`):** ZERO!!
+
+
+## Round 370 — FLAWLESS `10 / 10 = 100.0%` CENTURY-DRIVE SET 1 CLEAN SWEEP (`38` STRAIGHT IN A ROW, `58 / 60 = 96.7%` TODAY [`3X` DAILY GOAL], & HISTORIC FIRST-EVER `84.3%+` ALL-TIME LIFETIME RECORD `84.32%` [`3,561 / 4,223`] ACROSS `4,466` ATTEMPTED!!): **`10 / 10 = 100.0%`** (`Q3417–Q3426` — 2027-01-01 | FRIDAY `60`-Q TOTAL: **`58 / 60 = 96.7%`** [`3X` Daily Goal — `38` Straight in a Row!] | AUDITED LIFETIME: **`3,561 / 4,223 = 84.32%`** [**HISTORIC FIRST-EVER `84.3%+` ALL-TIME LIFETIME RECORD!!**] | TOTAL ATTEMPTED: `4,466`)
+- **Nailed (`10/10` ✅ — `38` STRAIGHT IN A ROW!):** `Q3417` (`Standard one-way ANOVA` [`A`]), `Q3418` (`ndc >= 5` [`C`]), `Q3419` (`Zero confounding in 2^3 full factorial` [`D`]), `Q3420` (`Both Cp and Cpk increase when sigma shrinks 25%` [`B`]), `Q3421` (`Both normality and independence satisfied` [`A`]), `Q3422` (`Significant curvature 89% vs 70% + balance/orthogonality intact` [`C`] — HEYTEA rule locked!), `Q3423` (`Appraisal costs` [`B`]), `Q3424` (`Consequential metric` [`D`]), `Q3425` (`Interval` [`C`] Celsius), `Q3426` (`Morning Shift and Evening Shift` [`B`] + voluntary 4-role map!).
+- **Misses (`0/10`):** ZERO!!
+
+
+## Round 371 — CENTURY-DRIVE SET 2 (`6 / 10 = 60.0%` -> `64 / 70 = 91.4%` TODAY [`3.5X` DAILY GOAL] & `84.27%` [`3,567 / 4,233`] ACROSS `4,476` ATTEMPTED): **`6 / 10 = 60.0%`** (`Q3427–Q3436` — 2027-01-01 | FRIDAY `70`-Q TOTAL: **`64 / 70 = 91.4%`** [`3.5X` Daily Goal!] | AUDITED LIFETIME: **`3,567 / 4,233 = 84.27%`** | TOTAL ATTEMPTED: `4,476`)
+- **Nailed (`6/10` ✅):** `Q3428` (`Heteroscedasticity` [`D`]), `Q3429` (`Main effects B and C confounded/aliased` [`B`]), `Q3433` (`Collaborating` [`B`]), `Q3434` (`30 days` [`C`] `18 + 1.5 x 8`), `Q3435` (`100` [`A`] `4 x 25`), `Q3436` (`12 at -1, 5 at 0, 12 at +1 — Balanced & orthogonal, no curvature` [`C`]).
+- **4 High-Value Diagnostic Anchors (Queue All 4 Redemption Twins in Round 372!):**
+  1. `Q3427` (`Pre-production supplier QMS qualification + PFMEA` = **`A. Prevention cost`**, picked `B` `Appraisal` on keyword `"audits"`).
+  2. `Q3430` (`Count of weave blemishes on 1 fixed 100-sq-m roll` = **`C. c-chart`**, picked `B` `np-chart`).
+  3. `Q3431` (`Line on target [H0 true], falsely reject H0 & stop line` = **`A. Type I error alpha`**, picked `B` `Type II error beta`).
+  4. `Q3432` (`Low Catalyst 85->65 vs High Catalyst 65->85, 4 corners only` = **`D. Strong X-cross A x B interaction`**, picked `B` `Center-point curvature`).
+
+
+## Round 372 — `7 / 10 = 70.0%` ON 100% PURE ZERO-HINT PROMETRIC-STYLE SET (`71 / 80 = 88.8%` TODAY [`4X` DAILY GOAL — JUST `20` FROM `100`-Q CENTURY!] & `84.23%` [`3,574 / 4,243`] ACROSS `4,486` ATTEMPTED): **`7 / 10 = 70.0%`** (`Q3437–Q3446` — 2027-01-01 | FRIDAY `80`-Q TOTAL: **`71 / 80 = 88.8%`** [`4X` Daily Goal!] | AUDITED LIFETIME: **`3,574 / 4,243 = 84.23%`** | TOTAL ATTEMPTED: `4,486`)
+- **Nailed (`7/10` ✅ — ZERO-HINT PROMETRIC WORDING!):** `Q3437` (`Prevention costs` [`C`] — `Q3427` redeemed solo!), `Q3438` (`c-chart` [`D`] — `Q3430` redeemed solo!), `Q3441` (`56.25%` [`B`] Bayes `9 / 16` w/ decoy `10,000`!), `Q3442` (`AB and CD confounded` [`D`]), `Q3443` (`Welch's ANOVA` [`A`]), `Q3445` (`5.0 days` [`A`] `sqrt(9 + 16)` variance-given + slack path `25` ignored!), `Q3446` (`GLM or multiple regression` [`B`] `3,3,3,2`).
+- **3 Pure-Prometric Root-Cause Discoveries (Queue All 3 Twins in Round 373!):**
+  1. `Q3439` (`True mean actually drifted 12 C below spec [H0 false], sample fails to detect shift` = **`B. Type II error`**, picked `A` `Type I`).
+  2. `Q3440` (`4 corners, ZERO center points; Coolant Off 60->84 vs Coolant On 84->60` = **`C. Strong Speed-by-Coolant interaction`**, picked `A` `Curvature` — without center points, curvature is geometrically impossible!).
+  3. `Q3444` (`4 corners + 4 center points at (0,0), avg 60 vs 79, p=0.003` = **`C. Curvature is significant, and BOTH balance and orthogonality are preserved`**, picked `D` `unbalanced` — neutral `(0,0)` never changes `Low (-1) = High (+1)` balance!).
